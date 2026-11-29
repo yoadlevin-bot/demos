@@ -1,0 +1,85 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST (29.11) accountants / tax advisors + BF last 2 days (code חשבון). NEW "receipt" layout: glass ledger card on the left doing the math (2,900 − 410 = 2,490), straight phone right with a new accountant concept site (שורה תחתונה, white + charcoal + tomato), CTA band. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(46% 34% at 72% 60%,rgba(63,149,246,.30),transparent 70%),radial-gradient(55% 30% at 10% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+#floor{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:7}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;font:800 32px/1 Heebo;padding:15px 28px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.45)}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#fff}
+.h1{position:absolute;top:166px;right:90px;left:90px;font:900 100px/1.02 Heebo;letter-spacing:-.025em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+.h1 .lt{font-weight:600;display:block;font-size:62px;margin-bottom:12px;color:#fff}
+/* receipt */
+.rc{position:absolute;left:80px;top:470px;width:460px;z-index:4;border-radius:30px;padding:34px 36px 30px;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1.5px solid rgba(255,255,255,.18);box-shadow:0 30px 60px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.2);backdrop-filter:blur(14px)}
+.rc .t{font:800 26px/1 Heebo;color:rgba(255,255,255,.82);display:flex;justify-content:space-between;align-items:center;padding-bottom:22px;border-bottom:2px dashed rgba(255,255,255,.25)}
+.rc .t span:last-child{font:700 22px/1 Heebo;color:#9cc6ff}
+.ln{display:flex;justify-content:space-between;align-items:baseline;font:600 30px/1 Heebo;padding:22px 0 0;color:rgba(255,255,255,.78)}
+.ln .v{font-weight:800;direction:ltr;white-space:nowrap}
+.ln.m .v{color:#9cc6ff}
+.tot{margin-top:24px;padding-top:24px;border-top:3px solid rgba(255,255,255,.85);display:flex;justify-content:space-between;align-items:flex-end}
+.tot .k{font:800 34px/1.1 Heebo}
+.tot .v{font:900 78px/.9 Heebo;color:#fff;text-shadow:0 0 40px rgba(63,149,246,.7);direction:ltr;white-space:nowrap}
+.rc .ft{margin-top:24px;font:600 26px/1.35 Heebo;color:rgba(255,255,255,.85)}
+.rc .ft b{color:#fff}
+/* phone */
+#ph{position:absolute;right:100px;top:452px;width:410px;height:626px;z-index:5;filter:drop-shadow(0 46px 56px rgba(0,0,0,.65)) drop-shadow(0 0 60px rgba(63,149,246,.3))}
+.phone{width:410px;height:834px;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:60px 60px 0 0;height:592px}
+.scr{width:384px;height:808px;border-radius:48px;overflow:hidden;position:relative;background:#fff}
+.notch{position:absolute;top:18px;left:50%;margin-left:-50px;width:100px;height:29px;border-radius:16px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:58px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 34px 0;direction:ltr;font:700 18px/1 Heebo;color:#1C1F24;background:#fff}
+.sb .bat{width:27px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:390px;transform:scale(.985);transform-origin:0 0;color:#1C1F24}
+.c-nav{padding:68px 22px 14px;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}
+.c-brand i{width:40px;height:40px;border-radius:50%;background:#1C1F24;display:grid;place-items:center;position:relative}
+.c-brand i:after{content:"";position:absolute;width:16px;height:4px;border-radius:2px;background:#E4572E;bottom:12px}
+.c-brand b{font:900 24px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#6B7280;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.5px solid currentColor;border-bottom:2.5px solid currentColor;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid currentColor}
+.c-h{font:900 38px/1.05 Heebo;padding:8px 22px 0;letter-spacing:-.01em}.c-h em{font-style:normal;color:#E4572E}
+.c-p{font:500 17px/1.45 Heebo;color:#374151;padding:10px 22px 0}
+.chart{margin:16px 14px 0;height:150px;border-radius:20px;background:#1C1F24;position:relative;overflow:hidden;padding:18px}
+.chart .bars{position:absolute;left:18px;right:150px;bottom:18px;height:96px;display:flex;align-items:flex-end;gap:10px;direction:ltr}
+.chart .bars i{flex:1;background:#3A3F47;border-radius:6px 6px 2px 2px}
+.chart .bars i.on{background:#E4572E}
+.chart .lab{font:700 13px/1 Heebo;color:#C9CDD3}.chart .lab b{display:block;font:900 22px/1.1 Heebo;color:#fff;margin-top:6px}
+.c-wa{margin:14px 22px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#1C1F24;color:#fff;font:800 17px/1 Heebo;padding:16px;border-radius:14px}.c-wa svg{width:22px;height:22px}
+.svc{display:flex;gap:8px;padding:14px 22px 0;flex-wrap:wrap}.svc span{font:700 14px/1 Heebo;padding:9px 13px;border-radius:99px;border:1.5px solid #E5E7EB;color:#1C1F24}
+/* CTA band */
+.band{position:absolute;left:60px;right:60px;top:1084px;height:126px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:6;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 34px/1.15 Heebo}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}
+.band .tel{font:900 64px/1 Heebo;direction:ltr;white-space:nowrap}
+.fict{position:absolute;top:1278px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+</style></head><body>
+<section class="slide grain on-dark">
+<svg id="floor" viewBox="0 0 1080 1350"></svg>
+{{LOGO_D}}
+<div class="eb">נשארו יומיים · עד 30.11 כולל</div>
+<div class="h1"><span class="lt">רואי חשבון, על אתר למשרד:</span>עשינו לכם<br>את <em>החשבון.</em></div>
+<div class="rc">
+  <div class="t"><span>אתר למשרד</span><span>בלאק פריידיי</span></div>
+  <div class="ln"><span>מחיר קבוע</span><span class="v">2,900 ₪</span></div>
+  <div class="ln m"><span>הנחה עד 30.11</span><span class="v">−410 ₪</span></div>
+  <div class="tot"><span class="k">סה״כ</span><span class="v">2,490 ₪</span></div>
+  <div class="ft"><b>סקיצה ראשונה בחינם,</b><br>בלי התחייבות.</div>
+</div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>12:30</span><span class="bat"></span></div>
+<div class="view">
+  <div class="c-nav"><div class="c-brand"><i></i><div><b>שורה תחתונה</b><small>ראיית חשבון · גבעת שמואל</small></div></div><span class="bg"></span></div>
+  <div class="c-h">הדוחות בזמן.<br><em>הראש שלכם פנוי.</em></div>
+  <div class="c-p">דוחות שנתיים וייעוץ מס לעצמאים ולחברות.</div>
+  <div class="chart"><div class="lab">דוח שנתי<b>מוגש בזמן</b></div><div class="bars"><i style="height:38%"></i><i style="height:55%"></i><i style="height:47%"></i><i style="height:70%"></i><i class="on" style="height:92%"></i></div></div>
+  <div class="c-wa">{{WA}}<span>כתבו לרו״ח בוואטסאפ</span></div>
+  <div class="svc"><span>עצמאים</span><span>חברות</span><span>החזרי מס</span></div>
+</div>
+</div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>"חשבון"</b><br>לסקיצה ראשונה בחינם:</span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section>
+<script>
+(function(){const s=document.getElementById('floor'),hy=900,cx=740;let g='<defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F95F6" stop-opacity="0"/><stop offset=".25" stop-color="#3F95F6" stop-opacity=".7"/><stop offset="1" stop-color="#3F95F6" stop-opacity=".85"/></linearGradient></defs><g stroke="url(#fg)" stroke-width="2" opacity=".72">';
+for(let i=-16;i<=16;i++){g+=`<line x1="${cx+i*14}" y1="${hy}" x2="${cx+i*240}" y2="1350"/>`}
+for(let k=1;k<11;k++){const y=hy+Math.pow(k/10,2.1)*450;g+=`<line x1="0" y1="${y.toFixed(1)}" x2="1080" y2="${y.toFixed(1)}"/>`}
+g+='</g><ellipse cx="'+cx+'" cy="'+hy+'" rx="560" ry="60" fill="#3F95F6" opacity=".22" filter="blur(30px)"/>';s.innerHTML=g})();
+</script></body></html>
