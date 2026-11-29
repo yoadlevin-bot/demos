@@ -9,3 +9,12 @@ Sources: Meta Ad Library (Israel, active ads, "בניית אתרים" ~270 resul
 - Nobody in the top results targets lawyers specifically, and nobody offers a free sketch before payment. → Keep owning "עורכי דין" + "רואים לפני שמשלמים".
 - Reels guidance (2026 guides: hook in first 1–3s, text on screen for sound-off, 7–15s, loop) matches our rules; nothing new to change.
 - Idea of the week: objection-quote reel series ("אין לי זמן", "יש לי אינסטגרם", "זה יקר") – one per week.
+
+## 2026-11-29
+Sources: Meta Ad Library (Israel, active, "בניית אתרים", ~330 results, by impressions); WebSearch + socialmediaexaminer.com (FB 2026 reach rules), opus.pro (reel hooks), fluxnote.io (local-business reels).
+- Comment-keyword ads are spreading: "תגיבו 'סקיל' ונשלח לכם..." (שיר עוזיאל, since 10.10). Our page still has 0 comments. → Idea of the week: a reel that asks for a comment keyword ("כתבו 'סקיצה' בתגובות") in addition to the WhatsApp code word, so the algorithm gets comments and Yoad gets a list to DM.
+- WhatsApp-as-destination ads exist but are rare (Sadan Digital since 08.10: "אתר שנבנה עם AI לא חייב להיראות כאילו נבנה בשעה" → WhatsApp button; Nicolution). Most still end in a lead form. → Keep WhatsApp + code word; it is still a differentiator.
+- Scarcity by capacity, not by date: "5 עסקים חדשים בחודש בלבד" (Shelly Studio, since 16.11). → After BF ends (1.12), a capacity-based line could replace the date countdown, only if Yoad confirms it is true.
+- Monthly-fee model still runs (וויקס לי, 495 ש״ח בחודש, since 29.05) and "no long contract" is used as a selling point (Nicolution). → Our one-time fixed price stays a clear contrast.
+- Results claims still everywhere (סטודיו פרץ "מ־154 ₪ למיליון", All Internet "2 מיליון בשבוע"). → We keep showing, not promising.
+- FB 2026: original content favored, reposts demoted; hook in first 3s with a specific number; reply to comments fast (socialmediaexaminer, opus.pro). Matches our rules.
