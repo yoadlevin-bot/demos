@@ -13,3 +13,6 @@
 | levin-bright-smile.mp3 | synth.py, 28.11 (key 60, energetic) | 124 | upbeat, bright (BF, clinics) | REEL 28.11 |
 | levin-fine-line.mp3 | synth.py, 28.11 (minor-ish key 62, calm) | 96 | calm, airy (architecture, guess/reveal) | REEL2 28.11 |
 Note (24.11): pool now 6 tracks. Pixabay/FreePD/archive.org are blocked from the cloud sandbox; yesterday's tracks (Forever, Good Puppy) were not saved in the repo. Pool is 11 tracks (28.11).
+| levin-power-rep.mp3 | synth.py, 29.11 (minor, key 55, energetic) | 128 | driving, punchy (fitness, BF last days) | REEL 29.11 |
+| levin-fresh-choice.mp3 | synth.py, 29.11 (key 65, calm) | 104 | light, fresh (A/B, clinics, giveaway) | REEL2 29.11 |
+Pool is 13 tracks (29.11).

@@ -22,3 +22,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | צעד | learning center (math/English, grades 7–12) | נס ציונה | cream #FBF7EF + ink navy #1F3354 + sunflower #F2C14E + coral, books/pencil hero | post-tutor | POST 28.11 |
 | חיוך | dental clinic | קריית אונו | OLD: grey Times/Arial 2005 look; NEW: mint-white #F7FBFB + teal #0E7C7B, tooth icon | reel22 | REEL 28.11 |
 | קו אופק | architecture studio | רמת גן | warm stone #F2EFEA + black #151515 + sand #8C7556, modernist house vector render (glass, wood slats, pool) | reel23 | REEL2 28.11 |
+| שורה תחתונה | accountant / tax office | גבעת שמואל | white #FFFFFF + charcoal #1C1F24 + tomato #E4572E, bar-chart hero | post-receipt | POST 29.11 |
+| דופק | personal trainer (1:1, pairs, park) | בת ים | black #0E0F0C + lime #C6F432, kettlebell hero | reel24 | REEL 29.11 |
+| עלה | clinical dietitian | יהוד | A: cream #F4F0E6 + olive #2F3A1F/#6B7A3A, arch plate hero; B: white + coral #F25C3B, icon cards | reel25 | REEL2 29.11 |
