@@ -1,0 +1,152 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<!-- REEL27 (30.11) YOGA STUDIOS + giveaway (code מתנה). Format 9 "גלילה מספקת": laptop + phone on the grid floor, both scrolling the same yoga-studio concept site in sync (desktop + mobile layouts), giant type swaps every ~2.6s, giveaway end card. Navy + floor stage, devices side by side. Deterministic render(t). -->
+<style>
+html,body{width:1080px;height:1920px;overflow:hidden;background:#060B17;margin:0}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 30% at 50% 62%,rgba(63,149,246,.30),transparent 70%),radial-gradient(70% 30% at 100% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+#floor{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.78);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:8;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.hl{position:absolute;right:90px;left:60px;top:428px;z-index:8}
+.H{position:absolute;top:0;right:0;font:900 104px/1.02 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:300;font-size:60px;display:block;margin-bottom:6px;color:rgba(255,255,255,.92)}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 16px;margin:0 -30px -10px}.ln>span{display:block}
+.pill{position:absolute;top:1640px;right:90px;left:90px;z-index:8;display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.2);border-radius:30px;padding:24px 34px;backdrop-filter:blur(10px)}
+.pill .a{display:flex;align-items:center;gap:14px;font:600 34px/1 Heebo}.pill .a b{font-weight:900}
+.pill svg{width:50px;height:50px;color:#25D366}
+.pill .tel{font:900 56px/1 Heebo;direction:ltr;display:inline-block;position:static;opacity:1;color:#fff}
+/* laptop */
+.lap{position:absolute;left:180px;top:880px;width:820px;z-index:4;filter:drop-shadow(0 40px 50px rgba(0,0,0,.6)) drop-shadow(0 0 60px rgba(63,149,246,.25))}
+.lid{width:820px;height:526px;border-radius:26px;background:#0b0f1a;padding:16px;box-shadow:inset 0 0 0 2px #3a4566}
+.lscr{width:788px;height:494px;border-radius:12px;overflow:hidden;position:relative;background:#F7F3EC;color:#2B2420}
+.base{width:920px;margin-left:-50px;height:26px;border-radius:0 0 30px 30px;background:linear-gradient(#3a4566,#151b2b);position:relative}
+.base:before{content:"";position:absolute;left:50%;margin-left:-70px;width:140px;height:9px;top:0;border-radius:0 0 10px 10px;background:#0b0f1a}
+.dview{position:absolute;top:0;right:0;width:1180px;transform-origin:100% 0;transform:scale(.668)}
+/* phone */
+.pp{position:absolute;left:60px;top:1010px;width:300px;height:612px;z-index:6;filter:drop-shadow(0 40px 50px rgba(0,0,0,.65)) drop-shadow(0 0 50px rgba(63,149,246,.3))}
+.phone{width:300px;height:612px;border-radius:48px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:11px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:278px;height:590px;border-radius:38px;overflow:hidden;position:relative;background:#F7F3EC;color:#2B2420}
+.notch{position:absolute;top:12px;left:50%;margin-left:-38px;width:76px;height:23px;border-radius:12px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:44px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:9px 26px 0;direction:ltr;font:700 13px/1 Heebo;background:#F7F3EC}
+.sb .bat{width:20px;height:10px;border:1.8px solid currentColor;border-radius:4px;display:inline-block}
+.mview{position:absolute;top:0;right:0;width:390px;transform-origin:100% 0;transform:scale(.713)}
+/* site shared */
+.y-nav{display:flex;justify-content:space-between;align-items:center}
+.y-brand{display:flex;align-items:center;gap:12px}.y-brand i{width:44px;height:44px;border-radius:50%;background:#2B2420;display:grid;place-items:center}
+.y-brand b{font:900 30px/1 Heebo;display:block}.y-brand small{font:600 14px/1 Heebo;color:#A86E12;display:block;margin-top:6px}
+.bg{width:26px;height:16px;border-top:2.5px solid currentColor;border-bottom:2.5px solid currentColor;position:relative}.bg:after{content:"";position:absolute;top:5px;left:0;right:0;border-top:2.5px solid currentColor}
+.y-art svg{width:100%;height:100%;display:block}
+.y-h{font:300 46px/1.06 Heebo}.y-h b{font-weight:900;color:#A86E12;display:block}
+.y-p{font:400 19px/1.5 Heebo;color:#5E5249}
+.y-wa{display:flex;align-items:center;justify-content:center;gap:10px;background:#2B2420;color:#F7F3EC;font:800 20px/1 Heebo;padding:20px 26px;border-radius:99px;white-space:nowrap}.y-wa svg{width:24px;height:24px;color:#25D366}
+.y-sec{font:800 15px/1 Heebo;color:#A86E12;letter-spacing:0;margin-bottom:12px}
+.y-t2{font:900 34px/1.1 Heebo;margin-bottom:18px}
+.sched{display:grid;gap:10px}.sched div{display:flex;justify-content:space-between;align-items:center;background:#EFE7DA;border-radius:16px;padding:16px 18px;font:700 18px/1 Heebo}.sched span{font:800 17px/1 Heebo;color:#A86E12}
+.cls{display:grid;gap:12px}.cls div{border-radius:20px;padding:18px;background:#fff;font:800 20px/1.2 Heebo;box-shadow:0 10px 24px -16px rgba(43,36,32,.4)}.cls small{display:block;font:400 15px/1.4 Heebo;color:#5E5249;margin-top:6px}
+.y-foot{background:#2B2420;color:#F7F3EC;padding:26px;border-radius:24px;font:700 18px/1.5 Heebo}
+/* mobile */
+.m{padding:64px 22px 30px}.m .y-art{height:300px;border-radius:150px 150px 24px 24px;overflow:hidden;margin-top:18px}
+.m .y-h{margin-top:22px}.m .y-p{margin-top:10px}.m .y-wa{margin-top:18px}
+.m .blk{margin-top:34px}
+/* desktop */
+.d{padding:26px 60px 60px}
+.d .hero{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-top:34px}
+.d .y-art{height:460px;border-radius:230px 230px 30px 30px;overflow:hidden}
+.d .y-h{font-size:72px}.d .y-p{font-size:22px;margin-top:16px}.d .y-wa{display:inline-flex;margin-top:24px}
+.d .row{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:60px}
+.d .menu{display:flex;gap:30px;font:600 18px/1 Heebo;color:#5E5249}
+/* end */
+#end{position:absolute;inset:0;z-index:10;display:none}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.e-chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.e-h{position:absolute;top:446px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 50px/1.2 Heebo;color:rgba(255,255,255,.9)}
+#e1{position:absolute;top:700px;right:90px;left:90px;padding:44px 40px;border-radius:34px;background:#2563EB;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:84px;height:84px;color:#fff}#e1 span{font:900 112px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:980px;right:90px;left:90px;font:600 44px/1.4 Heebo;color:rgba(255,255,255,.88)}
+#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1230px;right:90px;left:90px;font:800 46px/1.35 Heebo;color:#fff;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.18);border-radius:26px;padding:26px 30px}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:12}
+</style></head><body>
+<div class="stage grain on-dark">
+<svg id="floor" viewBox="0 0 1080 1920"></svg>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict" id="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">לעסק אחד במרכז · הרשמה עד 3.12</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">סטודיו ליוגה?</span></span><span class="ln"><span>אתר מלא</span></span><span class="ln"><span><em>במתנה.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">מערכת שעות ברורה,</span></span><span class="ln"><span>שיעור ניסיון</span></span><span class="ln"><span><em>בוואטסאפ.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">נרשמים עד 3.12</span></span><span class="ln"><span>וכל משתתף מקבל</span></span><span class="ln"><span><em>סקיצה בחינם.</em></span></span></div>
+</div>
+<div class="pill"><div class="a">{{WA}}<span>שלחו <b>'מתנה'</b> + שם העסק</span></div><span class="tel">058-7336636</span></div>
+</div>
+<!-- SITE PARTS -->
+<template id="art"><svg viewBox="0 0 400 460" preserveAspectRatio="xMidYMid slice"><rect width="400" height="460" fill="#E9DCC6"/><circle cx="200" cy="210" r="120" fill="#E0A12E" opacity=".85"/><path d="M0 330 Q100 260 200 300 T400 280 V460 H0z" fill="#CDB89A"/><path d="M0 380 Q120 330 230 360 T400 350 V460 H0z" fill="#B59C79"/>
+<g transform="translate(200 318)"><ellipse cx="0" cy="-46" rx="22" ry="52" fill="#7A5230" transform="rotate(-64)"/><ellipse cx="0" cy="-46" rx="22" ry="52" fill="#7A5230" transform="rotate(64)"/><ellipse cx="0" cy="-46" rx="22" ry="52" fill="#A86E12" transform="rotate(-32)"/><ellipse cx="0" cy="-46" rx="22" ry="52" fill="#A86E12" transform="rotate(32)"/><ellipse cx="0" cy="-46" rx="22" ry="52" fill="#2B2420" transform="rotate(0)"/><rect x="-90" y="4" width="180" height="8" rx="4" fill="#2B2420"/></g></svg></template>
+<div id="cam" style="position:absolute;inset:0;z-index:5;transform-origin:20% 88%"><div class="lap" id="lap"><div class="lid"><div class="lscr"><div class="dview" id="dv"><div class="d">
+ <div class="y-nav"><div class="y-brand"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="#E0A12E"><circle cx="12" cy="12" r="6"/></svg></i><div><b>שורש</b><small>סטודיו ליוגה · אור יהודה</small></div></div><div class="menu"><span>שיעורים</span><span>מערכת</span><span>מורות</span><span>צרו קשר</span></div></div>
+ <div class="hero"><div><div class="y-h">שיעורי יוגה<b>בקבוצות קטנות.</b></div><div class="y-p">ויניאסה, הטהה ויוגה למתחילים, בבוקר ובערב. מזרנים ואביזרים בסטודיו.</div><div class="y-wa">{{WA}}<span>לשיעור ניסיון בוואטסאפ</span></div></div><div class="y-art" data-art></div></div>
+ <div class="row"><div><div class="y-sec">מערכת שעות</div><div class="y-t2">השבוע בסטודיו</div><div class="sched"><div>ויניאסה בוקר<span dir="ltr">07:00</span></div><div>הטהה<span dir="ltr">09:30</span></div><div>יוגה למתחילים<span dir="ltr">18:00</span></div><div>יין יוגה<span dir="ltr">20:00</span></div></div></div>
+ <div><div class="y-sec">השיעורים</div><div class="y-t2">מה מתאים לכם?</div><div class="cls"><div>למתחילים<small>קצב רגוע, הסבר על כל תנוחה.</small></div><div>ויניאסה<small>זרימה ונשימה, לבעלי ניסיון.</small></div><div>יין יוגה<small>שיעור ערב איטי ומרגיע.</small></div></div></div></div>
+ <div class="y-foot" style="margin-top:50px">שורש · סטודיו ליוגה · אור יהודה &nbsp;·&nbsp; א׳–ה׳ <span dir="ltr">07:00–21:30</span></div>
+</div></div></div></div><div class="base"></div></div>
+<div class="pp" id="pp"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>20:30</span><span class="bat"></span></div>
+ <div class="mview" id="mv"><div class="m">
+  <div class="y-nav"><div class="y-brand"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="#E0A12E"><circle cx="12" cy="12" r="6"/></svg></i><div><b>שורש</b><small>סטודיו ליוגה · אור יהודה</small></div></div><span class="bg"></span></div>
+  <div class="y-art" data-art></div>
+  <div class="y-h">שיעורי יוגה<b>בקבוצות קטנות.</b></div>
+  <div class="y-p">ויניאסה, הטהה ויוגה למתחילים, בבוקר ובערב.</div>
+  <div class="y-wa">{{WA}}<span>לשיעור ניסיון בוואטסאפ</span></div>
+  <div class="blk"><div class="y-sec">מערכת שעות</div><div class="y-t2">השבוע בסטודיו</div><div class="sched"><div>ויניאסה בוקר<span dir="ltr">07:00</span></div><div>הטהה<span dir="ltr">09:30</span></div><div>יוגה למתחילים<span dir="ltr">18:00</span></div><div>יין יוגה<span dir="ltr">20:00</span></div></div></div>
+  <div class="blk"><div class="y-sec">השיעורים</div><div class="y-t2">מה מתאים לכם?</div><div class="cls"><div>למתחילים<small>קצב רגוע, הסבר על כל תנוחה.</small></div><div>ויניאסה<small>זרימה ונשימה, לבעלי ניסיון.</small></div><div>יין יוגה<small>שיעור ערב איטי ומרגיע.</small></div></div></div>
+  <div class="blk y-foot">א׳–ה׳ <span dir="ltr">07:00–21:30</span> · אור יהודה</div>
+ </div></div>
+</div></div></div>
+</div><div id="end">
+ <div class="e-chip">אתר מלא במתנה לעסק אחד במרכז</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'מתנה'</em></span></span></div>
+ <div id="e0">+ שם העסק, בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3"><b>נרשמים עד 3.12. כל משתתף מקבל סקיצה ראשונה בחינם,</b> בלי התחייבות.<br>ב־4.12 נבחר את העסק שהכי צריך אתר.</div>
+ <div id="e4">הזוכה מקבל אתר מלא, כמו בחבילה.</div>
+</div>
+</div>
+<script>
+document.querySelectorAll('[data-art]').forEach(e=>e.innerHTML=document.getElementById('art').innerHTML);
+(function(){const s=document.getElementById('floor'),hy=1240,cx=540;let g='<defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F95F6" stop-opacity="0"/><stop offset=".25" stop-color="#3F95F6" stop-opacity=".7"/><stop offset="1" stop-color="#3F95F6" stop-opacity=".85"/></linearGradient></defs><g stroke="url(#fg)" stroke-width="2" opacity=".72">';
+for(let i=-18;i<=18;i++){g+=`<line x1="${cx+i*14}" y1="${hy}" x2="${cx+i*240}" y2="1920"/>`}
+for(let k=1;k<12;k++){const y=hy+Math.pow(k/11,2.1)*680;g+=`<line x1="0" y1="${y.toFixed(1)}" x2="1080" y2="${y.toFixed(1)}"/>`}
+g+='</g><ellipse cx="'+cx+'" cy="'+hy+'" rx="600" ry="70" fill="#3F95F6" opacity=".22" filter="blur(30px)"/>';s.innerHTML=g})();
+const $=id=>document.getElementById(id);
+const T=12.0;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.45)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.36));if(pre)a=eo(cl(.6+t/0.3*.4-i*.08));const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.26));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const dH=()=>$('dv').scrollHeight*.668-494, mH=()=>$('mv').scrollHeight*.713-590;
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,2.7,true,t); lines('h2',2.9,5.4,false,t); lines('h3',5.6,8.1,false,t);
+ // smooth scroll with eased stops (3 stops), synced
+ const k=(eio(p(t,0.3,2.4))*0.42+eio(p(t,3.0,5.0))*0.36+eio(p(t,5.6,7.4))*0.22);
+ $('dv').style.transform=`translateY(${-k*dH()}px) scale(.668)`; $('mv').style.transform=`translateY(${-k*mH()}px) scale(.713)`;
+ const z=eio(p(t,2.6,3.1))-eio(p(t,5.3,5.8)); $('cam').style.transform=`translateY(${z*150}px) scale(${1+0.26*z})`;
+ const rise=eo(cl(.55+t/0.6*.45)), out=eio(p(t,8.0,8.5));
+ $('lap').style.transform=`translateY(${(1-rise)*120+out*1200}px)`; $('lap').style.opacity=1-out;
+ $('pp').style.transform=`translateY(${(1-rise)*200+out*1300}px) rotate(0deg)`; $('pp').style.opacity=1-out;
+ const endIn=p(t,8.2,8.55); $('main').style.opacity=1-endIn; $('fict').style.opacity=1-endIn;
+ const e=$('end'); e.style.display=t>=8.2?'block':'none';
+ const ea=eo(p(t,8.25,8.6)); e.querySelector('.e-chip').style.opacity=ea; e.querySelector('.e-chip').style.transform=`translateY(${(1-ea)*30}px)`;
+ e.querySelectorAll('.ln>span').forEach((sp,i)=>{const a=eo(p(t,8.35+i*0.09,8.75+i*0.09));sp.style.transform=`translateY(${(1-a)*110}%)`});
+ [['e0',8.6],['e1',8.8],['e3',9.05],['e4',9.25]].forEach(([id,a0])=>{const a=eo(p(t,a0,a0+0.4));$(id).style.opacity=a;$(id).style.transform=`translateY(${(1-a)*40}px)`});
+};
+window.T=T;
+if(!location.search.includes('rec')){let s=performance.now();(function f(){render(((performance.now()-s)/1000)%T);requestAnimationFrame(f)})()} else render(0);
+</script></body></html>

@@ -1,0 +1,152 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<!-- REEL26 (30.11) PSYCHOLOGISTS + BF LAST DAY (code קליניקה). Format 11 "אמונה שגויה" ("אתם לא צריכים אתר של 10,000 ₪"). NEW look: SOLID BRAND-BLUE stage (no navy, no floor) with fine white grid, giant white type, navy highlight blocks; price slot 10,000 → 2,900 → 2,490; then macro close-up of the WhatsApp button on a psychologist concept site that zooms out to the full phone; navy end card. Deterministic render(t). -->
+<style>
+html,body{width:1080px;height:1920px;overflow:hidden;background:#2563EB;margin:0}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(70% 45% at 70% 30%,rgba(255,255,255,.18),transparent 70%),radial-gradient(80% 50% at 20% 100%,rgba(11,19,36,.35),transparent 70%),linear-gradient(160deg,#2F6FF0,#1D4FD8 70%);color:#fff}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.08) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:radial-gradient(90% 80% at 50% 45%,#000 40%,transparent 95%)}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#fff}.stage>.logo .wm small{font-size:14px;color:#fff;opacity:.85}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.85);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+.chip{position:absolute;top:334px;right:90px;z-index:8;display:inline-flex;align-items:center;gap:12px;background:#0B1324;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:8}
+.H{position:absolute;top:0;right:0;font:900 118px/1.0 Heebo;letter-spacing:-.03em;white-space:nowrap}
+.H .lt{font-weight:300;font-size:62px;display:block;margin-bottom:8px}
+.H em{font-style:normal;background:#0B1324;padding:0 18px;border-radius:14px;box-decoration-break:clone}
+.H s{text-decoration-thickness:12px;text-decoration-color:#0B1324}
+.ln{display:block;overflow:hidden;padding:0 30px 16px;margin:0 -30px -10px}.ln>span{display:block}
+.pill{position:absolute;top:1640px;right:90px;left:90px;z-index:8;display:flex;align-items:center;justify-content:space-between;background:#fff;color:#0B1324;border-radius:30px;padding:24px 34px;box-shadow:0 26px 50px -20px rgba(11,19,36,.6)}
+.pill .a{display:flex;align-items:center;gap:14px;font:600 34px/1 Heebo}.pill .a b{font-weight:900}
+.pill svg{width:50px;height:50px;color:#25D366}
+.pill .tel{font:900 56px/1 Heebo;direction:ltr;display:inline-block;position:static;opacity:1;color:#0B1324}
+/* price slot */
+.slot{position:absolute;top:860px;right:90px;left:90px;height:620px;z-index:6}
+.pr{position:absolute;right:0;font:900 200px/1 Heebo;letter-spacing:-.04em;white-space:nowrap;direction:rtl}
+.pr.old{color:rgba(255,255,255,.55)}.pr.old .x{position:absolute;right:-10px;left:-10px;top:52%;height:16px;background:#0B1324;border-radius:8px;transform-origin:100% 50%}
+#p3{color:#fff;text-shadow:0 0 60px rgba(255,255,255,.45)}
+.today{position:absolute;right:0;display:inline-flex;align-items:center;gap:12px;background:#fff;color:#1D4FD8;font:900 44px/1 Heebo;padding:18px 30px;border-radius:99px}
+/* phone */
+.pp{position:absolute;left:300px;top:820px;width:480px;height:980px;z-index:5;transform-origin:50% 62%;filter:drop-shadow(0 50px 60px rgba(11,19,36,.55))}
+.phone{width:480px;height:980px;border-radius:72px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:16px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:448px;height:948px;border-radius:58px;overflow:hidden;position:relative;background:#EEE8DF;color:#24303F}
+.notch{position:absolute;top:20px;left:50%;margin-left:-60px;width:120px;height:35px;border-radius:18px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:68px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:14px 42px 0;direction:ltr;font:700 20px/1 Heebo;background:#EEE8DF}
+.sb .bat{width:30px;height:14px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;right:0}
+.s-nav{padding:82px 26px 16px;display:flex;justify-content:space-between;align-items:center}
+.s-brand b{font:800 30px/1 Heebo;display:block}.s-brand small{font:500 14px/1 Heebo;color:#8A6A2E;display:block;margin-top:6px}
+.bg{width:26px;height:16px;border-top:2.5px solid currentColor;border-bottom:2.5px solid currentColor;position:relative}.bg:after{content:"";position:absolute;top:5px;left:0;right:0;border-top:2.5px solid currentColor}
+.s-hero{margin:0 16px;height:270px;border-radius:26px;overflow:hidden;position:relative}
+.s-hero svg{position:absolute;inset:0;width:100%;height:100%}
+.s-h{font:300 42px/1.08 Heebo;padding:24px 26px 0}.s-h b{font-weight:800;color:#B98A3E}
+.s-p{font:400 18px/1.5 Heebo;color:#556070;padding:10px 26px 0}
+.s-wa{margin:20px 26px 0;display:flex;align-items:center;justify-content:center;gap:10px;background:#24303F;color:#fff;font:800 21px/1 Heebo;padding:20px;border-radius:16px;position:relative}
+.s-wa svg{width:26px;height:26px;color:#25D366}
+.s-tags{display:flex;gap:8px;padding:16px 26px 0}.s-tags span{font:700 15px/1 Heebo;padding:10px 14px;border-radius:99px;border:1.5px solid #CFC5B5}
+.s-box{margin:18px 26px 0;display:flex;justify-content:space-between;font:700 17px/1 Heebo;background:#E2DACD;border-radius:14px;padding:16px}
+.tap{position:absolute;width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.55);border:3px solid #fff;z-index:30;left:189px;top:577px;opacity:0;box-shadow:0 0 30px rgba(255,255,255,.8)}
+.ripple{position:absolute;width:70px;height:70px;border-radius:50%;border:4px solid #25D366;z-index:29;left:189px;top:577px;opacity:0}
+.feat{position:absolute;top:860px;right:90px;z-index:7;display:flex;flex-direction:column;gap:18px}
+.feat span{display:inline-flex;align-items:center;gap:14px;background:rgba(11,19,36,.85);font:700 34px/1 Heebo;padding:18px 26px;border-radius:99px;width:max-content}
+.feat span:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+/* end */
+#end{position:absolute;inset:0;z-index:10;display:none;background:radial-gradient(60% 40% at 50% 40%,rgba(63,149,246,.35),transparent 70%),#060B17}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.e-chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.e-h{position:absolute;top:450px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 50px/1.2 Heebo;color:rgba(255,255,255,.9)}
+#e1{position:absolute;top:700px;right:90px;left:90px;padding:44px 40px;border-radius:34px;background:#2563EB;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:84px;height:84px;color:#fff}#e1 span{font:900 112px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:980px;right:90px;left:90px;font:600 46px/1.4 Heebo;color:rgba(255,255,255,.88)}
+#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1200px;right:90px;left:90px;font:900 110px/1 Heebo;text-shadow:0 0 40px rgba(63,149,246,.6)}#e4 small{display:block;font:600 42px/1.3 Heebo;color:#fff;margin-top:14px;text-shadow:none}#e4 s{text-decoration-thickness:4px}
+#prog{position:absolute;left:0;top:0;height:6px;background:#fff;z-index:12}
+</style></head><body>
+<div class="stage grain on-dark">
+<div class="grid"></div>
+<div id="prog"></div>
+{{LOGO_W}}
+<div class="fict" id="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">בלאק פריידיי · היום יום אחרון</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">פסיכולוגים:</span></span><span class="ln"><span>אתם לא צריכים</span></span><span class="ln"><span>אתר של <em>10,000 ₪</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">אתר לקליניקה,</span></span><span class="ln"><span>מחיר קבוע.</span></span><span class="ln"><span><em>והיום</em> בהנחה.</span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">מטופל מחפש אתכם,</span></span><span class="ln"><span>וכותב לכם בשקט</span></span><span class="ln"><span><em>בוואטסאפ.</em></span></span></div>
+</div>
+<div class="slot" id="slot">
+ <div class="pr old" id="p1" style="top:0;font-size:150px">10,000 ₪?</div>
+ <div class="pr old" id="p2" style="top:200px">2,900 ₪<i class="x"></i></div>
+ <div class="pr" id="p3" style="top:400px">2,490 ₪</div>
+ <div class="today" id="tdy" style="top:640px">רק היום, עד 23:59</div>
+</div>
+<div class="pill" id="pill"><div class="a">{{WA}}<span>שלחו <b>'קליניקה'</b></span></div><span class="tel">058-7336636</span></div>
+</div>
+<div class="pp" id="pp"><div class="phone"><div class="scr">
+ <div class="notch"></div><div class="sb"><span>15:00</span><span class="bat"></span></div>
+ <div class="view">
+  <div class="s-nav"><div class="s-brand"><b>חדר שקט</b><small>פסיכולוגיה קלינית · שוהם</small></div><span class="bg"></span></div>
+  <div class="s-hero"><svg viewBox="0 0 416 270" preserveAspectRatio="xMidYMid slice">
+   <rect width="416" height="270" fill="#D9CFBF"/>
+   <rect x="232" y="28" width="150" height="176" rx="6" fill="#F4EFE7"/><rect x="232" y="28" width="150" height="176" rx="6" fill="none" stroke="#24303F" stroke-width="5"/><path d="M307 28v176M232 116h150" stroke="#24303F" stroke-width="4"/>
+   <circle cx="350" cy="64" r="20" fill="#F2D79B"/>
+   <rect y="204" width="416" height="66" fill="#C7BBA7"/>
+   <g transform="translate(40 110)"><rect x="0" y="40" width="150" height="70" rx="22" fill="#24303F"/><rect x="10" y="0" width="130" height="70" rx="26" fill="#2F3D50"/><rect x="-12" y="46" width="30" height="60" rx="14" fill="#2F3D50"/><rect x="132" y="46" width="30" height="60" rx="14" fill="#2F3D50"/><rect x="18" y="108" width="8" height="26" fill="#24303F"/><rect x="124" y="108" width="8" height="26" fill="#24303F"/></g>
+   <g transform="translate(206 150)"><rect x="0" y="40" width="14" height="22" rx="3" fill="#B98A3E"/><path d="M7 40c-20-18-16-40 0-44c16 4 20 26 0 44z" fill="#6E7F5A"/></g>
+  </svg></div>
+  <div class="s-h">מקום בטוח<br><b>לדבר.</b></div>
+  <div class="s-p">טיפול פרטני וזוגי, בקליניקה בשוהם ואונליין.</div>
+  <div class="s-wa">{{WA}}<span>לתיאום שיחה ראשונה</span></div>
+  <div class="s-tags"><span>טיפול פרטני</span><span>טיפול זוגי</span><span>אונליין</span></div>
+  <div class="s-box"><span>א׳–ה׳</span><span dir="ltr">08:00–20:00</span></div>
+ </div>
+ <div class="ripple" id="rip"></div><div class="tap" id="tap"></div>
+</div></div></div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">בלאק פריידיי נגמר הלילה</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'קליניקה'</em></span></span></div>
+ <div id="e0">+ שם הקליניקה, בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3"><b>סקיצה ראשונה בחינם,</b> בלי התחייבות.<br>רואים את האתר לפני שמשלמים.</div>
+ <div id="e4">2,490 ₪<small>במקום <s>2,900 ₪</s>, עד 23:59</small></div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const T=12.0;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.45)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.36));if(pre)a=eo(cl(.6+t/0.3*.4-i*.08));const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.26));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,2.9,true,t); lines('h2',3.1,5.3,false,t); lines('h3',7.45,8.3,false,t);
+ // slot: prices drop in and get crossed
+ const so=eio(p(t,5.2,5.6)); $('slot').style.opacity=1-so; $('slot').style.transform=`translateY(${-so*80}px)`;
+ [['p1',0.0,1.2],['p2',1.6,2.7],['p3',3.2,99]].forEach(([id,a0,x0],i)=>{const a=eo(i==0?cl(.6+t/0.3*.4):p(t,a0,a0+0.35));const el=$(id);el.style.opacity=a;el.style.transform=`translateY(${(1-a)*60}px) scale(${i==2?1+0.06*Math.sin(cl((t-3.2)/0.5)*Math.PI):1})`;
+   const x=el.querySelector('.x'); if(x) x.style.transform=`scaleX(${eo(p(t,x0,x0+0.3))})`});
+ const ta=eo(p(t,3.6,3.95)); $('tdy').style.opacity=ta; $('tdy').style.transform=`translateY(${(1-ta)*30}px)`;
+ // phone: from 5.4 macro close-up on WA button, zoom out
+ const pin=eo(p(t,5.3,5.8)), zo=eio(p(t,6.3,7.6)), out=eio(p(t,8.3,8.8));
+ const sc=2.25-(2.25-0.92)*zo;
+ const ty=(1-pin)*900 + (1-zo)*(-500) + zo*60 + out*1400;
+ $('pp').style.transform=`translateY(${ty}px) scale(${sc})`; $('pp').style.opacity=t<5.3?0:1-out;
+ $('pp').style.transformOrigin='50% 62%';
+ // tap at 7.0 after zoom mostly done? tap during closeup at 5.95
+ const tp=p(t,5.8,6.25); $('tap').style.opacity=(t>5.8&&t<6.4)?(1-p(t,6.2,6.4)):0; $('tap').style.transform=`scale(${1-0.25*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,6.0,6.7); $('rip').style.opacity=(t>6.0&&t<6.7)?1-rp:0; $('rip').style.transform=`scale(${1+rp*2.2})`;
+ const cf=Math.min(p(t,5.2,5.4),1-p(t,7.0,7.3)); document.querySelector('#main .chip').style.opacity=1-cf; $('fict').style.opacity=1-cf; document.querySelector('.stage>.logo').style.opacity=1-cf;
+ // main fade at end
+ const endIn=p(t,8.5,8.85); $('main').style.opacity=1-endIn; if(t>8.5) $('fict').style.opacity=1-endIn;
+ const e=$('end'); e.style.display=t>=8.5?'block':'none'; e.style.opacity=endIn;
+ const ea=eo(p(t,8.55,8.9)); e.querySelector('.e-chip').style.opacity=ea; e.querySelector('.e-chip').style.transform=`translateY(${(1-ea)*30}px)`;
+ e.querySelectorAll('.ln>span').forEach((sp,i)=>{const a=eo(p(t,8.65+i*0.09,9.05+i*0.09));sp.style.transform=`translateY(${(1-a)*110}%)`});
+ [['e0',8.85],['e1',9.0],['e3',9.2],['e4',9.4]].forEach(([id,a0])=>{const a=eo(p(t,a0,a0+0.4));$(id).style.opacity=a;$(id).style.transform=`translateY(${(1-a)*40}px)`});
+};
+window.T=T;
+if(!location.search.includes('rec')){let s=performance.now();(function f(){render(((performance.now()-s)/1000)%T);requestAnimationFrame(f)})()} else render(0);
+</script></body></html>

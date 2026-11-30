@@ -1,0 +1,81 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST (30.11) speech therapists + BF LAST DAY (code דיבור). NEW "calendar page" layout: glass tear-off calendar sheet (30 נובמבר, יום אחרון) with price on the left, straight phone right with a speech-therapy concept site, full-width CTA band. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(50% 36% at 68% 58%,rgba(63,149,246,.32),transparent 70%),radial-gradient(60% 30% at 0% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+#floor{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:7}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;font:800 32px/1 Heebo;padding:15px 28px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.45)}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#fff}
+.h1{position:absolute;top:166px;right:90px;left:90px;font:900 104px/1.02 Heebo;letter-spacing:-.025em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+.h1 .lt{font-weight:300;display:block;font-size:64px;margin-bottom:10px;color:rgba(255,255,255,.9)}
+/* calendar */
+.cal{position:absolute;left:90px;top:478px;width:400px;z-index:4;border-radius:34px;overflow:hidden;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);box-shadow:0 40px 70px -30px rgba(0,0,0,.7),0 0 60px rgba(63,149,246,.18)}
+.cal .top{background:linear-gradient(90deg,#1D4FD8,#2563EB);padding:22px 0;text-align:center;font:800 38px/1 Heebo;position:relative}
+.cal .rings{position:absolute;top:-14px;left:0;right:0;display:flex;justify-content:space-around;padding:0 70px}
+.cal .rings i{width:16px;height:34px;border-radius:9px;background:#0B1324;border:3px solid #9FB4D6}
+.cal .d{font:900 184px/.9 Heebo;text-align:center;padding:24px 0 0;letter-spacing:-.04em;text-shadow:0 0 50px rgba(63,149,246,.5)}
+.cal .w{text-align:center;font:500 32px/1 Heebo;color:rgba(255,255,255,.85);padding:6px 0 0}
+.cal .last{margin:18px auto 24px;display:table;background:#fff;color:#0B1324;font:900 36px/1 Heebo;padding:14px 28px;border-radius:99px}
+.price{position:absolute;left:90px;top:908px;width:400px;text-align:center;z-index:4}
+.price b{font:900 88px/1 Heebo;white-space:nowrap;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.price small{display:block;font:600 30px/1 Heebo;color:rgba(255,255,255,.82);margin-top:6px}.price s{text-decoration-thickness:4px}
+/* phone */
+#ph{position:absolute;right:96px;top:470px;width:410px;height:620px;z-index:5;filter:drop-shadow(0 46px 56px rgba(0,0,0,.65)) drop-shadow(0 0 60px rgba(63,149,246,.3))}
+.phone{width:410px;height:834px;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:60px 60px 0 0;height:586px}
+.scr{width:384px;height:808px;border-radius:48px;overflow:hidden;position:relative;background:#FDF1E7}
+.notch{position:absolute;top:18px;left:50%;margin-left:-50px;width:100px;height:29px;border-radius:16px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:58px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 34px 0;direction:ltr;font:700 18px/1 Heebo;color:#1D3B36;background:#FDF1E7}
+.sb .bat{width:27px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:390px;transform:scale(.985);transform-origin:0 0;color:#1D3B36}
+.c-nav{padding:68px 22px 14px;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:38px;height:38px;border-radius:50%;background:#E8735A;display:grid;place-items:center}.c-brand i svg{width:24px;height:24px}
+.c-brand b{font:900 26px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#B4533D;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.5px solid currentColor;border-bottom:2.5px solid currentColor;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid currentColor}
+.hero{margin:0 14px;height:214px;border-radius:22px;overflow:hidden;position:relative;background:#1D3B36}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-h{font:900 34px/1.08 Heebo;padding:18px 22px 0}.c-h em{font-style:normal;background:linear-gradient(transparent 58%,#F9C9B5 58%)}
+.c-p{font:400 15px/1.5 Heebo;color:#4A5568;padding:8px 22px 0}
+.c-wa{margin:14px 22px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+.hrs{margin:14px 22px 0;display:flex;justify-content:space-between;font:700 15px/1 Heebo;background:#F7DDCF;border-radius:12px;padding:14px}
+.subj{display:flex;gap:8px;padding:14px 22px 0;flex-wrap:wrap}.subj span{font:700 14px/1 Heebo;padding:9px 13px;border-radius:99px;background:#F7DDCF;color:#1D3B36}
+/* CTA band */
+.band{position:absolute;left:60px;right:60px;top:1078px;height:126px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:6;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 34px/1.15 Heebo}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}
+.band .tel{font:900 64px/1 Heebo;direction:ltr;white-space:nowrap}
+.fict{position:absolute;top:1278px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+</style></head><body>
+<section class="slide grain on-dark">
+<svg id="floor" viewBox="0 0 1080 1350"></svg>
+{{LOGO_D}}
+<div class="eb">בלאק פריידיי · נגמר הלילה</div>
+<div class="h1"><span class="lt">קלינאיות וקלינאי תקשורת:</span>אתר לקליניקה.<br><em>רק</em> עד הלילה.</div>
+<div class="cal"><div class="top"><div class="rings"><i></i><i></i></div>נובמבר</div><div class="d">30</div><div class="w">יום שני</div><div class="last">עד 23:59</div></div>
+<div class="price"><b>2,490 ₪</b><small>במקום <s>2,900 ₪</s></small></div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>12:30</span><span class="bat"></span></div>
+<div class="view">
+  <div class="c-nav"><div class="c-brand"><i><svg viewBox="0 0 24 24" fill="#fff"><path d="M4 5h16a1 1 0 011 1v9a1 1 0 01-1 1h-9l-5 4v-4H4a1 1 0 01-1-1V6a1 1 0 011-1z"/></svg></i><div><b>מילה</b><small>קלינאית תקשורת · גני תקווה</small></div></div><span class="bg"></span></div>
+  <div class="hero"><svg viewBox="0 0 362 214" preserveAspectRatio="xMidYMid slice">
+   <rect width="362" height="214" fill="#1D3B36"/><circle cx="290" cy="30" r="110" fill="#E8735A" opacity=".16"/>
+   <g transform="translate(40 40)"><path d="M0 10a10 10 0 0110-10h110a10 10 0 0110 10v46a10 10 0 01-10 10H40l-18 16V66H10A10 10 0 010 56z" fill="#FDF1E7"/><text x="66" y="44" font-family="Heebo" font-weight="900" font-size="30" fill="#1D3B36" text-anchor="middle">אַבָּא</text></g>
+   <g transform="translate(196 92)"><path d="M0 10a10 10 0 0110-10h110a10 10 0 0110 10v46a10 10 0 01-10 10H96v16L78 66H10A10 10 0 010 56z" fill="#E8735A"/><text x="66" y="44" font-family="Heebo" font-weight="900" font-size="30" fill="#fff" text-anchor="middle">בַּלּוֹן</text></g>
+   <g fill="#F9C9B5"><circle cx="70" cy="170" r="8"/><circle cx="96" cy="176" r="5"/><circle cx="118" cy="168" r="11"/></g>
+  </svg></div>
+  <div class="c-h">כל מילה<br><em>היא צעד.</em></div>
+  <div class="c-p">טיפול בשפה ובדיבור לילדים, בקליניקה ובגן.</div>
+  <div class="c-wa">{{WA}}<span>שיחת היכרות בוואטסאפ</span></div>
+  <div class="subj"><span>גיל הרך</span><span>גמגום</span><span>היגוי</span></div>
+  <div class="hrs"><span>א׳–ה׳</span><span dir="ltr">08:00–19:00</span></div>
+</div>
+</div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>"דיבור"</b><br>לסקיצה ראשונה בחינם:</span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section>
+<script>
+(function(){const s=document.getElementById('floor'),hy=900,cx=760;let g='<defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F95F6" stop-opacity="0"/><stop offset=".25" stop-color="#3F95F6" stop-opacity=".7"/><stop offset="1" stop-color="#3F95F6" stop-opacity=".85"/></linearGradient></defs><g stroke="url(#fg)" stroke-width="2" opacity=".72">';
+for(let i=-16;i<=16;i++){g+=`<line x1="${cx+i*14}" y1="${hy}" x2="${cx+i*240}" y2="1350"/>`}
+for(let k=1;k<11;k++){const y=hy+Math.pow(k/10,2.1)*450;g+=`<line x1="0" y1="${y.toFixed(1)}" x2="1080" y2="${y.toFixed(1)}"/>`}
+g+='</g><ellipse cx="'+cx+'" cy="'+hy+'" rx="560" ry="60" fill="#3F95F6" opacity=".22" filter="blur(30px)"/>';s.innerHTML=g})();
+</script></body></html>
