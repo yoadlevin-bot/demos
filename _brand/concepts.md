@@ -25,3 +25,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | שורה תחתונה | accountant / tax office | גבעת שמואל | white #FFFFFF + charcoal #1C1F24 + tomato #E4572E, bar-chart hero | post-receipt | POST 29.11 |
 | דופק | personal trainer (1:1, pairs, park) | בת ים | black #0E0F0C + lime #C6F432, kettlebell hero | reel24 | REEL 29.11 |
 | עלה | clinical dietitian | יהוד | A: cream #F4F0E6 + olive #2F3A1F/#6B7A3A, arch plate hero; B: white + coral #F25C3B, icon cards | reel25 | REEL2 29.11 |
+| מילה | speech therapist (kids, language/stutter/articulation) | גני תקווה | peach #FDF1E7 + forest ink #1D3B36 + coral #E8735A, speech-bubble icon, nikud bubbles hero | post-speech | POST 30.11 |
+| חדר שקט | clinical psychologist (individual, couples, online) | שוהם | sand #EEE8DF + ink #24303F + ochre #B98A3E, armchair + window hero | reel26 | REEL 30.11 |
+| שורש | yoga studio (vinyasa, hatha, beginners, yin) | אור יהודה | ivory #F7F3EC + brown #2B2420 + saffron #E0A12E, sun/hills/lotus arch hero, desktop+mobile layouts | reel27 | REEL2 30.11 |
