@@ -17,3 +17,5 @@ Note (24.11): pool now 6 tracks. Pixabay/FreePD/archive.org are blocked from the
 | levin-fresh-choice.mp3 | synth.py, 29.11 (key 65, calm) | 104 | light, fresh (A/B, clinics, giveaway) | REEL2 29.11 |
 Pool is 13 tracks (29.11).
 Reuse 30.11 (pool 13, no new track today): levin-neon-pulse → REEL 30.11 (BF last day); levin-blueprint-build → REEL2 30.11 (yoga scroll + giveaway).
+| levin-open-map.mp3 | synth.py, 01.12 (minor, key 56, calm) | 108 | curious, steady (search / Google scenes, explainers) | REEL2 01.12 |
+Reuse 01.12: levin-gift-bounce (regenerated, key 62, 112bpm) → REEL 01.12 (giveaway). Pool is 14 tracks.

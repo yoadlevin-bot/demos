@@ -28,3 +28,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | מילה | speech therapist (kids, language/stutter/articulation) | גני תקווה | peach #FDF1E7 + forest ink #1D3B36 + coral #E8735A, speech-bubble icon, nikud bubbles hero | post-speech | POST 30.11 |
 | חדר שקט | clinical psychologist (individual, couples, online) | שוהם | sand #EEE8DF + ink #24303F + ochre #B98A3E, armchair + window hero | reel26 | REEL 30.11 |
 | שורש | yoga studio (vinyasa, hatha, beginners, yin) | אור יהודה | ivory #F7F3EC + brown #2B2420 + saffron #E0A12E, sun/hills/lotus arch hero, desktop+mobile layouts | reel27 | REEL2 30.11 |
+| יסוד | lawyers, real estate / property law | ראשון לציון | off-white #FBFAF7 + deep green #14342B + brass #A8834A, house icon, city-blocks hero | post-miluim2 | POST 01.12 |
+| ציר | physiotherapy clinic (orthopedic, sports, back/neck) | יבנה | warm off-white #F5F3EE + charcoal #222 + terracotta #C2563A, figure-on-mat hero | reel28 | REEL 01.12 |
+| מדידה | real-estate appraiser (bank, taxation, betterment levy) | באר יעקב | white + slate #2B3440 + amber #F2B84B, house-with-dimension-lines hero | reel29 | REEL2 01.12 |
