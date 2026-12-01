@@ -9,3 +9,4 @@ package.json
 package-lock.json
 post-*.html
 !*.tpl.html
+board/
