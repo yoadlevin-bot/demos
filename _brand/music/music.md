@@ -22,3 +22,14 @@ Reuse 01.12: levin-gift-bounce (regenerated, key 62, 112bpm) → REEL 01.12 (giv
 | levin-snap-build.mp3 | synth.py, 02.12 (key 61, energetic) | 120 | punchy, constructive (build / giveaway) | REEL 02.12 |
 | levin-night-quote.mp3 | synth.py, 02.12 (minor-7ths, key 57, calm) | 94 | night, calm (POV evening, services) | REEL2 02.12 |
 Pool is 16 tracks (02.12).
+
+## v2 (02.12.2026): sampled instruments
+Yoad (02.12): "המוזיקת רקע גרועה... בכל הסרטונים". The raw saw-synth tracks above are retired. New tracks are composed in compose.py and rendered with real sampled instruments from the GeneralUser GS SoundFont (license: free for private and commercial music, https://github.com/mrbumpy409/GeneralUser-GS; clone with git, the sf2 is not stored here), mastered to -14 LUFS. Files in music/v2/. Use only the tracks Yoad approves.
+| File | BPM | Instruments | Mood / use |
+|---|---|---|---|
+| v2/levin-uplift.mp3 | 118 | Rhodes, synth bass, warm pad, vibraphone hook, four-on-the-floor | bright pop: offers, giveaways |
+| v2/levin-lofi-night.mp3 | 84 swing | Rhodes 7th chords, upright bass, vibes, lo-fi kit | calm: POV evening, clinics |
+| v2/levin-drive.mp3 | 124 | 8th synth bass, pizzicato arp, pad | tension → release: Google / mistake reels |
+| v2/levin-ukulele-sun.mp3 | 112 | strummed nylon guitar, glockenspiel, shaker | happy: giveaway, Pixel |
+| v2/levin-clean-piano.mp3 | 100 | piano arpeggio, strings, bass, light kit | clean: explainers, checklists |
+| v2/levin-marimba-pop.mp3 | 108 | marimba, synth bass, pad, pop kit | playful: A/B, guess, Pixel |
