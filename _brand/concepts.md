@@ -31,3 +31,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | יסוד | lawyers, real estate / property law | ראשון לציון | off-white #FBFAF7 + deep green #14342B + brass #A8834A, house icon, city-blocks hero | post-miluim2 | POST 01.12 |
 | ציר | physiotherapy clinic (orthopedic, sports, back/neck) | יבנה | warm off-white #F5F3EE + charcoal #222 + terracotta #C2563A, figure-on-mat hero | reel28 | REEL 01.12 |
 | מדידה | real-estate appraiser (bank, taxation, betterment levy) | באר יעקב | white + slate #2B3440 + amber #F2B84B, house-with-dimension-lines hero | reel29 | REEL2 01.12 |
+| מפתח | mortgage advisor (routes, refinancing) | חולון | cream #FBF8F2 + burgundy #6E1F2B + sand #E9DCC7 + gold #C49A45, house + key hero | post-mort | POST 02.12 |
+| ענבר | cosmetician (facials, lashes, hair removal) | נס ציונה | ivory #FAF6F1 + ink #2A2522 + clay pink #D9897A, products hero | reel30 | REEL 02.12 |
+| צוק ביטוחים | insurance agency (car, home, business) | ראשון לציון | off-white #F7F8F6 + deep teal #0F4C4A + salmon #F08A6B, shield icon | reel31 | REEL2 02.12 |
