@@ -1,0 +1,106 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<!-- REEL PIXEL #1 (draft 02.12): intro reel for the mascot Pixel (פיקסל). Pixel hovers center, speaks in speech bubbles (no voice; signature "beep" on each bubble), ends holding the WhatsApp card. Code word פיקסל. Deterministic render(t). -->
+<style>
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050913;margin:0}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(50% 34% at 50% 58%,rgba(63,149,246,.42),transparent 70%),#050913;color:#fff}
+.dots{position:absolute;inset:-40px;background-image:radial-gradient(rgba(140,180,255,.3) 2.2px,transparent 2.6px);background-size:44px 44px;-webkit-mask-image:radial-gradient(60% 46% at 50% 58%,#000 30%,transparent 100%)}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.chip{position:absolute;top:334px;right:90px;z-index:8;display:inline-flex;align-items:center;gap:12px;background:#fff;color:#0B1324;font:800 34px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.45)}
+.chip i{width:12px;height:12px;border-radius:50%;background:#2563EB;box-shadow:0 0 0 6px rgba(37,99,235,.2)}
+.who{position:absolute;top:262px;left:90px;z-index:9;font:700 28px/1 Heebo;color:rgba(255,255,255,.8);display:flex;gap:10px;align-items:center}
+.who:before{content:"";width:10px;height:10px;border-radius:50%;background:#8FE3FF;box-shadow:0 0 12px #8FE3FF}
+#px{position:absolute;left:225px;top:660px;width:630px;height:712px;z-index:5;transform-origin:50% 60%}
+#px svg{width:100%;height:100%}
+.bub{position:absolute;right:90px;left:90px;top:470px;z-index:7;min-height:250px;display:flex;align-items:center}
+.bub .in{position:relative;background:#fff;color:#0B1324;border-radius:44px;padding:40px 48px;font:900 76px/1.08 Heebo;letter-spacing:-.02em;box-shadow:0 30px 60px -20px rgba(0,0,0,.7),0 0 60px rgba(63,149,246,.35);transform-origin:40% 100%}
+.bub .in:after{content:"";position:absolute;bottom:-34px;left:300px;border:22px solid transparent;border-top:24px solid #fff;border-left:30px solid #fff}
+.bub em{font-style:normal;color:#2563EB}
+.bub small{display:block;font:600 40px/1.25 Heebo;color:#33405A;margin-top:12px;letter-spacing:0}
+.pill{position:absolute;top:1450px;right:90px;left:90px;z-index:8;display:flex;align-items:center;justify-content:space-between;background:#fff;color:#0B1324;border-radius:30px;padding:24px 34px;box-shadow:0 26px 60px -20px rgba(0,0,0,.8),0 0 50px rgba(63,149,246,.35)}
+.pill .a{display:flex;align-items:center;gap:14px;font:600 32px/1 Heebo;white-space:nowrap}.pill .a b{font-weight:900}
+.pill svg{width:50px;height:50px;color:#25D366}
+.pill .tel{font:900 54px/1 Heebo;direction:ltr;white-space:nowrap;display:inline-block;position:static;opacity:1;color:#0B1324}
+#end{position:absolute;inset:0;z-index:10;display:none;background:radial-gradient(60% 40% at 50% 42%,rgba(63,149,246,.32),transparent 70%),#050913}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#fff;color:#0B1324;font:800 36px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-chip i{width:12px;height:12px;border-radius:50%;background:#2563EB}
+.e-h{position:absolute;top:450px;right:90px;left:60px;font:900 120px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 50px/1.2 Heebo;color:rgba(255,255,255,.9)}
+#e1{position:absolute;top:700px;right:90px;left:90px;padding:44px 40px;border-radius:34px;background:#2563EB;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:84px;height:84px;color:#fff}#e1 span{font:900 112px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:960px;right:90px;left:480px;font:600 44px/1.4 Heebo;color:rgba(255,255,255,.88)}
+#e3 b{color:#fff;font-weight:900}
+#epx{position:absolute;left:40px;top:930px;width:480px;height:543px}
+#epx svg{width:100%;height:100%}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:12;box-shadow:0 0 12px #3F95F6}
+.ln{display:block;overflow:hidden;padding:0 30px 16px;margin:0 -30px -10px}.ln>span{display:block}
+</style></head><body>
+<div class="stage grain on-dark">
+<div class="dots" id="dots"></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="who" id="who">פיקסל, הדמות של הסטודיו</div>
+<div id="main">
+<div class="chip"><i></i>סקיצה ראשונה בחינם · 2,900 ₪ מחיר קבוע</div>
+<div class="bub" id="b1"><div class="in">היי! אני <em>פיקסל.</em><small>ואני בונה אתרים לעסקים קטנים.</small></div></div>
+<div class="bub" id="b2"><div class="in">שלחו לי <em>שם עסק,</em><small>ואחזור אליכם עם סקיצה של האתר.</small></div></div>
+<div class="bub" id="b3"><div class="in">רואים את האתר<br><em>לפני שמשלמים.</em></div></div>
+<div id="px"></div>
+<div class="pill" id="pill"><div class="a">{{WA}}<span>שלחו <b>״פיקסל״</b> + שם העסק</span></div><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip"><i></i>2,900 ₪ · מחיר קבוע</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״פיקסל״</em></span></span></div>
+ <div id="e0">+ שם העסק, בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3"><b>סקיצה ראשונה בחינם,</b><br>בלי התחייבות.</div>
+ <div id="epx"></div>
+</div>
+</div>
+<script src="pixel.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const T=10.5;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const B=[['b1',0.0,2.55],['b2',2.75,5.05],['b3',5.25,7.45]];
+window.BEEPS=[0.05,2.75,5.25,7.6];
+let lastKey='',lastEnd='';
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ $('dots').style.transform=`translateY(${-t*6}px)`;
+ // bubbles
+ B.forEach(([id,a,b])=>{const el=$(id),i=back(p(t,a,a+0.4)),o=eio(p(t,b-0.2,b));const on=t>=a-0.01&&t<b;el.style.display=on?'flex':'none';
+   el.querySelector('.in').style.transform=`scale(${(a<0.2?Math.max(.55,i):i)*(1-o*0.2)})`;el.style.opacity=(a<0.2?Math.max(.55,cl(i*2)):cl(i*2))*(1-o)});
+ // pixel pose by phase
+ let eyes='open',hl=[28,290],hr=[372,290],extra='';
+ const wave=Math.sin(t*9);
+ if(t<2.55){eyes=(t>0.4&&t<2.3)?'happy':'open';hr=[372+wave*14,96+Math.cos(t*9)*10];}
+ else if(t<5.05){eyes='open';hr=[340,300];extra=MINI;hl=[30,260+Math.sin(t*3)*10];}
+ else if(t<7.45){eyes=(t>5.6&&t<6.3)?'wink':'heart';hl=[20,150+Math.sin(t*4)*8];hr=[380,150-Math.sin(t*4)*8];}
+ // blink
+ const bl=[1.0,3.9,6.9].some(b=>t>b&&t<b+0.12); if(bl&&eyes==='open')eyes='closed';
+ const key=[eyes,hl.map(Math.round),hr.map(Math.round),extra.length].join('|');
+ if(key!==lastKey){$('px').innerHTML=pixel({eyes:eyes==='closed'?'wink2':eyes,hl,hr,extra}).replace('wink2','');lastKey=key;}
+ if(eyes==='closed'){ $('px').querySelectorAll('rect[fill="#8FE3FF"][height="56"]').forEach(r=>{r.setAttribute('height','8');r.setAttribute('y','170')}) }
+ const intro=back(cl(.55+t/0.45*.45));
+ const bob=Math.sin(t*2.4)*14, out=eio(p(t,7.45,7.8));
+ $('px').style.transform=`translateY(${bob+out*300}px) scale(${intro*(1-out*0.3)}) rotate(${Math.sin(t*1.7)*2}deg)`;
+ $('px').style.opacity=1-out;
+ // pill
+ const pl=eo(cl(.6+t/0.3*.4)); $('pill').style.opacity=pl; $('pill').style.transform=`scale(${1+0.03*Math.sin(p(t,5.3,5.7)*Math.PI)})`;
+ // end
+ const endIn=p(t,7.55,7.9); $('main').style.opacity=1-endIn;
+ const e=$('end'); e.style.display=t>=7.55?'block':'none'; e.style.opacity=endIn;
+ const ea=eo(p(t,7.6,7.95)); e.querySelector('.e-chip').style.opacity=ea;
+ e.querySelectorAll('.ln>span').forEach((sp,i)=>{const a=eo(p(t,7.7+i*0.09,8.1+i*0.09));sp.style.transform=`translateY(${(1-a)*110}%)`});
+ [['e0',7.85],['e1',8.0],['e3',8.2]].forEach(([id,a0])=>{const a=eo(p(t,a0,a0+0.4));$(id).style.opacity=a;$(id).style.transform=`translateY(${(1-a)*40}px)`});
+ if(t>=7.55){const k2=Math.round(t*8)%2; if(lastEnd!==k2){$('epx').innerHTML=pixel({eyes:'happy',hl:[36,300],hr:[350,290],extra:WACARD});lastEnd=k2}
+  const ep=back(p(t,8.2,8.6)); $('epx').style.transform=`translateY(${Math.sin(t*2.4)*10}px) scale(${ep})`;}
+};
+window.T=T;
+if(!location.search.includes('rec')){let s=performance.now();(function f(){render(((performance.now()-s)/1000)%T);requestAnimationFrame(f)})()} else render(0);
+</script></body></html>
