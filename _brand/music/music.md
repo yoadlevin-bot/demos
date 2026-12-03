@@ -34,3 +34,9 @@ Yoad (02.12): "המוזיקת רקע גרועה... בכל הסרטונים". The
 | v2/levin-clean-piano.mp3 | 100 | piano arpeggio, strings, bass, light kit | clean: explainers, checklists |
 | v2/levin-marimba-pop.mp3 | 108 | marimba, synth bass, pad, pop kit | playful: A/B, guess, Pixel |
 Use 03.12 (v2 pool, 6 tracks): v2/levin-marimba-pop → REEL 03.12 (A/B giveaway); v2/levin-drive → REEL2 03.12 (mistake → fix).
+
+## Sound effects layer (03.12.2026)
+Yoad (03.12): "הסאונד עדיין גרוע... צריך סאונד אפקטס. נגיד קליק במסך, הגברת קול, ועוד". Every reel now gets an SFX layer synced to the animation, from `music/sfx.py` (all sounds synthesized here, no licensing): click, tap, pop, whoosh, swoosh_up, riser (build-up that ends on a hit), impact, boom, ding, notify (original chime, not an app sound), tick, glitch, shimmer, type, success.
+- Usage: `from sfx import mix_reel; mix_reel(raw.mp4, music.mp3, music_start, cues, out.mp4, music_gain=0.5)`; cues = [(t, name, gain)]. A riser is placed so it ENDS at t. Music ducks under impact/notify/success. Output loudnorm -14 LUFS.
+- Cue rules: impact at 0.0 (hook), pop on each headline/badge entrance, whoosh on every camera move/scene change, swoosh_up on reveals/wipes, glitch+pop on a "mistake" ring, tap+notify on WhatsApp button taps, riser → impact into the end card, click/pop as the number and CTA lines appear. Music bed at ~50%.
+- First use: REEL2 03.12 (tutors, reel33), cues in the 03.12 run.
