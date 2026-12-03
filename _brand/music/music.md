@@ -33,3 +33,4 @@ Yoad (02.12): "המוזיקת רקע גרועה... בכל הסרטונים". The
 | v2/levin-ukulele-sun.mp3 | 112 | strummed nylon guitar, glockenspiel, shaker | happy: giveaway, Pixel |
 | v2/levin-clean-piano.mp3 | 100 | piano arpeggio, strings, bass, light kit | clean: explainers, checklists |
 | v2/levin-marimba-pop.mp3 | 108 | marimba, synth bass, pad, pop kit | playful: A/B, guess, Pixel |
+Use 03.12 (v2 pool, 6 tracks): v2/levin-marimba-pop → REEL 03.12 (A/B giveaway); v2/levin-drive → REEL2 03.12 (mistake → fix).
