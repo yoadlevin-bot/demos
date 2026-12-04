@@ -49,3 +49,13 @@ Yoad (04.12): "השתפרת בסאונד אפקטס אבל צריך להעלות
 - No dead air: check RMS per 0.5s (nothing under about -30 dB). Fill holds with sounds of what is moving (old site → 'clock' tick-tock, auto-scroll → 'scroll', candles → 'flame' bed + 'twinkle', CTA hold → soft 'pulse').
 - Pan each sound to where it happens on screen, every hit gets random variation (no identical repeats), shared room reverb, bus compressor, loudnorm -14 LUFS.
 - Cue sheets per day in `music/cues_<ddmm>.py`. First use: both reels of 04.12 (cues_0412.py).
+
+## Sound v3b (04.12.2026, same day): a score composed per reel, the edit built into the music
+Yoad on v3 (SFX only): "זה סתם סטינג אפקטס שנדחפו סתם. אני צריך משהו שימשוך את תשומת הלב של הגולשים, אז צריך גיוון וגם אולי מוזיקת רקע טובה ושיפור". So: no SFX for their own sake. Each reel gets its own short score (`music/music3.py` + `music/score_<ddmm>.py`) whose structure follows the story:
+- old→new: dusty lo-fi loop (muffled, mono, vinyl) → tape-stop → the beat DROPS into crisp trap-pop exactly on the wipe (REEL 04.12, 94 bpm, F minor/Ab).
+- build reels: the groove is assembled one instrument per site layer on the beat (REEL2 04.12, 120 bpm, D major, celesta + glockenspiel, festive).
+- the end card lands on a beat after half a beat of drums cut; groove continues lighter under the number.
+- Animation key times are moved onto the beat grid (headline changes, taps, end card).
+- Effects: only a few, at story moments (tap, message, camera move, drop), mixed under the music.
+- Variety: a different genre/tempo/key per reel (lo-fi→trap, festive dance-pop, later: house, funk, cinematic, acoustic). Never the same groove two reels in a row.
+- Setup: pip install --no-deps tinysoundfont; git clone --depth 1 https://github.com/mrbumpy409/GeneralUser-GS /home/claude/GeneralUser-GS.

@@ -134,7 +134,7 @@ hk.insertAdjacentHTML('beforeend','<div class="base"></div><div class="tonight" 
 const layers=[['l1',0.05],['l2',0.3],['l3',0.55],['l4',0.8],['l5',1.05]];
 window.render=function(t){
  $('prog').style.width=(t/T*100)+'%';
- lines('h1',0,2.6,true,t); lines('h2',2.8,5.0,false,t); lines('h3',5.2,7.4,false,t);
+ lines('h1',0,2.85,true,t); lines('h2',3.05,4.85,false,t); lines('h3',5.05,7.75,false,t);
  // candle 1 lights
  const L=1; const c0=$('c0'); c0.classList.toggle('on',L>0.3);
  const f=c0.querySelector('.fl'); const fl=1+0.05*Math.sin(t*13)+0.03*Math.sin(t*29);
@@ -145,15 +145,15 @@ window.render=function(t){
  layers.forEach(([id,a])=>{const k=eo(p(t,a,a+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*14}px)`});
  const sc=p(t,0.05,1.4); $('scan').style.opacity=sc>0&&sc<1?1:0; $('scan').style.top=(46+sc*540)+'px';
  $('sb').style.color=t>0.15?'#fff':'#3B2433';
- const tp=p(t,5.4,6.0); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.25*Math.sin(tp*Math.PI)})`;
- const bb=eo(p(t,5.85,6.2)); $('bub').style.opacity=bb; $('bub').style.transform=`translateY(${(1-bb)*24}px) scale(${.9+.1*bb})`;
- const pin=1; const out=eio(p(t,7.5,7.9));
+ const tp=p(t,5.25,5.85); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.25*Math.sin(tp*Math.PI)})`;
+ const bb=eo(p(t,5.7,6.05)); $('bub').style.opacity=bb; $('bub').style.transform=`translateY(${(1-bb)*24}px) scale(${.9+.1*bb})`;
+ const pin=1; const out=eio(p(t,7.83,8.2));
  $('pp').style.transform=`translateY(${(1-pin)*60+out*80}px)`; $('pp').style.opacity=(0.4+0.6*pin)*(1-out);
- const endIn=p(t,7.7,8.0); $('main').style.opacity=1-endIn; $('fict').style.opacity=1-endIn;
- const e=$('end'); e.style.display=t>=7.7?'block':'none'; e.style.opacity=endIn;
- const ea=eo(p(t,7.75,8.1)); e.querySelector('.e-chip').style.opacity=ea; e.querySelector('.e-chip').style.transform=`translateY(${(1-ea)*30}px)`;
- e.querySelectorAll('.ln>span').forEach((sp,i)=>{const k=eo(p(t,7.85+i*0.09,8.25+i*0.09));sp.style.transform=`translateY(${(1-k)*110}%)`});
- [['e0',8.1],['e1',8.3],['e3',8.55],['e4',8.75]].forEach(([id,a0])=>{const k=eo(p(t,a0,a0+0.4));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*40}px)`});
+ const endIn=p(t,8.03,8.3); $('main').style.opacity=1-endIn; $('fict').style.opacity=1-endIn;
+ const e=$('end'); e.style.display=t>=8.03?'block':'none'; e.style.opacity=endIn;
+ const ea=eo(p(t,8.05,8.4)); e.querySelector('.e-chip').style.opacity=ea; e.querySelector('.e-chip').style.transform=`translateY(${(1-ea)*30}px)`;
+ e.querySelectorAll('.ln>span').forEach((sp,i)=>{const k=eo(p(t,8.15+i*0.09,8.55+i*0.09));sp.style.transform=`translateY(${(1-k)*110}%)`});
+ [['e0',8.4],['e1',8.55],['e3',8.8],['e4',9.0]].forEach(([id,a0])=>{const k=eo(p(t,a0,a0+0.4));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*40}px)`});
 };
 window.T=T;
 if(!location.search.includes('rec')){let s=performance.now();(function f(){render(((performance.now()-s)/1000)%T);requestAnimationFrame(f)})()} else render(0);
