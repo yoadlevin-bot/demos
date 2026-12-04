@@ -1,0 +1,160 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<!-- REEL35 (04.12) PILATES STUDIOS, HANUKKAH "8 ערבים, 8 סקיצות" launch night (code נר). Format 2 "מאפס לאתר" in a NEW composition: the phone stands as the shamash in the middle of a hanukkiah of 8 glass candles (4 each side) on a glowing base; candle 1 (right) lights with a blue flame and the site sketch builds itself layer by layer. Night stage: deep navy + star dust, no grid/floor. End card keeps the lit hanukkiah. Deterministic render(t). -->
+<style>
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050A16;margin:0}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(55% 30% at 50% 72%,rgba(63,149,246,.30),transparent 72%),radial-gradient(40% 25% at 85% 68%,rgba(63,149,246,.0),transparent),#050A16;color:#fff}
+.dust{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(170,205,255,.6) 1.4px,transparent 1.7px),radial-gradient(circle,rgba(170,205,255,.32) 1px,transparent 1.3px);background-size:113px 97px,59px 67px;background-position:13px 9px,37px 21px;-webkit-mask-image:linear-gradient(#000 20%,transparent 70%);opacity:.7}
+#glow1{position:absolute;left:760px;top:1060px;width:400px;height:400px;margin:-200px;border-radius:50%;background:radial-gradient(circle,rgba(63,149,246,.55),transparent 65%);opacity:0;z-index:1}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.75);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.hl{position:absolute;right:90px;left:60px;top:424px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 98px/1.03 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+.H .lt{font-weight:700;font-size:56px;display:block;margin-bottom:8px;color:#9CC3FF}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.pill{position:absolute;top:744px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:rgba(255,255,255,.08);border:1.5px solid rgba(160,200,255,.4);border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;backdrop-filter:blur(6px)}
+.pill svg{width:44px;height:44px;color:#25D366}
+.pill b{font-weight:900}.pill .tel{font:900 42px/1 Heebo;direction:ltr}
+/* hanukkiah */
+#hk{position:absolute;inset:0;z-index:11;pointer-events:none}
+.cand{position:absolute;bottom:430px;width:44px;height:250px;border-radius:10px 10px 4px 4px;background:linear-gradient(90deg,rgba(255,255,255,.08),rgba(255,255,255,.2) 50%,rgba(255,255,255,.06));border:1.5px solid rgba(160,200,255,.32)}
+.cand .wick{position:absolute;left:50%;top:-9px;width:2px;height:9px;margin-left:-1px;background:rgba(160,200,255,.55)}
+.cand.on{background:linear-gradient(90deg,#DCEBFF,#fff 50%,#C9DDFB);border-color:#fff;box-shadow:0 0 30px rgba(63,149,246,.7)}
+.fl{position:absolute;left:50%;top:-58px;width:32px;height:52px;margin-left:-16px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 72%,#fff 0 22%,#9CD0FF 45%,#3F95F6 70%,rgba(63,149,246,0) 72%);filter:drop-shadow(0 0 16px #3F95F6) drop-shadow(0 0 36px rgba(63,149,246,.9));transform-origin:50% 90%;opacity:0}
+.base{position:absolute;left:90px;right:90px;bottom:418px;height:12px;border-radius:6px;background:linear-gradient(90deg,#2563EB,#3F95F6,#2563EB);box-shadow:0 0 30px rgba(63,149,246,.7)}
+.tonight{position:absolute;bottom:370px;right:90px;width:44px;text-align:center;font:800 30px/1 Heebo;white-space:nowrap;display:flex;justify-content:center;opacity:0}
+/* phone = shamash */
+.pp{position:absolute;left:390px;top:850px;width:300px;height:640px;z-index:6;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6)) drop-shadow(0 0 50px rgba(63,149,246,.35))}
+.phone{width:300px;height:612px;border-radius:48px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:11px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:278px;height:590px;border-radius:38px;overflow:hidden;position:relative;background:#E9E5E2}
+.notch{position:absolute;top:13px;left:50%;margin-left:-40px;width:80px;height:24px;border-radius:13px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:46px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:10px 26px 0;direction:ltr;font:700 14px/1 Heebo;color:#3B2433}
+.sb .bat{width:22px;height:11px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+.L{position:absolute;left:0;right:0}
+.sk{background:#D6D1CD;border-radius:10px}
+/* site layers: קו מרכז – פילאטיס מכשירים, הוד השרון (blush + plum + rose) */
+#l1{top:0;height:290px;background:#3B2433;border-radius:0 0 28px 28px;overflow:hidden}
+#l1 .brand{position:absolute;top:56px;right:16px;display:flex;align-items:center;gap:8px;color:#fff}
+#l1 .brand i{width:32px;height:32px;border-radius:50%;border:3px solid #E7B3AB;display:grid;place-items:center}#l1 .brand i:after{content:"";width:6px;height:18px;border-radius:3px;background:#E7B3AB}
+#l1 .brand b{font:900 19px/1 Heebo;display:block}#l1 .brand small{font:600 10px/1 Heebo;color:#E7C9C3;display:block;margin-top:4px}
+#l2{top:0;height:290px;border-radius:0 0 28px 28px;overflow:hidden}
+#l2 svg{position:absolute;left:-20px;bottom:0;width:200px;height:170px}
+#l3{top:118px;right:16px;left:110px;color:#fff}
+#l3 h4{margin:0;font:900 27px/1.05 Heebo}#l3 h4 em{font-style:normal;color:#E7B3AB}
+#l3 p{margin:8px 0 0;font:500 12px/1.4 Heebo;color:#EBD9D5}
+#l4{top:306px;padding:0 12px}
+.rowc{display:flex;justify-content:space-between;align-items:center;background:#F6EDE8;border-radius:14px;padding:11px 12px;margin-bottom:7px;font:800 13px/1 Heebo;color:#3B2433}.rowc span{font:600 12px/1 Heebo;color:#A1625B;direction:ltr}
+.rowc i{font-style:normal;font:700 11px/1 Heebo;background:#3B2433;color:#fff;padding:5px 8px;border-radius:99px}
+#l5{left:12px;right:12px;bottom:18px;display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#06301A;font:800 15px/1 Heebo;padding:15px;border-radius:14px;box-shadow:0 10px 24px -10px rgba(37,211,102,.85)}#l5 svg{width:20px;height:20px}
+.bub{position:absolute;right:12px;bottom:78px;z-index:16;max-width:210px;background:#DCF8C6;color:#0B1324;font:600 14px/1.35 Heebo;padding:10px 12px 18px;border-radius:14px 14px 4px 14px;box-shadow:0 10px 26px -10px rgba(11,19,36,.5);opacity:0}
+.bub small{position:absolute;left:10px;bottom:5px;font:600 10px/1 Heebo;color:#4FA3E0;direction:ltr}
+.scan{position:absolute;left:0;right:0;height:3px;background:#3F95F6;box-shadow:0 0 18px #3F95F6,0 0 4px #fff;z-index:18;opacity:0}
+.tap{position:absolute;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.55);border:4px solid #fff;box-shadow:0 10px 30px rgba(11,19,36,.35);z-index:24;opacity:0;left:105px;bottom:14px}
+/* end */
+#end{position:absolute;inset:0;z-index:10;display:none;background:linear-gradient(#050A16 62%,rgba(5,10,22,.0) 80%)}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#DCE6F5}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px 40px;border-radius:34px;background:#2563EB;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 70px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 44px/1.38 Heebo;color:#DCE6F5}
+#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1128px;right:90px;font:700 32px/1 Heebo;color:#9CC3FF}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:12}
+</style></head><body>
+<div class="stage grain on-dark">
+<div class="dust"></div>
+<div id="glow1"></div>
+<div class="pp" id="pp"><div class="phone"><div class="scr">
+ <div class="notch"></div><div class="sb" id="sb"><span>20:30</span><span class="bat"></span></div>
+ <!-- skeleton -->
+ <div class="L" style="top:0;height:290px;background:#CFC9C5;border-radius:0 0 28px 28px"></div>
+ <div class="L sk" style="top:120px;right:16px;left:120px;height:22px;position:absolute"></div>
+ <div class="L sk" style="top:152px;right:16px;left:150px;height:22px;position:absolute"></div>
+ <div class="L sk" style="top:196px;right:16px;left:130px;height:10px;position:absolute"></div>
+ <div class="L sk" style="top:306px;left:12px;right:12px;height:40px;position:absolute"></div>
+ <div class="L sk" style="top:353px;left:12px;right:12px;height:40px;position:absolute"></div>
+ <div class="L sk" style="top:400px;left:12px;right:12px;height:40px;position:absolute"></div>
+ <div class="L sk" style="bottom:18px;left:12px;right:12px;height:48px;position:absolute"></div>
+ <!-- layers -->
+ <div class="L" id="l1"><div class="brand"><i></i><div><b>קו מרכז</b><small>פילאטיס מכשירים · הוד השרון</small></div></div></div>
+ <div class="L" id="l2"><svg viewBox="0 0 200 170"><circle cx="70" cy="150" r="110" fill="#5A3A4E"/><g stroke="#E7B3AB" stroke-width="7" fill="none" stroke-linecap="round"><path d="M18 150 H150"/><path d="M30 150 V128 M140 150 V128"/></g><g fill="#F6EDE8"><circle cx="60" cy="86" r="11"/></g><path d="M64 98 C80 104 98 112 116 126 M70 102 L56 126 L40 128" stroke="#F6EDE8" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M116 126 L132 112" stroke="#F6EDE8" stroke-width="8" stroke-linecap="round"/></svg></div>
+ <div class="L" id="l3"><h4>מרכז חזק,<br><em>גב רגוע.</em></h4><p>שיעורים בקבוצות קטנות, עד 6 מתאמנות.</p></div>
+ <div class="L" id="l4">
+  <div class="rowc"><b>ראשון</b><span>08:00–19:30</span><i>מכשירים</i></div>
+  <div class="rowc"><b>שלישי</b><span>09:00–20:00</span><i>מתחילות</i></div>
+  <div class="rowc"><b>חמישי</b><span>08:00–18:30</span><i>אחרי לידה</i></div>
+ </div>
+ <div class="L" id="l5">{{WA}}<span>שיעור ניסיון בוואטסאפ</span></div>
+ <div class="bub" id="bub">היי, אפשר שיעור ניסיון ביום חמישי?<small>20:31 ✓✓</small></div>
+ <div class="scan" id="scan"></div>
+ <div class="tap" id="tap"></div>
+</div></div></div>
+<div id="hk"></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict" id="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">סקיצת אתר בחינם · בלי התחייבות</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">סטודיו לפילאטיס:</span></span><span class="ln"><span>8 ערבים.</span></span><span class="ln"><span><em>8 סקיצות.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">הערב, נר ראשון:</span></span><span class="ln"><span>עסק אחד,</span></span><span class="ln"><span><em>כל ערב.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">ובונים לו</span></span><span class="ln"><span>סקיצת אתר,</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+</div>
+<div class="pill">{{WA}}<span>שלחו <b>'נר'</b></span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">חנוכה · <span dir="ltr">4.12–11.12</span></div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'נר'</em></span></span></div>
+ <div id="e0">+ שם העסק, בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">כל ערב בחנוכה, עסק אחד<br>מקבל <b>סקיצת אתר בחינם,</b><br>בלי התחייבות.</div>
+ <div id="e4">אתר מלא: 2,900 ₪, מחיר קבוע.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const T=12.4;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.38));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.26));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// build hanukkiah: 4 candles right of phone (candle 1 = rightmost), 4 left
+const hk=$('hk');const xs=[946,880,814,748, 288,222,156,90];
+xs.forEach((x,i)=>{const c=document.createElement('div');c.className='cand';c.id='c'+i;c.style.left=x+'px';c.innerHTML='<div class="wick"></div><div class="fl"></div>';hk.appendChild(c)});
+hk.insertAdjacentHTML('beforeend','<div class="base"></div><div class="tonight" id="tn">הערב</div>');
+const layers=[['l1',0.05],['l2',0.3],['l3',0.55],['l4',0.8],['l5',1.05]];
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,2.6,true,t); lines('h2',2.8,5.0,false,t); lines('h3',5.2,7.4,false,t);
+ // candle 1 lights
+ const L=1; const c0=$('c0'); c0.classList.toggle('on',L>0.3);
+ const f=c0.querySelector('.fl'); const fl=1+0.05*Math.sin(t*13)+0.03*Math.sin(t*29);
+ f.style.opacity=L; f.style.transform=`scale(${(0.3+0.7*L)*fl},${(0.3+0.7*L)*(2-fl)})`;
+ $('glow1').style.left='968px';$('glow1').style.top='1240px';$('glow1').style.opacity=L*(0.85+0.15*Math.sin(t*9));
+ $('tn').style.opacity=1;
+ // phone "shamash" glows + builds
+ layers.forEach(([id,a])=>{const k=eo(p(t,a,a+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*14}px)`});
+ const sc=p(t,0.05,1.4); $('scan').style.opacity=sc>0&&sc<1?1:0; $('scan').style.top=(46+sc*540)+'px';
+ $('sb').style.color=t>0.15?'#fff':'#3B2433';
+ const tp=p(t,5.4,6.0); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.25*Math.sin(tp*Math.PI)})`;
+ const bb=eo(p(t,5.85,6.2)); $('bub').style.opacity=bb; $('bub').style.transform=`translateY(${(1-bb)*24}px) scale(${.9+.1*bb})`;
+ const pin=1; const out=eio(p(t,7.5,7.9));
+ $('pp').style.transform=`translateY(${(1-pin)*60+out*80}px)`; $('pp').style.opacity=(0.4+0.6*pin)*(1-out);
+ const endIn=p(t,7.7,8.0); $('main').style.opacity=1-endIn; $('fict').style.opacity=1-endIn;
+ const e=$('end'); e.style.display=t>=7.7?'block':'none'; e.style.opacity=endIn;
+ const ea=eo(p(t,7.75,8.1)); e.querySelector('.e-chip').style.opacity=ea; e.querySelector('.e-chip').style.transform=`translateY(${(1-ea)*30}px)`;
+ e.querySelectorAll('.ln>span').forEach((sp,i)=>{const k=eo(p(t,7.85+i*0.09,8.25+i*0.09));sp.style.transform=`translateY(${(1-k)*110}%)`});
+ [['e0',8.1],['e1',8.3],['e3',8.55],['e4',8.75]].forEach(([id,a0])=>{const k=eo(p(t,a0,a0+0.4));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*40}px)`});
+};
+window.T=T;
+if(!location.search.includes('rec')){let s=performance.now();(function f(){render(((performance.now()-s)/1000)%T);requestAnimationFrame(f)})()} else render(0);
+</script></body></html>

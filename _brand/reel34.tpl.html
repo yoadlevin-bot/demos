@@ -1,0 +1,170 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<!-- REEL34 (04.12) VETS, sketch offer 2,900 (code וטרינר). Format 4 "ישן מול חדש". Composition: MACRO on a dated fictional vet site (no device visible, x2 zoom, white rings on its mistakes) → pull back to the phone → blue wipe to the new site → WhatsApp tap + sent message. SOLID BRAND-BLUE stage with fine diagonal light lines, navy end card. Deterministic render(t). -->
+<style>
+html,body{width:1080px;height:1920px;overflow:hidden;background:#2563EB;margin:0}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(70% 45% at 50% 75%,rgba(120,180,255,.55),transparent 70%),linear-gradient(160deg,#2F6FF0,#1F56D8);color:#fff}
+.lines{position:absolute;inset:-200px;background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.07) 0 2px,transparent 2px 90px);opacity:.9}
+.top{position:absolute;left:0;right:0;top:0;height:850px;z-index:8;background:linear-gradient(180deg,#2C68EC 0,#2A66EA 90%,rgba(42,102,234,0))}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#fff}.stage>.logo .wm small{font-size:14px;color:#DCE9FF}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.85);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#0B1324;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 14px 34px -10px rgba(11,19,36,.6)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:424px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 96px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap;color:#fff}
+.H em{font-style:normal;background:#0B1324;color:#fff;padding:0 .14em;border-radius:.12em;box-decoration-break:clone}
+.H .lt{font-weight:400;font-size:58px;display:block;margin-bottom:6px;color:#E3EDFF}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.pill{position:absolute;top:740px;right:90px;z-index:9;color:#0B1324;display:inline-flex;align-items:center;gap:16px;background:#fff;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 14px 30px -14px rgba(11,19,36,.55)}
+.pill svg{width:44px;height:44px;color:#25D366}
+.pill b{font-weight:900}.pill .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:4;transform-origin:540px 1300px}
+.pp{position:absolute;left:310px;top:850px;width:460px;height:940px;filter:drop-shadow(0 40px 50px rgba(7,20,60,.45))}
+.phone{width:460px;height:940px;border-radius:70px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:15px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:430px;height:910px;border-radius:56px;overflow:hidden;position:relative}
+.notch{position:absolute;top:20px;left:50%;margin-left:-58px;width:116px;height:34px;border-radius:18px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:66px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:14px 40px 0;direction:ltr;font:700 20px/1 Heebo}
+.sb .bat{width:30px;height:14px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.ver{position:absolute;inset:0}
+/* OLD (fictional, dated) */
+.O{background:#EFEFE6;color:#222;font-family:Arial,sans-serif}.O .sb{background:#DADAD0;color:#222}
+.o-top{margin-top:66px;background:linear-gradient(#7FB24A,#4E8A22);color:#FFF8C8;padding:16px 12px;font:bold 24px/1.15 "Comic Sans MS","Times New Roman",serif;text-align:center;border-bottom:3px solid #2F5A10}
+.o-mq{background:#FFF8C8;color:#B00;font:bold 13px/1 Arial;padding:7px 0;white-space:nowrap;overflow:hidden}
+.o-menu{display:flex;justify-content:center;gap:9px;padding:7px;background:#DADAD0;font:11.5px/1 Arial;color:#1A0DAB;text-decoration:underline}
+.o-body{padding:12px 14px;font:11.5px/1.45 Arial;color:#555}
+.o-body h3{font:bold 15px/1.2 "Times New Roman",serif;color:#4E8A22;margin:0 0 6px}
+.o-img{width:100%;height:120px;background:#CFCFC4;display:grid;place-items:center;color:#888;font:12px Arial;margin:9px 0}
+.o-cnt{display:inline-block;background:#000;color:#3F3;font:bold 13px/1 "Courier New",monospace;padding:4px 7px;margin:6px 0;letter-spacing:2px}
+.o-link{display:block;color:#1A0DAB;text-decoration:underline;font:12px Arial;margin-top:8px}
+.o-foot{position:absolute;left:0;right:0;bottom:0;background:#DADAD0;padding:12px 14px 32px;font:10.5px/1.5 Arial;color:#666;text-align:center}
+/* NEW: פרווה – מרפאה וטרינרית, גבעתיים (white + deep teal + mint) */
+.N{background:#FFFFFF;color:#12394A;z-index:2}.N .sb{background:#12394A;color:#fff}
+.n-top{background:#12394A;color:#fff;padding:74px 22px 24px;border-radius:0 0 34px 34px;position:relative;overflow:hidden}
+.n-top svg.art{position:absolute;left:-10px;bottom:-6px;width:210px;height:170px;opacity:.95}
+.n-brand{display:flex;align-items:center;gap:10px;position:relative;z-index:1}.n-brand i{width:44px;height:44px;border-radius:13px;background:#7FD1B9;display:grid;place-items:center}.n-brand i svg{width:28px;height:28px}
+.n-brand b{font:900 26px/1 Heebo;display:block}.n-brand small{font:600 13px/1 Heebo;color:#BFE6DA;display:block;margin-top:5px}
+.n-h{font:900 38px/1.06 Heebo;margin-top:20px;position:relative;z-index:1;max-width:250px}.n-h em{font-style:normal;color:#7FD1B9}
+.n-open{display:inline-flex;align-items:center;gap:8px;margin-top:14px;background:rgba(127,209,185,.18);color:#D8F5EC;font:700 15px/1 Heebo;padding:9px 13px;border-radius:99px;position:relative;z-index:1}
+.n-open:before{content:"";width:8px;height:8px;border-radius:50%;background:#7FD1B9}
+.n-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px 18px 0}
+.n-c{border-radius:18px;background:#EEF8F4;padding:14px 14px}.n-c b{display:block;font:800 17px/1.1 Heebo}.n-c small{display:block;font:500 13px/1.2 Heebo;color:#3B6A72;margin-top:5px}
+.n-c.d{background:#12394A;color:#fff}.n-c.d small{color:#BFE6DA}
+.n-row{margin:12px 18px 0;border-radius:18px;border:1.5px solid #DDE9E6;padding:15px 16px;display:flex;justify-content:space-between;font:800 16px/1 Heebo}.n-row span{color:#1D7F6A}
+.n-wa{position:absolute;left:18px;right:18px;bottom:26px;z-index:15;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#06301A;font:800 21px/1 Heebo;padding:21px;border-radius:18px;box-shadow:0 14px 30px -10px rgba(37,211,102,.85)}.n-wa svg{width:26px;height:26px}
+.bub{position:absolute;right:18px;bottom:110px;z-index:16;max-width:300px;background:#DCF8C6;color:#0B1324;font:600 19px/1.35 Heebo;padding:13px 16px 22px;border-radius:18px 18px 4px 18px;box-shadow:0 10px 26px -10px rgba(11,19,36,.5);opacity:0}
+.bub small{position:absolute;left:12px;bottom:6px;font:600 12px/1 Heebo;color:#4FA3E0;direction:ltr}
+.wipe{position:absolute;top:0;bottom:0;width:8px;margin-left:-4px;background:#fff;box-shadow:0 0 30px #9CC3FF,0 0 6px #fff;z-index:21;opacity:0}
+.ring{position:absolute;border:7px solid #fff;border-radius:24px;box-shadow:0 0 0 9px rgba(11,19,36,.25),0 0 26px rgba(255,255,255,.6);z-index:22;opacity:0}
+#r1{left:6px;right:6px;top:182px;height:132px}
+#r2{left:6px;right:6px;top:492px;height:110px}
+.num{position:absolute;width:62px;height:62px;border-radius:50%;background:#0B1324;color:#fff;font:900 36px/62px Heebo;text-align:center;z-index:23;opacity:0;box-shadow:0 0 0 4px #fff}
+#n1{left:-34px;top:216px}#n2{left:-34px;top:516px}
+.tap{position:absolute;width:86px;height:86px;border-radius:50%;background:rgba(255,255,255,.55);border:4px solid #fff;box-shadow:0 10px 30px rgba(11,19,36,.35);z-index:24;opacity:0;left:150px;bottom:24px}
+/* end */
+#end{position:absolute;inset:0;z-index:10;display:none;background:radial-gradient(60% 40% at 50% 60%,rgba(63,149,246,.35),transparent 70%),#0B1324}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.e-h{position:absolute;top:446px;right:90px;left:60px;font:900 120px/1.0 Heebo;letter-spacing:-.025em;color:#fff}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:700px;right:90px;font:600 50px/1.2 Heebo;color:#DCE6F5}
+#e1{position:absolute;top:800px;right:90px;left:90px;padding:44px 40px;border-radius:34px;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 70px rgba(63,149,246,.45)}
+#e1 svg{width:84px;height:84px;color:#fff}#e1 span{font:900 112px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:1080px;right:90px;left:90px;font:500 44px/1.4 Heebo;color:#DCE6F5}
+#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1300px;right:90px;display:inline-flex;align-items:center;gap:14px;font:700 34px/1 Heebo;color:#9CC3FF;border:2px dashed rgba(63,149,246,.6);padding:16px 26px;border-radius:18px}
+#prog{position:absolute;left:0;top:0;height:6px;background:#fff;z-index:12}
+</style></head><body>
+<div class="stage grain on-dark">
+<div class="lines"></div>
+<div id="cam"><div class="pp" id="pp"><div class="phone"><div class="scr">
+ <div class="notch"></div>
+ <div class="ver O" id="vO"><div class="sb"><span>15:00</span><span class="bat"></span></div>
+  <div class="o-top">~ מרפאה וטרינרית פרווה ~</div>
+  <div class="o-mq">*** ברוכים הבאים לאתר המרפאה *** ברוכים הבאים ***</div>
+  <div class="o-menu"><span>ראשי</span><span>אודות</span><span>שירותים</span><span>גלריה</span><span>צור קשר</span></div>
+  <div class="o-body"><h3>אודות המרפאה</h3>המרפאה שלנו מטפלת בכלבים וחתולים ובעוד בעלי חיים. אנחנו מאמינים בטיפול מסור ואוהב לכל חיה. במרפאה מתבצעים חיסונים, בדיקות תקופתיות, טיפולי שיניים, ניתוחים קטנים ועוד הרבה שירותים. לפרטים על שעות הפעילות ועל קביעת תורים יש לעבור לעמוד צור קשר או להתקשר למרפאה בשעות הפעילות. תודה שבחרתם בנו.
+   <div class="o-img">[ תמונה ]</div>
+   <h3>שירותים</h3>חיסונים · שבבים · בדיקות דם · טיפולי שיניים · ייעוץ תזונה · ועוד. למחירון המלא יש לפנות למרפאה.
+   <div class="o-cnt">מבקר מס׳ 004817</div>
+   <span class="o-link">לחץ כאן ליצירת קשר &gt;&gt;</span><span class="o-link">לחץ כאן לשעות הפעילות &gt;&gt;</span></div>
+  <div class="o-foot">© כל הזכויות שמורות · האתר עודכן לאחרונה · עמוד בבנייה</div>
+ </div>
+ <div class="ver N" id="vN"><div class="sb"><span>15:00</span><span class="bat"></span></div>
+  <div class="n-top">
+   <svg class="art" viewBox="0 0 210 170"><circle cx="70" cy="120" r="90" fill="#1D5468"/><g fill="#7FD1B9"><ellipse cx="62" cy="112" rx="26" ry="22"/><ellipse cx="30" cy="80" rx="11" ry="14"/><ellipse cx="52" cy="66" rx="11" ry="14"/><ellipse cx="78" cy="68" rx="11" ry="14"/><ellipse cx="98" cy="86" rx="11" ry="14"/></g></svg>
+   <div class="n-brand"><i><svg viewBox="0 0 24 24" fill="#12394A"><ellipse cx="12" cy="15" rx="5" ry="4.2"/><ellipse cx="6" cy="9.5" rx="2" ry="2.6"/><ellipse cx="10" cy="6.5" rx="2" ry="2.6"/><ellipse cx="14.5" cy="6.5" rx="2" ry="2.6"/><ellipse cx="18.5" cy="9.5" rx="2" ry="2.6"/></svg></i><div><b>פרווה</b><small>מרפאה וטרינרית · גבעתיים</small></div></div>
+   <div class="n-h">לכלב ולחתול,<br><em>בלי לחכות.</em></div>
+   <div class="n-open">פתוח היום עד <span dir="ltr">20:00</span></div>
+  </div>
+  <div class="n-grid"><div class="n-c d"><b>תור דחוף</b><small>כותבים בוואטסאפ</small></div><div class="n-c"><b>חיסונים</b><small>כלבים וחתולים</small></div><div class="n-c"><b>שיניים</b><small>ניקוי ובדיקה</small></div><div class="n-c"><b>שבב ודרכון</b><small>לנסיעות לחו״ל</small></div></div>
+  <div class="n-row"><b>שעות קבלה</b><span dir="ltr">09:00–20:00</span></div>
+  <div class="bub" id="bub">היי, אפשר תור היום לכלבה שלנו?<small>15:01 ✓✓</small></div>
+  <div class="n-wa">{{WA}}<span>שלחו הודעה בוואטסאפ</span></div>
+ </div>
+ <div class="wipe" id="wipe"></div>
+ <div class="ring" id="r1"></div><div class="ring" id="r2"></div>
+ <div class="tap" id="tap"></div>
+</div></div>
+ <div class="num" id="n1">1</div><div class="num" id="n2">2</div>
+</div></div>
+<div class="top"></div>
+<div id="prog"></div>
+{{LOGO_W}}
+<div class="fict" id="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip" id="chip">סקיצה ראשונה בחינם · בלי התחייבות</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">וטרינרים:</span></span><span class="ln"><span>ככה נראה אתר</span></span><span class="ln"><span><em>ישן</em> בטלפון.</span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">טקסט קטן, שעות בקישור.</span></span><span class="ln"><span>ואיך כותבים</span></span><span class="ln"><span><em>למרפאה?</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">אותה מרפאה,</span></span><span class="ln"><span>אתר חדש:</span></span><span class="ln"><span>שעות <em>וכפתור.</em></span></span></div>
+ <div class="H" id="h4"><span class="ln"><span class="lt">לחיצה אחת,</span></span><span class="ln"><span>וההודעה</span></span><span class="ln"><span><em>אצלכם.</em></span></span></div>
+</div>
+<div class="pill">{{WA}}<span>שלחו <b>'וטרינר'</b></span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">אתר למרפאה · 2,900 ₪ מחיר קבוע</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'וטרינר'</em></span></span></div>
+ <div id="e0">בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3"><b>סקיצה ראשונה בחינם,</b> בלי התחייבות.<br>רואים את האתר לפני שמשלמים.</div>
+ <div id="e4">אין לכם אתר? בונים מאפס.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const T=12.6;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.38));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.26));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const lerp=(a,b,k)=>a+(b-a)*k;
+// camera keys: [t, scale, ty]  (macro on old site top → pan to bottom → pull back)
+const K=[[0,2.15,420],[2.2,2.0,380],[2.6,2.0,-230],[4.4,2.0,-260],[5.0,1,0],[8.6,1,0]];
+function cam(t){for(let i=0;i<K.length-1;i++){const [t0,s0,y0]=K[i],[t1,s1,y1]=K[i+1];if(t<=t1){const k=eio(p(t,t0,t1));return [lerp(s0,s1,k),lerp(y0,y1,k)]}}const L=K[K.length-1];return [L[1],L[2]]}
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ $('chip').textContent=t<4.8?'סקיצה ראשונה בחינם · בלי התחייבות':'אתר למרפאה · 2,900 ₪ מחיר קבוע';
+ $('vO').style.filter=`blur(${(1-p(t,0.2,0.8))*3}px) brightness(${0.85+0.15*p(t,0.2,0.8)})`;
+ lines('h1',0,2.2,true,t); lines('h2',2.4,4.6,false,t); lines('h3',4.8,6.8,false,t); lines('h4',7.0,8.7,false,t);
+ const [s,y]=cam(t); const out=eio(p(t,8.7,9.1));
+ $('cam').style.transform=`translateY(${y+out*1200}px) scale(${s})`; $('cam').style.opacity=1-out;
+ const r1=eo(p(t,0.7,1.05))*(1-p(t,2.2,2.4)), r2=eo(p(t,2.9,3.25))*(1-p(t,4.3,4.5));
+ $('r1').style.opacity=r1; $('r1').style.transform=`scale(${1.08-.08*r1})`; $('n1').style.opacity=r1;
+ $('r2').style.opacity=r2; $('r2').style.transform=`scale(${1.08-.08*r2})`; $('n2').style.opacity=r2;
+ // marquee drift on old site
+ document.querySelector('.o-mq').style.textIndent=(t*60%200)+'px';
+ const w=eio(p(t,5.1,5.8)); $('vN').style.clipPath=`inset(0 0 0 ${(1-w)*100}%)`; $('wipe').style.opacity=(w>0&&w<1)?1:0; $('wipe').style.left=((1-w)*100)+'%';
+ const tp=p(t,7.1,7.7); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.25*Math.sin(tp*Math.PI)})`;
+ const bb=eo(p(t,7.6,7.95)); $('bub').style.opacity=bb; $('bub').style.transform=`translateY(${(1-bb)*30}px) scale(${.9+.1*bb})`;
+ const endIn=p(t,8.9,9.2); $('main').style.opacity=1-endIn; $('fict').style.opacity=1-endIn;
+ const e=$('end'); e.style.display=t>=8.9?'block':'none'; e.style.opacity=endIn;
+ const ea=eo(p(t,8.95,9.3)); e.querySelector('.e-chip').style.opacity=ea; e.querySelector('.e-chip').style.transform=`translateY(${(1-ea)*30}px)`;
+ e.querySelectorAll('.ln>span').forEach((sp,i)=>{const k=eo(p(t,9.05+i*0.09,9.45+i*0.09));sp.style.transform=`translateY(${(1-k)*110}%)`});
+ [['e0',9.3],['e1',9.5],['e3',9.75],['e4',9.95]].forEach(([id,a0])=>{const k=eo(p(t,a0,a0+0.4));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*40}px)`});
+};
+window.T=T;
+if(!location.search.includes('rec')){let s=performance.now();(function f(){render(((performance.now()-s)/1000)%T);requestAnimationFrame(f)})()} else render(0);
+</script></body></html>
