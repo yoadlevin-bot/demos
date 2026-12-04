@@ -41,3 +41,11 @@ Yoad (03.12): "הסאונד עדיין גרוע... צריך סאונד אפקט�
 - Cue rules: impact at 0.0 (hook), pop on each headline/badge entrance, whoosh on every camera move/scene change, swoosh_up on reveals/wipes, glitch+pop on a "mistake" ring, tap+notify on WhatsApp button taps, riser → impact into the end card, click/pop as the number and CTA lines appear. Music bed at ~50%.
 - First use: REEL2 03.12 (tutors, reel33), cues in the 03.12 run.
 Use 04.12 (v2 pool, 6 tracks): v2/levin-clean-piano → REEL 04.12 (vets old→new, start 4.0s); v2/levin-lofi-night → REEL2 04.12 (Hanukkah night, start 2.0s). Both with SFX layer (sfx.py), loudnorm -14.
+
+## Sound v3 (04.12.2026): sound design first, music only if it is really good
+Yoad (04.12): "השתפרת בסאונד אפקטס אבל צריך להעלות את הרמה עוד הרבה כדי שהסרטונים יתפסו. צריך מוזיקת רקע טובה או לא. ועוד סאונד אפקטס על כל דבר שקורה במהלך הסרטון... בתשומת לב".
+- Default: NO music bed. The reel is carried by sound design (`music/sfx2.py`, `render_mix(raw, cues, out, bed='air'|'flame')`). Use a music track only if it is genuinely good; the synth/v2 tracks are not used by default.
+- A sound on EVERY on-screen event: each headline line in ('line') and out ('out'), every ring ('marker' + 'pop' badge + 'error'), every camera move ('whoosh', low=True for pull-backs), blur→sharp ('focus'), wipes ('laser' + 'sparkle'), chip/text changes ('flip'), layer builds ('block' with rising pitch per step + 'scan'), taps ('tap' + 'haptic'), messages ('send' + 'notify'), end card ('riser'→'impact', 'slam' title, 'digits' for the phone number, 'pop'/'line' per element), loop ('whoosh' up at the end).
+- No dead air: check RMS per 0.5s (nothing under about -30 dB). Fill holds with sounds of what is moving (old site → 'clock' tick-tock, auto-scroll → 'scroll', candles → 'flame' bed + 'twinkle', CTA hold → soft 'pulse').
+- Pan each sound to where it happens on screen, every hit gets random variation (no identical repeats), shared room reverb, bus compressor, loudnorm -14 LUFS.
+- Cue sheets per day in `music/cues_<ddmm>.py`. First use: both reels of 04.12 (cues_0412.py).
