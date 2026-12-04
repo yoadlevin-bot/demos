@@ -37,3 +37,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | קורה | structural engineer (private homes, additions, strengthening) | פתח תקווה | concrete #EEEDEA + ink #1B1F24 + steel blue #2E5E8C + yellow #F2B23E, project-tiles hero | post-eng | POST 03.12 |
 | גלגל | car garage (service, brakes, AC, test prep) | רחובות | A: off-white #F4F3EF + petrol #0F4C5C + amber #F2C27A, car hero; B: graphite #111316 + teal #2DD4BF, wheel hero + icon cards | reel32 | REEL 03.12 |
 | חשבון פשוט | private math tutor (grades 7–12, home/Zoom) | רמת גן | OLD: 2005 Times/Arial blue bar; NEW: cream #FFFDF8 + deep green #0E3B2E + yellow #F5C84C, ∑ icon | reel33 | REEL2 03.12 |
+| סף | real-estate agency (apartments, cottages) | הרצליה | ivory #F8F6F1 + ink #1A1F2B + sage #6E8B74, night skyline hero, listing cards | post-hanuka | POST 04.12 |
+| פרווה | veterinary clinic (urgent, vaccines, dental, chip) | גבעתיים | OLD: 2008 green gradient header, marquee, visitor counter; NEW: white + deep teal #12394A + mint #7FD1B9, paw hero | reel34 | REEL 04.12 |
+| קו מרכז | pilates studio (reformer, beginners, postnatal) | הוד השרון | blush #F6EDE8 + plum #3B2433 + rose #E7B3AB, reformer figure hero, weekly schedule rows | reel35 | REEL2 04.12 |

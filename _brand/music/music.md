@@ -40,3 +40,4 @@ Yoad (03.12): "הסאונד עדיין גרוע... צריך סאונד אפקט�
 - Usage: `from sfx import mix_reel; mix_reel(raw.mp4, music.mp3, music_start, cues, out.mp4, music_gain=0.5)`; cues = [(t, name, gain)]. A riser is placed so it ENDS at t. Music ducks under impact/notify/success. Output loudnorm -14 LUFS.
 - Cue rules: impact at 0.0 (hook), pop on each headline/badge entrance, whoosh on every camera move/scene change, swoosh_up on reveals/wipes, glitch+pop on a "mistake" ring, tap+notify on WhatsApp button taps, riser → impact into the end card, click/pop as the number and CTA lines appear. Music bed at ~50%.
 - First use: REEL2 03.12 (tutors, reel33), cues in the 03.12 run.
+Use 04.12 (v2 pool, 6 tracks): v2/levin-clean-piano → REEL 04.12 (vets old→new, start 4.0s); v2/levin-lofi-night → REEL2 04.12 (Hanukkah night, start 2.0s). Both with SFX layer (sfx.py), loudnorm -14.
