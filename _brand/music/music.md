@@ -59,3 +59,5 @@ Yoad on v3 (SFX only): "זה סתם סטינג אפקטס שנדחפו סתם. �
 - Effects: only a few, at story moments (tap, message, camera move, drop), mixed under the music.
 - Variety: a different genre/tempo/key per reel (lo-fi→trap, festive dance-pop, later: house, funk, cinematic, acoustic). Never the same groove two reels in a row.
 - Setup: pip install --no-deps tinysoundfont; git clone --depth 1 https://github.com/mrbumpy409/GeneralUser-GS /home/claude/GeneralUser-GS.
+
+Yoad on v3b (04.12): "הרבה יותר טוב... פעם הבאה אני מצפה לרמה שווה ערך לזאת או יותר". The 04.12 reels are the minimum bar for every future reel.
