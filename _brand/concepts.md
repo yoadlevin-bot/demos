@@ -40,3 +40,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | סף | real-estate agency (apartments, cottages) | הרצליה | ivory #F8F6F1 + ink #1A1F2B + sage #6E8B74, night skyline hero, listing cards | post-hanuka | POST 04.12 |
 | פרווה | veterinary clinic (urgent, vaccines, dental, chip) | גבעתיים | OLD: 2008 green gradient header, marquee, visitor counter; NEW: white + deep teal #12394A + mint #7FD1B9, paw hero | reel34 | REEL 04.12 |
 | קו מרכז | pilates studio (reformer, beginners, postnatal) | הוד השרון | blush #F6EDE8 + plum #3B2433 + rose #E7B3AB, reformer figure hero, weekly schedule rows | reel35 | REEL2 04.12 |
+| מאזן | accountants & tax advisors (self-employed, tax refunds) | כפר סבא | off-white #FAFAF7 + indigo #1E2A5A + gold #D6A93C, bar-chart hero | post-h2 | POST 05.12 |
+| גוון | interior design studio (apartments, private homes) | רעננה | linen #F4EFE7 + olive #5E6B3F + terracotta #C46A4A + ink #2B2620, armchair + arched window hero, room tiles | reel36 | REEL 05.12 |
+| רגע | family & kids photographer | פתח תקווה | cream #FBF7F0 + charcoal #222 + golden #E3A857, gallery from assets/gen (ph-hero/sea/night) | reel37 | REEL2 05.12 |

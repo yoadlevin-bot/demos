@@ -61,3 +61,8 @@ Yoad on v3 (SFX only): "זה סתם סטינג אפקטס שנדחפו סתם. �
 - Setup: pip install --no-deps tinysoundfont; git clone --depth 1 https://github.com/mrbumpy409/GeneralUser-GS /home/claude/GeneralUser-GS.
 
 Yoad on v3b (04.12): "הרבה יותר טוב... פעם הבאה אני מצפה לרמה שווה ערך לזאת או יותר". The 04.12 reels are the minimum bar for every future reel.
+
+## 05.12.2026 (score_0512.py)
+- REEL reel36 (interior designers, guess): nu-disco 112 bpm A minor→C. Mystery = marimba "question" motif per clue panel + clock-like rim 8ths + muted bass; snare roll + riser; DROP on the reveal (beat 10, 5.36s): four-on-floor, offbeat open hats, octave bass, Rhodes stabs; half-beat cut, end card on beat 17. -13.2 LUFS.
+- REEL2 reel37 (photographers, Hanukkah): warm acoustic pop 98 bpm G major. Nylon-guitar strums (GM 24) + shaker + soft claps + glockenspiel twinkles; drums thin during the camera push, one-beat stop on the tap (ringing chord), bass + full groove enter on the hard cut to chat (beat 7); end card on beat 13. -13.5 LUFS.
+- Lesson: frames.js needs `window.T=T` (a top-level const is not on window).
