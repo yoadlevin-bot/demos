@@ -53,6 +53,54 @@ def reel36(video='../out/reel36_raw.mp4', out='../out/REEL-2026-12-05.mp4'):
           (g(17), 'impact', .45, 0), (g(17) + .45, 'digits', .3, 0)]
     return mux(video, finish(M, out + '.wav', fx), out)
 
+def reel37(video='../out/reel37_raw.mp4', out='../out/REEL2-2026-12-05.mp4'):
+    """Photographers, Hanukkah night 2. 98 bpm, G major, warm acoustic pop: nylon-guitar strums, shaker, soft claps,
+    glockenspiel 'candle' twinkles. Beats 0-3.5 gentle groove (gallery pan); camera push (3.5-6) = riser + guitar swells, drums thin out;
+    TAP on beat 6 = one-beat stop; CUT to chat on beat 7 = full groove + bass enters; bubbles on 7.5 and 10;
+    half-beat drum cut, end card on beat 13."""
+    B = 60 / 98; g = lambda b: b * B; secs = 11.6; M = Mix(secs)
+    prog = [(0, 43, [55, 59, 62, 67, 71]), (2, 40, [52, 55, 59, 64, 67]), (4, 36, [48, 55, 60, 64, 67]), (6, 38, [50, 54, 57, 62, 66]),
+            (7, 43, [55, 59, 62, 67, 71]), (9, 40, [52, 55, 59, 64, 67]), (11, 36, [48, 55, 60, 64, 67]), (13, 43, [55, 59, 62, 67, 71]),
+            (15, 38, [50, 54, 57, 62, 66]), (17, 43, [55, 59, 62, 67, 71])]
+    gt = []
+    pat = [(0, 1, 96), (.5, -1, 70), (1, 1, 84), (1.25, -1, 60), (1.5, 1, 80)]  # down/up strums
+    for b0, root, ch in prog:
+        span = 1 if b0 == 6 else 2
+        for db, d, v in pat:
+            b = b0 + db
+            if b >= b0 + span or (5.95 < b < 7) or (12.5 <= b < 13): continue
+            if 3.5 <= b < 6: v = int(v * .8)
+            notes = ch if d > 0 else ch[::-1][:3]
+            for j, m in enumerate(notes): gt.append((g(b) + j * .014, m, .55 * B, v))
+    for j, m in enumerate([50, 54, 57, 62, 66]): gt.append((g(6) + j * .03, m, 1.0 * B, 100))  # tap chord, let ring
+    M.bus['gtr'] = sf_part(gt, secs, 0, 24, gain=-2) * .85
+    tw = [(g(0.5), 83, .6, 70), (g(1.5), 86, .6, 60), (g(7.5), 86, .5, 80), (g(7.75), 83, .5, 70), (g(10), 88, .5, 80), (g(10.25), 86, .5, 70),
+          (g(13), 91, .9, 90), (g(13), 86, .9, 70), (g(14.5), 83, .6, 55), (g(16.5), 86, .6, 55)]
+    M.bus['glk'] = sf_part(tw, secs, 0, 9, gain=-5) * .55
+    for i in range(int(17.5 * 4)):
+        b = i / 4
+        if 6 <= b < 7 or 12.5 <= b < 13: continue
+        M.add('perc', g(b), hat() * (1.0 if i % 2 else .5), .22 if b < 3.5 or b >= 7 else .12, .35)  # shaker-ish
+    for b in np.arange(0, 17.5, 1):
+        if 6 <= b < 7 or 12.5 <= b < 13: continue
+        if b < 3.5 or b >= 7:
+            M.add('drums', g(b), kick(.4, 58), .7 if b >= 7 else .5); M.kicks.append(g(b))
+        if b % 2 == 1 and (b < 3.5 or b >= 7): M.add('drums', g(b), clap(), .45, .05); M.add('drums', g(b), snare(), .15)
+    for b0, root, ch in prog:
+        if b0 < 7: continue
+        for db in (0, 1, 1.5):
+            b = b0 + db
+            if 12.5 <= b < 13 or b >= b0 + 2: continue
+            M.add('bass', g(b), b808(root, .5 * B), .5)
+    M.bus['bass'] = lpf(M.bus['bass'], 900)
+    M.add('drums', g(7), crash(), .4, .3); M.add('drums', g(13), crash(), .55, -.2)
+    M.add('stab', g(13), supersaw([55, 59, 62, 67, 71], .5, 3000), .4)
+    sc = M.sidechain(.3)
+    M.bus['gtr'] = M.bus['gtr'] * (0.7 + 0.3 * sc)
+    fx = [(g(3.5), 'whoosh', .3, 0, {'d': .5}), (g(6), 'riser', .3, 0, {'d': 1.2}), (g(6), 'tap', .75, 0), (g(6) + .02, 'haptic', .25, 0),
+          (g(7.5), 'send', .35, .2), (g(10), 'notify', .45, -.2), (g(13), 'impact', .4, 0), (g(13) + .45, 'digits', .3, 0)]
+    return mux(video, finish(M, out + '.wav', fx), out)
+
 if __name__ == '__main__':
     w = sys.argv[1] if len(sys.argv) > 1 else 'all'
     if w in ('36', 'all'): print(reel36())
