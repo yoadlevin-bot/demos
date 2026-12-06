@@ -18,3 +18,10 @@ Sources: Meta Ad Library (Israel, active, "בניית אתרים", ~330 results,
 - Monthly-fee model still runs (וויקס לי, 495 ש״ח בחודש, since 29.05) and "no long contract" is used as a selling point (Nicolution). → Our one-time fixed price stays a clear contrast.
 - Results claims still everywhere (סטודיו פרץ "מ־154 ₪ למיליון", All Internet "2 מיליון בשבוע"). → We keep showing, not promising.
 - FB 2026: original content favored, reposts demoted; hook in first 3s with a specific number; reply to comments fast (socialmediaexaminer, opus.pro). Matches our rules.
+
+## 2026-12-06 (Sunday, web search only; ad library not opened, time)
+- Facebook Reels feed is mostly recommended (non-followers); ranking weighs watch-to-end, full-screen opens, topic; engagement bait can be demoted; 'Not interested' weighs more. → keep hooks honest, short loops, no fake bait. (buffer.com/library/facebook-news-feed-algorithm)
+- Meta demotes reused/near-identical content → our per-reel unique composition + score is right; don't repost templates unchanged. (mediapost.com 413530)
+- Either/or questions get the most comments; weekly recurring series build return viewers. → today: A/B dentists reel; idea for the week: 'A או B?' as a weekly series with next-day reveal. (yourdigitalpeople.com/?p=2661)
+- Israeli competitors sell fixed price lists (e.g. basic site ₪2,000, custom ₪4,800, landing ₪1,000–2,500) with 'עיצוב ייחודי' and no preview. Nobody shows the client's own draft before paying → our 'רואים לפני שמשלמים' is the gap. (b144 listing)
+- DIY AI page builders target small businesses (Morning: AI business page, pay to go live). → idea: reel 'אתר AI ב־24 ₪ לחודש מול אתר שנבנה לכם' (no competitor name, facts only) — propose to Yoad first.

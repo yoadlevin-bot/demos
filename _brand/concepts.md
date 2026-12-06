@@ -43,3 +43,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | מאזן | accountants & tax advisors (self-employed, tax refunds) | כפר סבא | off-white #FAFAF7 + indigo #1E2A5A + gold #D6A93C, bar-chart hero | post-h2 | POST 05.12 |
 | גוון | interior design studio (apartments, private homes) | רעננה | linen #F4EFE7 + olive #5E6B3F + terracotta #C46A4A + ink #2B2620, armchair + arched window hero, room tiles | reel36 | REEL 05.12 |
 | רגע | family & kids photographer | פתח תקווה | cream #FBF7F0 + charcoal #222 + golden #E3A857, gallery from assets/gen (ph-hero/sea/night) | reel37 | REEL2 05.12 |
+| גשר | family-law lawyers (divorce, custody, prenups) | פתח תקווה | ivory #F7F4EE + midnight #1B2236 + copper #B87333, arch-bridge hero | post-law | POST 06.12 |
+| לבן | dental clinic (A: light #F6FAFA + teal #0E7C7B tooth hero; B: ink #101826 + sand #E8C99A arch hero) | קריית אונו | see A/B | reel38 | REEL 06.12 |
+| מפלס | renovation contractor (kitchens, homes) | ראש העין | cream #F3F0EA + forest #1F3A34 + rust #C0532F, kit-before/after illustrations | reel39 | REEL2 06.12 |

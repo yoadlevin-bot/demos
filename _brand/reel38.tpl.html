@@ -1,0 +1,153 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL38 (06.12) DENTAL CLINICS, HANUKKAH night 3 (code שמן). Format 6 A/B in a NEW composition: no device, two tall full-bleed
+   macro panels side by side (split screen) with giant A / B letters, alternating spotlight on the beat, panels drift-scroll from frame 0.
+   GRAPHITE stage with a vertical light seam between the panels (no grid, no floor). Funk 104 bpm. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;background:#090D18;margin:0}
+.stage{position:absolute;inset:0;overflow:hidden;color:#fff;background:radial-gradient(40% 26% at 50% 66%,rgba(63,149,246,.22),transparent 70%),radial-gradient(90% 50% at 50% 0%,#141B2C,transparent 70%),#090D18}
+.seam{position:absolute;left:538px;width:4px;top:900px;height:860px;background:linear-gradient(transparent,#7FB8FF,transparent);box-shadow:0 0 40px 8px rgba(63,149,246,.55);z-index:4}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.75);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 0 34px rgba(63,149,246,.55)}
+.chip .fl{width:14px;height:22px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 72%,#fff 0 25%,#BFE0FF 55%,#9CD0FF 75%);box-shadow:0 0 12px #fff}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 96px/1.03 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:700;font-size:54px;display:block;margin-bottom:8px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.pill{position:absolute;top:748px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 0 40px rgba(63,149,246,.35)}
+.pill svg{width:44px;height:44px;color:#25D366}.pill b{font-weight:900}.pill .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324}
+.pan{position:absolute;top:940px;width:450px;height:780px;border-radius:36px;overflow:hidden;z-index:5;transform-origin:50% 50%}
+#pa{right:72px}#pb{left:72px}
+.big{position:absolute;z-index:7;width:116px;height:116px;margin:-58px 0 0 -58px;top:940px;border-radius:50%;display:grid;place-items:center;font:900 72px/1 Heebo;background:#141B2C;border:3px solid rgba(255,255,255,.55);direction:ltr}
+#la{left:783px}#lb{left:297px}
+.cam{position:absolute;left:0;top:0;width:450px;height:1150px}
+/* A: light clinic */
+#pa .cam{background:#F6FAFA;color:#10302F}
+.a-nav{height:96px;display:flex;align-items:center;gap:12px;padding:0 26px;justify-content:flex-start}
+.a-nav i{width:46px;height:46px;border-radius:14px;background:#0E7C7B;display:grid;place-items:center}.a-nav i svg{width:30px;height:30px}
+.a-nav b{font:900 32px/1 Heebo;display:block}.a-nav small{font:600 15px/1 Heebo;color:#4a6b6a;display:block;margin-top:5px}
+.a-hero{margin:4px 22px 0;height:340px;border-radius:28px;background:radial-gradient(70% 70% at 30% 30%,#CFF0EC,#9FDCD5 60%,#7CC8C0);position:relative;overflow:hidden}
+.a-hero svg{position:absolute;left:40px;bottom:-30px;width:250px;height:280px;filter:drop-shadow(0 20px 30px rgba(14,124,123,.35))}
+.a-hero .tag{position:absolute;right:18px;top:18px;background:#fff;font:800 18px/1 Heebo;padding:9px 14px;border-radius:99px;color:#0E7C7B}
+.a-h{padding:26px 26px 0;font:300 50px/1.02 Heebo}.a-h b{font-weight:900;display:block}.a-h em{font-style:normal;font-weight:900;color:#0E7C7B}
+.a-sv{display:flex;flex-wrap:wrap;gap:10px;padding:22px 26px 0}.a-sv span{background:#E2F3F1;color:#0E5E5D;font:700 20px/1 Heebo;padding:11px 15px;border-radius:99px}
+.wa{margin:30px 26px 0;height:96px;border-radius:24px;display:flex;align-items:center;justify-content:center;gap:14px;font:900 32px/1 Heebo}.wa svg{width:40px;height:40px}
+#pa .wa{background:#0E7C7B;color:#fff}
+.a-hrs{margin:22px 26px 0;font:600 22px/1.5 Heebo;color:#4a6b6a}
+/* B: dark boutique clinic */
+#pb .cam{background:#101826;color:#F1E9DC}
+.b-nav{height:96px;display:flex;align-items:center;gap:12px;padding:0 26px;border-bottom:1px solid rgba(232,217,196,.18)}
+.b-nav i{width:46px;height:46px;border-radius:50%;border:2.5px solid #E8D9C4;display:grid;place-items:center}.b-nav i svg{width:26px;height:26px}
+.b-nav b{font:300 32px/1 Heebo;letter-spacing:.08em;display:block}.b-nav small{font:600 15px/1 Heebo;color:#B9AA92;display:block;margin-top:5px}
+.b-h{padding:34px 26px 0;font:900 58px/1.0 Heebo}.b-h em{font-style:normal;color:#E8C99A;font-weight:300;display:block}
+.b-arch{margin:26px 26px 0;height:330px;border-radius:200px 200px 26px 26px;background:linear-gradient(160deg,#2A3A52,#16202F 70%);position:relative;overflow:hidden;border:1.5px solid rgba(232,217,196,.25)}
+.b-arch svg{position:absolute;left:50%;top:56%;width:190px;height:215px;transform:translate(-50%,-50%)}
+.b-arch:after{content:"";position:absolute;inset:0;background:radial-gradient(50% 40% at 50% 30%,rgba(232,201,154,.35),transparent 70%)}
+.b-sv{padding:22px 26px 0;font:600 22px/1.9 Heebo;color:#D9CDB9}.b-sv span{display:block;border-bottom:1px solid rgba(232,217,196,.15)}
+#pb .wa{background:#E8C99A;color:#101826}
+.tap{position:absolute;width:96px;height:96px;border-radius:50%;background:rgba(255,255,255,.6);border:6px solid #fff;box-shadow:0 12px 34px rgba(0,0,0,.45);z-index:30;opacity:0}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:12}
+#end{position:absolute;inset:0;z-index:10;display:none;background:linear-gradient(#090D18 64%,rgba(9,13,24,0) 84%)}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 34px rgba(63,149,246,.55)}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#DCE6F5}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#2563EB;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 70px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 44px/1.38 Heebo;color:#DCE6F5}#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1150px;right:90px;font:800 46px/1 Heebo;color:#fff}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="tooth" viewBox="0 0 100 112"><path d="M50 14c-9-9-30-12-38 2-8 15-1 33 4 46 4 11 5 40 15 44 8 3 8-26 19-26s11 29 19 26c10-4 11-33 15-44 5-13 12-31 4-46-8-14-29-11-38-2z" fill="#fff"/><path d="M28 30c4-6 12-7 16-3" stroke="#BFE7E2" stroke-width="5" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="tooth2" viewBox="0 0 100 112"><path d="M50 14c-9-9-30-12-38 2-8 15-1 33 4 46 4 11 5 40 15 44 8 3 8-26 19-26s11 29 19 26c10-4 11-33 15-44 5-13 12-31 4-46-8-14-29-11-38-2z" fill="none" stroke="#E8D9C4" stroke-width="4"/></symbol>
+</defs></svg>
+<div class="stage grain on-dark">
+<div class="pan" id="pa"><div class="cam" id="ca">
+ <div class="a-nav"><i><svg><use href="#tooth"/></svg></i><div><b>לבן</b><small>מרפאת שיניים · קריית אונו</small></div></div>
+ <div class="a-hero"><span class="tag">תורים גם בערב</span><svg><use href="#tooth"/></svg></div>
+ <div class="a-h">טיפולי שיניים<b>לכל <em>המשפחה.</em></b></div>
+ <div class="a-sv"><span>בדיקה וניקוי</span><span>הלבנה</span><span>יישור שקוף</span><span>ילדים</span></div>
+ <div class="wa" id="wa-a">{{WA}}<span>תור בוואטסאפ</span></div>
+ <div class="a-hrs">א׳–ה׳ <span dir="ltr">8:00–20:00</span></div>
+</div></div>
+<div class="pan" id="pb"><div class="cam" id="cb">
+ <div class="b-nav"><i><svg><use href="#tooth2"/></svg></i><div><b>לבן</b><small>מרפאת שיניים · קריית אונו</small></div></div>
+ <div class="b-h">טיפולי שיניים<em>בשקט ובנחת.</em></div>
+ <div class="b-arch"><svg><use href="#tooth2"/></svg></div>
+ <div class="b-sv"><span>בדיקה וניקוי</span><span>הלבנה</span><span>יישור שקוף</span></div>
+ <div class="wa" id="wa-b">{{WA}}<span>תור בוואטסאפ</span></div>
+</div></div>
+<div class="big" id="la">A</div><div class="big" id="lb">B</div>
+<div class="seam" id="seam"></div>
+<div class="tap" id="tap"></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip"><span class="fl"></span>חנוכה · נר שלישי · <span dir="ltr">6.12</span></div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">מרפאות שיניים:</span></span><span class="ln"><span>אותה מרפאה.</span></span><span class="ln"><span><em>A</em> או <em>B</em>?</span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">כתבו בתגובות. ואצלנו:</span></span><span class="ln"><span>רואים את האתר</span></span><span class="ln"><span><em>לפני שמשלמים.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">הערב בוחרים עסק אחד:</span></span><span class="ln"><span>סקיצה לאתר</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+</div>
+<div class="pill">{{WA}}<span>סקיצה בחינם: <b>'שמן'</b></span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">חנוכה · 8 ערבים, 8 סקיצות</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'שמן'</em></span></span></div>
+ <div id="e0">+ שם המרפאה בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">כל ערב בחנוכה בוחרים עסק אחד<br>ובונים לו <b>סקיצת אתר בחינם,</b><br>בלי התחייבות.</div>
+ <div id="e4">אתר מלא: 2,900 ₪, מחיר קבוע.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/104, g=b=>b*B; const T=12.2; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.36));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// beat map: A spot 2, B spot 4, A 5, B 5.5 (fast), both 6; question 6.5; scroll to WA 8-10; tap A 10, tap B 11; END 13
+const SA=g(2), SB=g(4), Q=g(6), SC=g(8), TA=g(10), TB=g(11), END=g(13);
+function spot(t){ // returns [a,b] emphasis 0..1
+ const k=x=>Math.sin(cl(x)*Math.PI);
+ let a=k(p(t,SA-.15,SB-.15))*1, b=k(p(t,SB-.15,g(5)-.1));
+ a=Math.max(a,k(p(t,g(5)-.1,g(5.5)-.05))); b=Math.max(b,k(p(t,g(5.5)-.05,g(6)-.05)));
+ return [a,b];}
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(6)-.3,true,t); lines('h2',g(6.5),g(9.6),false,t); lines('h3',g(10),END-0.3,false,t);
+ const [a,b]=spot(t);
+ [['pa','la',a,b,1],['pb','lb',b,a,-1]].forEach(([pn,ln,me,other,s])=>{
+  const sc=1+0.05*me-0.05*other, y=-26*me+18*other;
+  $(pn).style.transform=`translateY(${y}px) scale(${sc})`;
+  $(pn).style.filter=`brightness(${1-0.45*other}) saturate(${1-0.3*other})`;
+  $(pn).style.boxShadow=me>.05?`0 0 ${90*me}px rgba(63,149,246,${.7*me}), 0 0 0 ${4*me}px #3F95F6`:'0 40px 80px -40px rgba(0,0,0,.7)';
+  $(ln).style.background=me>.05?`rgba(37,99,235,${me})`:'#141B2C'; $(ln).style.borderColor=me>.05?'#fff':'rgba(255,255,255,.55)'; $(ln).style.boxShadow=me>.05?`0 0 ${60*me}px rgba(63,149,246,.9)`:'none';
+  $(ln).style.transform=`translateY(${y-10*me}px) scale(${1+.12*me})`;
+ });
+ // drift scroll already moving at frame 0, then scroll to WA buttons
+ const dr=t*10, sc2=eio(p(t,SC,SC+g(1.5)));
+ $('ca').style.transform=`translateY(${-dr*(1-sc2)-300*sc2}px)`; $('cb').style.transform=`translateY(${-dr*(1-sc2)-290*sc2}px)`;
+ $('seam').style.opacity=.55+.45*Math.abs(Math.sin(t*Math.PI/B/2));
+ // taps on beats 10 (A) and 11 (B)
+ const tap=(T0,x,y)=>{const q=p(t,T0-.2,T0+.25);return q>0&&q<1?[Math.sin(q*Math.PI),x,y]:null};
+ const ta=tap(TA,780,1420)||tap(TB,300,1430); const el=$('tap');
+ if(ta){el.style.opacity=ta[0];el.style.left=ta[1]-48+'px';el.style.top=ta[2]-48+'px';el.style.transform=`scale(${1-.3*ta[0]})`}else el.style.opacity=0;
+ $('wa-a').style.transform=`scale(${1-.06*Math.sin(p(t,TA-.05,TA+.15)*Math.PI)})`; $('wa-b').style.transform=`scale(${1-.06*Math.sin(p(t,TB-.05,TB+.15)*Math.PI)})`;
+ const e=p(t,END,END+0.3); const on=t>=END; $('end').style.display=on?'block':'none'; $('main').style.opacity=on?0:1;
+ ['pa','pb','la','lb','seam'].forEach(id=>{$(id).style.opacity=on?.45:1; if(on){$(id).style.filter='blur(8px)'}});
+ if(on){ $('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;
+  ['pa','pb'].forEach(id=>$(id).style.transform+=' translateY(150px) scale(.92)'); }
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>

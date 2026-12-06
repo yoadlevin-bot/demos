@@ -1,0 +1,93 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST (04.12) REAL-ESTATE AGENTS, HANUKKAH "8 ערבים, 8 סקיצות" (code חנוכה). NEW "hanukkiah" layout: deep navy night with soft star dust, straight phone left (realtor concept site), right column: what happens every evening + a stylized hanukkiah of 8 glass candles + taller shamash, candle 1 (right) and shamash lit with BLUE flames, the rest unlit. CTA band. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(40% 34% at 74% 66%,rgba(63,149,246,.30),transparent 72%),radial-gradient(50% 40% at 22% 56%,rgba(63,149,246,.18),transparent 72%),#050A16;color:#fff}
+.dust{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(160,200,255,.55) 1.3px,transparent 1.6px),radial-gradient(circle,rgba(160,200,255,.3) 1px,transparent 1.3px);background-size:97px 89px,53px 61px;background-position:11px 7px,31px 23px;-webkit-mask-image:linear-gradient(#000,transparent 55%);opacity:.6}
+.slide>.logo{top:auto;bottom:56px;right:90px;z-index:7}
+.eb{position:absolute;top:84px;right:90px;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;font:800 32px/1 Heebo;padding:15px 28px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.45)}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#fff}
+.h1{position:absolute;top:168px;right:90px;left:80px;font:900 118px/1.0 Heebo;letter-spacing:-.025em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+.h1 .lt{font-weight:800;display:block;font-size:56px;white-space:nowrap;margin-bottom:14px;color:#9CC3FF}
+/* phone */
+#ph{position:absolute;left:70px;top:470px;width:380px;height:572px;transform:scale(1.13);transform-origin:0 0;z-index:4;filter:drop-shadow(0 46px 56px rgba(0,0,0,.6)) drop-shadow(0 0 60px rgba(63,149,246,.3))}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:56px 56px 0 0;-webkit-mask-image:linear-gradient(#000 84%,transparent)}
+.phone{width:380px;height:780px;border-radius:56px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:354px;height:754px;border-radius:44px;overflow:hidden;position:relative;background:#F8F6F1;color:#1A1F2B}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#1A1F2B;color:#fff}
+.sb .bat{width:26px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.hero{position:relative;height:300px;background:#1A1F2B;color:#fff;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-nav{position:relative;z-index:2;padding:64px 20px 0;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:40px;height:40px;border-radius:10px;background:#6E8B74;display:grid;place-items:center}.c-brand i svg{width:24px;height:24px}
+.c-brand b{font:900 27px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#C9D6CB;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.5px solid #fff;border-bottom:2.5px solid #fff;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #fff}
+.c-h{position:relative;z-index:2;font:900 33px/1.08 Heebo;padding:20px 20px 0;text-shadow:0 2px 12px rgba(26,31,43,.8)}.c-h em{font-style:normal;color:#A9C7AE}
+.list{padding:14px 12px 0;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 20px -14px rgba(26,31,43,.5)}
+.card svg{display:block;width:100%;height:74px}
+.card b{display:block;font:800 14px/1.1 Heebo;padding:8px 10px 0}.card small{display:block;font:500 12px/1 Heebo;color:#6E8B74;padding:4px 10px 10px}
+.c-wa{margin:12px 14px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:15px;border-radius:12px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+/* right column */
+.how{position:absolute;right:90px;width:470px;top:530px;z-index:5}
+.how .k{font:700 30px/1 Heebo;color:#9CC3FF}
+.how .t{font:800 44px/1.16 Heebo;margin-top:14px}
+.how .t b{color:#3F95F6;font-weight:900}
+.how .s{font:500 34px/1.3 Heebo;color:rgba(255,255,255,.82);margin-top:16px}
+/* hanukkiah */
+.hk{position:absolute;right:90px;width:470px;top:830px;height:230px;z-index:5}
+.cand{position:absolute;bottom:52px;width:34px;border-radius:9px 9px 4px 4px;background:linear-gradient(90deg,rgba(255,255,255,.10),rgba(255,255,255,.22) 50%,rgba(255,255,255,.08));border:1.5px solid rgba(160,200,255,.35)}
+.cand.on{background:linear-gradient(90deg,#DCEBFF,#fff 50%,#C9DDFB);border-color:#fff;box-shadow:0 0 26px rgba(63,149,246,.6)}
+.fl{position:absolute;left:50%;width:26px;height:44px;margin-left:-13px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 72%,#fff 0 22%,#9CD0FF 45%,#3F95F6 70%,rgba(63,149,246,0) 72%);filter:drop-shadow(0 0 14px #3F95F6) drop-shadow(0 0 30px rgba(63,149,246,.9))}
+.wick{position:absolute;left:50%;width:2px;height:8px;margin-left:-1px;background:rgba(160,200,255,.5)}
+.base{position:absolute;left:0;right:0;bottom:36px;height:10px;border-radius:6px;background:linear-gradient(90deg,#2563EB,#3F95F6);box-shadow:0 0 24px rgba(63,149,246,.7)}
+.tonight{position:absolute;bottom:-6px;font:800 26px/1 Heebo;color:#fff;white-space:nowrap;transform:translateX(50%)}
+/* band */
+.band{position:absolute;left:60px;right:60px;top:1092px;height:132px;border-radius:24px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:6;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 32px/1.18 Heebo}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}
+.band .tel{font:900 64px/1 Heebo;direction:ltr;white-space:nowrap}
+.fict{position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+
+/* POST (06.12) FAMILY-LAW LAWYERS (code לילה). NEW "night search" layout: giant faint 23:00 clock numerals behind, straight phone LEFT with the family-law concept site (status bar 23:04), right column = what a client looks for at night, 3 numbered glass rows with icons, CTA band. */
+.clock{position:absolute;left:40px;top:430px;font:900 300px/1 Heebo;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px rgba(63,149,246,.38);direction:ltr;z-index:1}
+#ph{left:70px;top:520px;transform:scale(1.08)}
+.how{right:90px;width:470px;top:540px}
+.sub2{position:absolute;right:90px;top:500px;font:600 40px/1.2 Heebo;color:#DCE6F5;z-index:5}.sub2 b{color:#3F95F6;font-weight:900}
+.rows{position:absolute;right:90px;width:470px;top:640px;z-index:5;display:flex;flex-direction:column;gap:18px}
+.row{display:flex;gap:18px;align-items:flex-start;padding:20px 22px;border-radius:22px;background:rgba(255,255,255,.06);border:1.5px solid rgba(160,200,255,.22)}
+.row i{flex:none;width:54px;height:54px;border-radius:15px;background:#2563EB;display:grid;place-items:center;font:900 26px/1 Heebo;font-style:normal;box-shadow:0 0 24px rgba(63,149,246,.5)}
+.row b{display:block;font:800 36px/1.12 Heebo}.row small{display:block;font:500 27px/1.3 Heebo;color:rgba(255,255,255,.78);margin-top:6px}
+</style></head><body>
+<section class="slide grain on-dark">
+<div class="dust"></div>
+{{LOGO_D}}
+<div class="eb">דיני משפחה · מה לקוח רואה</div>
+<div class="h1"><span class="lt">עורכי דין לדיני משפחה:</span>ככה לקוח מחפש<br>אתכם ב־<em>23:00.</em></div>
+<div class="sub2">והודעה בוואטסאפ <b>מחכה לכם בבוקר.</b></div>
+<div class="rows">
+ <div class="row"><i>1</i><div><b>במה אתם מטפלים</b><small>גירושין, משמורת, הסכמי ממון</small></div></div>
+ <div class="row"><i>2</i><div><b>איפה אתם</b><small>המשרד והאזור, בלי לחפש</small></div></div>
+ <div class="row"><i>3</i><div><b>איך כותבים בשקט</b><small>וואטסאפ בלחיצה, בלי שיחה</small></div></div>
+</div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr" style="background:#F7F4EE;color:#1B2236"><div class="notch"></div><div class="sb" style="background:#1B2236"><span>23:04</span><span class="bat"></span></div>
+ <div class="hero" style="background:#1B2236;height:330px">
+  <svg viewBox="0 0 354 330" preserveAspectRatio="xMidYMid slice"><rect width="354" height="330" fill="#1B2236"/>
+   <path d="M-10 300 Q177 150 364 300" stroke="#B87333" stroke-width="3" fill="none" opacity=".9"/>
+   <path d="M30 300 V250 M80 300 V214 M130 300 V194 M177 300 V188 M224 300 V194 M274 300 V214 M324 300 V250" stroke="#B87333" stroke-width="2" opacity=".55"/>
+   <path d="M-10 300 H364" stroke="#B87333" stroke-width="3" opacity=".9"/>
+   </svg>
+  <div class="c-nav"><div class="c-brand"><i style="background:#B87333"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M3 17 Q12 6 21 17 M3 17h18"/></svg></i><div><b>גשר</b><small style="color:#E3C8AE">דיני משפחה · פתח תקווה</small></div></div><span class="bg"></span></div>
+  <div class="c-h">גירושין והסכמים,<br><em style="color:#E3A774">בדיסקרטיות מלאה.</em></div>
+ </div>
+ <div class="list" style="grid-template-columns:1fr 1fr">
+  <div class="card" style="padding:12px"><b style="padding:0">גירושין</b><small style="padding:4px 0 0;color:#B87333">הסכם וגישור</small></div>
+  <div class="card" style="padding:12px"><b style="padding:0">משמורת</b><small style="padding:4px 0 0;color:#B87333">הסדרי שהות</small></div>
+ </div>
+ <div class="c-wa">{{WA}}<span>שאלה דיסקרטית בוואטסאפ</span></div>
+</div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>"לילה"</b> + שם המשרד<br>סקיצה חינם · 2,900 ₪ קבוע</span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section>
+</body></html>
