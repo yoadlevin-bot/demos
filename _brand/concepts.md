@@ -46,3 +46,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | גשר | family-law lawyers (divorce, custody, prenups) | פתח תקווה | ivory #F7F4EE + midnight #1B2236 + copper #B87333, arch-bridge hero | post-law | POST 06.12 |
 | לבן | dental clinic (A: light #F6FAFA + teal #0E7C7B tooth hero; B: ink #101826 + sand #E8C99A arch hero) | קריית אונו | see A/B | reel38 | REEL 06.12 |
 | מפלס | renovation contractor (kitchens, homes) | ראש העין | cream #F3F0EA + forest #1F3A34 + rust #C0532F, kit-before/after illustrations | reel39 | REEL2 06.12 |
+| מתאר | architecture studio (private homes, additions) | מודיעין | slate #1F2A33 + concrete #EEECE8 + ochre #C8913A, vector modernist house render (glass + wood slats) | post-arch | POST 07.12 |
+| שחר | personal trainer (1:1, pairs, park) | רמת השרון | burgundy #7A1F2B + sand #EFE9E1 + peach sun, kettlebell/dumbbell hero, weekly schedule rows | reel40 | REEL 07.12 |
+| שיבולת | clinical dietitian (clinic + Zoom; sport, kids, vegetarian) | רחובות | forest #1F4D3A + cream #FAF6EE + tomato #E2553B, plate hero | reel41 | REEL2 07.12 |
