@@ -1,0 +1,160 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050A16;margin:0}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.75);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:424px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 98px/1.03 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:700;font-size:56px;display:block;margin-bottom:8px;color:#9CC3FF}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.pill svg{width:44px;height:44px;color:#25D366}
+.pill b{font-weight:900}.pill .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324}
+.tap{position:absolute;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.55);border:4px solid #fff;box-shadow:0 10px 30px rgba(11,19,36,.35);z-index:24;opacity:0;left:105px;bottom:14px}
+#end{position:absolute;inset:0;z-index:10;display:none;background:linear-gradient(#050A16 62%,rgba(5,10,22,.0) 80%)}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#DCE6F5}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px 40px;border-radius:34px;background:#2563EB;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 70px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 44px/1.38 Heebo;color:#DCE6F5}
+#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1150px;right:90px;font:800 46px/1 Heebo;color:#fff}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:12}
+.tap{left:120px;bottom:12px;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.55);border:4px solid #fff;position:absolute;z-index:24;opacity:0}
+#end{background:linear-gradient(#070B14 64%,rgba(7,11,20,0) 82%)}
+/* REEL40 (07.12) PERSONAL TRAINERS, HANUKKAH night 4 (code סופגנייה). Format 5 POV "21:40" in a NEW composition: DARK navy stage with flat floor grid + giant outlined clock numerals 21:40 behind; one phone LEFT (customer) auto-scrolls a trainer site -> camera push into the WA button -> tap = DROP -> chat bubble in the phone -> a big glass notification card slams in on the RIGHT (the trainer's side). 124 bpm electro-house. */
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(50% 30% at 30% 70%,rgba(63,149,246,.28),transparent 70%),radial-gradient(40% 26% at 80% 62%,rgba(63,149,246,.18),transparent 70%),#050A16;color:#fff}
+.floor{position:absolute;left:-200px;right:-200px;top:1180px;height:900px;background-image:linear-gradient(rgba(63,149,246,.55) 2px,transparent 2px),linear-gradient(90deg,rgba(63,149,246,.55) 2px,transparent 2px);background-size:90px 90px;transform:perspective(700px) rotateX(62deg);transform-origin:50% 0;-webkit-mask-image:linear-gradient(#000,transparent 75%);opacity:.75}
+.clk{position:absolute;right:40px;top:880px;font:900 250px/1 Heebo;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:3px rgba(63,149,246,.45);direction:ltr;z-index:1}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.chip .fl{width:14px;height:22px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 72%,#fff 0 25%,#BFE0FF 55%,#9CD0FF 75%);box-shadow:0 0 12px #fff}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.pill{position:absolute;top:744px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 0 40px rgba(63,149,246,.35)}
+/* phone */
+#ph{position:absolute;left:60px;top:846px;width:400px;height:820px;z-index:5;transform-origin:0 0}
+.phone{width:400px;height:820px;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:14px;box-shadow:inset 0 0 0 2px #3a4566,0 50px 80px -20px rgba(0,0,0,.7),0 0 80px rgba(63,149,246,.35)}
+.scr{width:372px;height:792px;border-radius:47px;overflow:hidden;position:relative;background:#EFE9E1;color:#2A1A1E}
+.notch{position:absolute;top:16px;left:50%;margin-left:-48px;width:96px;height:28px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:56px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 32px 0;direction:ltr;font:700 18px/1 Heebo;background:#7A1F2B;color:#fff}
+.sb .bat{width:26px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+#cam{position:absolute;left:0;top:56px;width:372px;transform-origin:0 0}
+.w-nav{height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;background:#7A1F2B;color:#fff}
+.w-br{display:flex;gap:10px;align-items:center}.w-br i{width:40px;height:40px;border-radius:12px;background:#EFE9E1;display:grid;place-items:center}
+.w-br b{font:900 27px/1 Heebo;display:block}.w-br small{font:600 13px/1 Heebo;color:#F1C9CF;display:block;margin-top:4px}
+.w-hero{height:330px;background:#7A1F2B;color:#fff;position:relative;overflow:hidden}
+.w-hero svg{position:absolute;inset:0}
+.w-h{position:absolute;top:22px;right:20px;font:900 40px/1.04 Heebo}.w-h em{font-style:normal;color:#FFD7A8}
+.w-s{position:absolute;top:118px;right:20px;font:500 18px/1.3 Heebo;color:#F6DDE0}
+.w-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:14px 12px}
+.w-cards div{background:#fff;border-radius:14px;padding:12px 8px;text-align:center;font:800 16px/1.1 Heebo;box-shadow:0 8px 18px -12px rgba(42,26,30,.5)}
+.w-cards small{display:block;font:500 12px/1.2 Heebo;color:#7A1F2B;margin-top:4px}
+.w-sec{padding:6px 18px 0;font:800 22px/1.2 Heebo}.w-row{margin:8px 12px;background:#fff;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;font:600 16px/1 Heebo}.w-row b{color:#7A1F2B}
+.w-wa{margin:14px 14px 0;height:66px;border-radius:16px;background:#25D366;color:#06301A;display:flex;align-items:center;justify-content:center;gap:10px;font:900 21px/1 Heebo;box-shadow:0 14px 26px -12px rgba(37,211,102,.9);position:relative}.w-wa svg{width:28px;height:28px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 12px 30px rgba(0,0,0,.4);z-index:30;opacity:0}
+#chat{position:absolute;inset:56px 0 0 0;background:#EFE7DD;opacity:0;z-index:10}
+#chat:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,.05) 1.5px,transparent 1.6px);background-size:22px 22px}
+.c-top{position:absolute;top:0;left:0;right:0;height:76px;background:#1F2C34;color:#fff;display:flex;align-items:center;gap:12px;padding:0 18px}
+.c-top i{width:46px;height:46px;border-radius:50%;background:#7A1F2B}.c-top b{font:800 21px/1 Heebo;display:block}.c-top small{font:500 14px/1 Heebo;color:#A9B7BF;display:block;margin-top:5px}
+.bb{position:absolute;left:18px;right:40px;top:110px;background:#D9FDD3;border-radius:18px 4px 18px 18px;padding:16px 18px 30px;font:600 25px/1.35 Heebo;color:#111;box-shadow:0 2px 3px rgba(0,0,0,.12);opacity:0}
+.bb small{position:absolute;left:14px;bottom:8px;font:500 13px/1 Heebo;color:#5b7a65;direction:ltr}
+/* notification card (trainer side) */
+#nt{position:absolute;right:56px;width:470px;top:1010px;z-index:7;border-radius:34px;padding:26px 28px;background:rgba(255,255,255,.1);border:1.5px solid rgba(160,200,255,.4);backdrop-filter:blur(14px);box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 60px rgba(63,149,246,.35);opacity:0}
+#nt .a{display:flex;align-items:center;gap:14px;font:700 26px/1 Heebo;color:#BFD6F5}#nt .a i{width:52px;height:52px;border-radius:14px;background:#25D366;display:grid;place-items:center;color:#fff}#nt .a i svg{width:32px;height:32px}
+#nt .a span{flex:1}#nt .a small{font:500 22px/1 Heebo;color:#9fb4d4}
+#nt b{display:block;font:800 34px/1.2 Heebo;margin-top:18px}#nt p{margin:10px 0 0;font:500 30px/1.3 Heebo;color:#E4ECF8}
+/* end */
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px}
+#end{background:linear-gradient(#050A16 64%,rgba(5,10,22,0) 82%)}
+</style></head><body>
+<div class="stage grain on-dark">
+<div class="floor"></div>
+<div class="clk">21:40</div>
+<div id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:40</span><span class="bat"></span></div>
+ <div id="cam">
+  <div class="w-nav"><div class="w-br"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7A1F2B" stroke-width="2.6" stroke-linecap="round"><path d="M3 12h3M18 12h3M6 8v8M18 8v8M9 10v4M15 10v4M9 12h6"/></svg></i><div><b>שחר</b><small>אימון אישי · רמת השרון</small></div></div><svg width="26" height="18"><path d="M0 2h26M0 9h26M0 16h26" stroke="#fff" stroke-width="2.6"/></svg></div>
+  <div class="w-hero"><svg width="372" height="330" viewBox="0 0 372 330"><defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB980"/><stop offset="1" stop-color="#E86B4A"/></linearGradient></defs>
+   <circle cx="286" cy="236" r="80" fill="url(#sun)" opacity=".9"/><path d="M0 300 Q120 260 372 290 V330 H0z" fill="#5C1520"/>
+   <g fill="#2A0E13"><path d="M96 196 a34 34 0 1 0 0.1 0z"/><path d="M78 172 q18 -40 36 0" fill="none" stroke="#2A0E13" stroke-width="11"/><rect x="74" y="262" width="44" height="8" rx="4" opacity=".5"/>
+<rect x="160" y="246" width="16" height="40" rx="5"/><rect x="152" y="252" width="8" height="28" rx="3"/><rect x="176" y="262" width="56" height="8" rx="4"/><rect x="232" y="246" width="16" height="40" rx="5"/><rect x="248" y="252" width="8" height="28" rx="3"/></g>
+</svg>
+   <div class="w-h">מתחילים מחר,<br><em>ב־7:00 בבוקר.</em></div><div class="w-s">אימון ראשון תמיד בהתאמה אישית.</div></div>
+  <div class="w-cards"><div>אימון אישי<small>1 על 1</small></div><div>זוגי<small>חבר או בן זוג</small></div><div>בפארק<small>בוקר וערב</small></div></div>
+  <div class="w-sec">מערכת השבוע</div>
+  <div class="w-row"><span>א׳ · ג׳ · ה׳</span><b>06:30–09:00</b></div>
+  <div class="w-row"><span>ב׳ · ד׳</span><b>18:00–21:00</b></div>
+  <div class="w-wa" id="wwa">{{WA}}<span>אימון ניסיון בוואטסאפ</span><i class="rip" id="rip"></i></div>
+  <div style="height:200px"></div>
+ </div>
+ <div id="chat"><div class="c-top"><i></i><div><b>שחר · אימון אישי</b><small>מחובר/ת עכשיו</small></div></div>
+  <div class="bb" id="m1">היי! ראיתי את האתר. אפשר אימון ניסיון מחר ב־7:00?<small>21:41 ✓✓</small></div></div>
+</div></div><div class="tap" id="tap"></div></div>
+<div id="nt"><div class="a"><i>{{WA}}</i><span>וואטסאפ</span><small>עכשיו</small></div><b>לקוח חדש מהאתר</b><p>אפשר אימון ניסיון מחר ב־7:00?</p></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip"><span class="fl"></span>חנוכה · נר רביעי · סקיצה בחינם</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">מאמני כושר:</span></span><span class="ln"><span>השעה <span dir="ltr">21:40</span>.</span></span><span class="ln"><span><em>מישהו רוצה להתחיל.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">באתר שלכם:</span></span><span class="ln"><span>לחיצה אחת,</span></span><span class="ln"><span><em>ולקוח חדש.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">חנוכה, נר רביעי:</span></span><span class="ln"><span>סקיצת אתר</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+</div>
+<div class="pill">{{WA}}<span>שלחו <b>'סופגנייה'</b></span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">חנוכה · 8 ערבים, 8 סקיצות</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'סופגנייה'</em></span></span></div>
+ <div id="e0">+ שם העסק בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">הערב, 7.12, בוחרים עסק אחד<br>ובונים לו <b>סקיצת אתר בחינם,</b><br>בלי התחייבות.</div>
+ <div id="e4">אתר מלא: 2,900 ₪, מחיר קבוע.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/124, g=b=>b*B; const T=g(17)+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.36));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const PUSH=g(6), TAP=g(8), CHAT=g(8.5), M1=g(9), NT=g(11), END=g(17);
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(7.5),true,t); lines('h2',g(8.5),g(12.5),false,t); lines('h3',g(13),END-0.3,false,t);
+ // site auto-scroll (already moving at frame 0) then the WA button comes to the middle
+ const sc=eio(p(t,0,PUSH)); const ty=-40-sc*260; $('cam').style.transform=`translateY(${ty}px)`;
+ // camera push: phone scales up around the WA button
+ const pu=eio(p(t,PUSH,TAP-0.05)); const back=eio(p(t,CHAT,CHAT+0.5));
+ const rise=1-eo(p(t,0,0.9)); const S=1.16+0.22*pu*(1-back)+0.24*rise; $('ph').style.transform=`translate(${10*pu*(1-back)}px,${-30*pu*(1-back)-50*rise}px) scale(${S}) rotate(${(-1.5+1.5*pu)*(1-back)}deg)`;
+ $('ph').style.filter=`blur(${Math.max(0,(p(t,PUSH,PUSH+.2)-p(t,PUSH+.2,PUSH+.45))*3)}px)`;
+ // tap on the WA button (finger)
+ const wa=$('wwa'); const tp=p(t,TAP-0.3,TAP+0.25);
+ $('tap').style.left='158px'; $('tap').style.top=(56+ty+wa.offsetTop+66/2-42+56)+'px';
+ $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.5); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ wa.style.transform=`scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ $('chat').style.opacity=t>=CHAT?1:0;
+ const a1=eb(p(t,M1,M1+0.35)); $('m1').style.opacity=cl(a1*1.5); $('m1').style.transform=`translateY(${(1-a1)*30}px) scale(${.92+.08*a1})`;
+ // notification slams in on the beat (trainer side)
+ const n=eb(p(t,NT,NT+0.4)); $('nt').style.opacity=cl(n*1.6); $('nt').style.transform=`translateX(${(1-n)*420}px) scale(${.9+.1*n})`;
+ $('nt').style.boxShadow=`0 30px 60px -20px rgba(0,0,0,.6),0 0 ${60+80*Math.max(0,1-p(t,NT,NT+0.8))}px rgba(63,149,246,${.35+.4*Math.max(0,1-p(t,NT,NT+0.8))})`;
+ $('nt').querySelector('i').style.transform=`rotate(${Math.sin(p(t,NT+.2,NT+.8)*Math.PI*6)*8*(1-p(t,NT+.2,NT+.8))}deg)`;
+
+ // clock numerals: slight drift; 21:40 -> 21:41 on the message
+ document.querySelector('.clk').textContent=t>=M1?'21:41':'21:40';
+ document.querySelector('.clk').style.transform=`translateY(${-t*6}px)`;
+ // end
+ const e=p(t,END,END+0.3); $('end').style.display=t>=END?'block':'none'; $('main').style.opacity=t>=END?0:1;
+ $('ph').style.visibility=t>=END?'hidden':'visible'; $('nt').style.visibility=t>=END?'hidden':'visible';
+ if(t>=END){ $('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pq=p(t,END+0.5,END+1.0); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pq*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
