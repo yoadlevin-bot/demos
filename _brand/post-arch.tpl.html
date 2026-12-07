@@ -1,0 +1,130 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST (04.12) REAL-ESTATE AGENTS, HANUKKAH "8 ערבים, 8 סקיצות" (code חנוכה). NEW "hanukkiah" layout: deep navy night with soft star dust, straight phone left (realtor concept site), right column: what happens every evening + a stylized hanukkiah of 8 glass candles + taller shamash, candle 1 (right) and shamash lit with BLUE flames, the rest unlit. CTA band. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(40% 34% at 74% 66%,rgba(63,149,246,.30),transparent 72%),radial-gradient(50% 40% at 22% 56%,rgba(63,149,246,.18),transparent 72%),#050A16;color:#fff}
+.dust{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(160,200,255,.55) 1.3px,transparent 1.6px),radial-gradient(circle,rgba(160,200,255,.3) 1px,transparent 1.3px);background-size:97px 89px,53px 61px;background-position:11px 7px,31px 23px;-webkit-mask-image:linear-gradient(#000,transparent 55%);opacity:.6}
+.slide>.logo{top:auto;bottom:56px;right:90px;z-index:7}
+.eb{position:absolute;top:84px;right:90px;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;font:800 32px/1 Heebo;padding:15px 28px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.45)}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#fff}
+.h1{position:absolute;top:168px;right:90px;left:80px;font:900 118px/1.0 Heebo;letter-spacing:-.025em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+.h1 .lt{font-weight:800;display:block;font-size:56px;white-space:nowrap;margin-bottom:14px;color:#9CC3FF}
+/* phone */
+#ph{position:absolute;left:70px;top:470px;width:380px;height:572px;transform:scale(1.13);transform-origin:0 0;z-index:4;filter:drop-shadow(0 46px 56px rgba(0,0,0,.6)) drop-shadow(0 0 60px rgba(63,149,246,.3))}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:56px 56px 0 0;-webkit-mask-image:linear-gradient(#000 84%,transparent)}
+.phone{width:380px;height:780px;border-radius:56px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:354px;height:754px;border-radius:44px;overflow:hidden;position:relative;background:#F8F6F1;color:#1A1F2B}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#1A1F2B;color:#fff}
+.sb .bat{width:26px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.hero{position:relative;height:300px;background:#1A1F2B;color:#fff;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-nav{position:relative;z-index:2;padding:64px 20px 0;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:40px;height:40px;border-radius:10px;background:#6E8B74;display:grid;place-items:center}.c-brand i svg{width:24px;height:24px}
+.c-brand b{font:900 27px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#C9D6CB;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.5px solid #fff;border-bottom:2.5px solid #fff;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #fff}
+.c-h{position:relative;z-index:2;font:900 33px/1.08 Heebo;padding:20px 20px 0;text-shadow:0 2px 12px rgba(26,31,43,.8)}.c-h em{font-style:normal;color:#A9C7AE}
+.list{padding:14px 12px 0;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 8px 20px -14px rgba(26,31,43,.5)}
+.card svg{display:block;width:100%;height:56px}
+.card b{display:block;font:800 14px/1.1 Heebo;padding:8px 10px 0}.card small{display:block;font:500 12px/1 Heebo;color:#6E8B74;padding:4px 10px 10px}
+.c-wa{margin:12px 14px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:15px;border-radius:12px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+/* right column */
+.how{position:absolute;right:90px;width:470px;top:530px;z-index:5}
+.how .k{font:700 30px/1 Heebo;color:#9CC3FF}
+.how .t{font:800 44px/1.16 Heebo;margin-top:14px}
+.how .t b{color:#3F95F6;font-weight:900}
+.how .s{font:500 34px/1.3 Heebo;color:rgba(255,255,255,.82);margin-top:16px}
+/* hanukkiah */
+.hk{position:absolute;right:90px;width:470px;top:830px;height:230px;z-index:5}
+.cand{position:absolute;bottom:52px;width:34px;border-radius:9px 9px 4px 4px;background:linear-gradient(90deg,rgba(255,255,255,.10),rgba(255,255,255,.22) 50%,rgba(255,255,255,.08));border:1.5px solid rgba(160,200,255,.35)}
+.cand.on{background:linear-gradient(90deg,#DCEBFF,#fff 50%,#C9DDFB);border-color:#fff;box-shadow:0 0 26px rgba(63,149,246,.6)}
+.fl{position:absolute;left:50%;width:26px;height:44px;margin-left:-13px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 72%,#fff 0 22%,#9CD0FF 45%,#3F95F6 70%,rgba(63,149,246,0) 72%);filter:drop-shadow(0 0 14px #3F95F6) drop-shadow(0 0 30px rgba(63,149,246,.9))}
+.wick{position:absolute;left:50%;width:2px;height:8px;margin-left:-1px;background:rgba(160,200,255,.5)}
+.base{position:absolute;left:0;right:0;bottom:36px;height:10px;border-radius:6px;background:linear-gradient(90deg,#2563EB,#3F95F6);box-shadow:0 0 24px rgba(63,149,246,.7)}
+.tonight{position:absolute;bottom:-6px;font:800 26px/1 Heebo;color:#fff;white-space:nowrap;transform:translateX(50%)}
+/* band */
+.band{position:absolute;left:60px;right:60px;top:1092px;height:132px;border-radius:24px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:6;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 32px/1.18 Heebo}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}
+.band .tel{font:900 64px/1 Heebo;direction:ltr;white-space:nowrap}
+.fict{position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+
+
+/* POST (07.12) ARCHITECTS, HANUKKAH night 4 (code פתילה). NEW "technical drawing" layout: hanukkiah drawn as an architect's elevation (thin blue lines, dimension marks, 4 candles + shamash lit), phone LEFT with architecture-studio concept 'מתאר', headline pun 'הפעם הסקיצה עלינו'. */
+.slide{background:radial-gradient(46% 36% at 72% 64%,rgba(63,149,246,.24),transparent 72%),radial-gradient(44% 36% at 22% 60%,rgba(63,149,246,.16),transparent 72%),#050A16}
+.gridbg{position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,255,.07) 1px,transparent 1px);background-size:45px 45px;-webkit-mask-image:radial-gradient(70% 60% at 60% 60%,#000,transparent)}
+.h1{top:172px;font-size:116px}
+#ph{left:66px;top:498px;transform:scale(1.08)}
+.how{right:90px;width:480px;top:520px}
+.how .t{font:800 40px/1.2 Heebo;margin-top:0}
+.how .s{font:500 31px/1.32 Heebo;margin-top:14px}
+.dw{position:absolute;right:84px;width:490px;top:772px;height:300px;z-index:5}
+.dw svg{width:100%;height:100%;overflow:visible}
+.dw .lbl{font:700 22px Heebo;fill:#9CC3FF}
+</style></head><body>
+<section class="slide grain on-dark">
+<div class="gridbg"></div>
+{{LOGO_D}}
+<div class="eb">חנוכה · נר רביעי</div>
+<div class="h1"><span class="lt">אדריכלים ומשרדי אדריכלות:</span>הפעם הסקיצה<br><em>עלינו.</em></div>
+<div class="how"><div class="t">הערב, 7.12, בוחרים<br>עסק אחד ובונים לו<br><b>סקיצה של אתר.</b></div><div class="s"><b style="color:#fff;font-weight:800">בחינם ובלי התחייבות.</b><br>כך בכל ערב, עד <span dir="ltr">11.12</span></div></div>
+<div class="dw"><svg viewBox="0 0 490 300" fill="none" stroke-linecap="round">
+ <g stroke="#3F95F6" stroke-width="2.2">
+  <path d="M30 222 H460"/><path d="M245 222 V268 M200 268 H290"/>
+ </g>
+ <g id="cs"></g>
+ <g stroke="rgba(160,200,255,.55)" stroke-width="1.4">
+  <path d="M30 288 H460 M30 280 V296 M460 280 V296"/>
+  <path d="M476 222 V100 M468 222 H484 M468 100 H484"/>
+ </g>
+ <text class="lbl" x="245" y="294" text-anchor="middle" stroke="none" style="paint-order:stroke;stroke:#050A16;stroke-width:10px">8 ערבים · 8 סקיצות</text>
+</svg></div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr" style="background:#EEECE8;color:#1F2A33"><div class="notch"></div><div class="sb" style="background:#1F2A33"><span>18:12</span><span class="bat"></span></div>
+ <div class="hero" style="background:#1F2A33;height:330px">
+  <svg viewBox="0 0 354 330" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F2A33"/><stop offset=".55" stop-color="#3B4652"/><stop offset="1" stop-color="#C99A5B"/></linearGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6D9A6"/><stop offset="1" stop-color="#E0A85C"/></linearGradient>
+<linearGradient id="wd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A5A2E"/><stop offset="1" stop-color="#B47A3E"/></linearGradient>
+<linearGradient id="cc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9E5DE"/><stop offset="1" stop-color="#BDB6AA"/></linearGradient></defs>
+<rect width="354" height="330" fill="url(#sky)"/>
+<g transform="translate(22,52) scale(.86)">
+<path d="M0 318 H354 V330 H0z" fill="#26323B"/>
+<rect x="0" y="312" width="354" height="8" fill="#5E7A8A" opacity=".7"/>
+<path d="M20 214 H250 V224 H20z" fill="url(#cc)"/>
+<rect x="34" y="224" width="200" height="88" fill="url(#gl)"/>
+<g stroke="#2a2a2a" stroke-width="2" opacity=".55"><path d="M84 224V312M134 224V312M184 224V312"/></g>
+<rect x="150" y="160" width="190" height="10" fill="url(#cc)"/>
+<rect x="160" y="170" width="170" height="44" fill="url(#wd)"/>
+<g stroke="#5A3A1C" stroke-width="2" opacity=".8"><path d="M168 170V214M176 170V214M184 170V214M192 170V214M200 170V214M208 170V214M216 170V214M224 170V214M232 170V214M240 170V214M248 170V214M256 170V214M264 170V214M272 170V214M280 170V214M288 170V214M296 170V214M304 170V214M312 170V214M320 170V214"/></g>
+<rect x="250" y="214" width="80" height="98" fill="#D9D3C8"/>
+<rect x="262" y="236" width="56" height="76" fill="url(#gl)" opacity=".9"/>
+<path d="M34 312 L0 330 H354 L330 312z" fill="#000" opacity=".18"/>
+<circle cx="18" cy="300" r="16" fill="#3C5A3A"/><circle cx="342" cy="298" r="14" fill="#3C5A3A"/>
+</g><rect y="320" width="354" height="10" fill="#26323B"/>
+</svg>
+  <div class="c-nav"><div class="c-brand"><i style="background:#C8913A"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M4 20V10l8-6 8 6v10M4 20h16"/></svg></i><div><b>מתאר</b><small style="color:#E2D3BC">אדריכלות · מודיעין</small></div></div><span class="bg"></span></div>
+  <div class="c-h" style="padding-top:12px">בתים שמתחילים<br><em style="color:#F3C98A">מהאור.</em></div>
+ </div>
+ <div class="list">
+  <div class="card"><svg viewBox="0 0 120 56" style="height:56px"><rect width="120" height="56" fill="#3B4652"/><rect x="14" y="20" width="70" height="30" fill="#E9C48A"/><rect x="10" y="16" width="80" height="5" fill="#E9E5DE"/><rect x="84" y="28" width="28" height="22" fill="#D9D3C8"/><rect y="50" width="120" height="6" fill="#26323B"/></svg><b>בית פרטי</b><small style="color:#A8742A">תכנון והיתר</small></div>
+  <div class="card"><svg viewBox="0 0 120 56" style="height:56px"><rect width="120" height="56" fill="#C99A5B"/><rect x="20" y="22" width="60" height="28" fill="#E9E5DE"/><rect x="60" y="10" width="44" height="14" fill="#8A5A2E"/><rect x="58" y="8" width="48" height="3" fill="#E9E5DE"/><rect x="30" y="30" width="18" height="20" fill="#F6D9A6"/><rect y="50" width="120" height="6" fill="#26323B"/></svg><b>תוספת בנייה</b><small style="color:#A8742A">ליווי עד מפתח</small></div>
+ </div>
+ <div class="c-wa">{{WA}}<span>פגישת היכרות בוואטסאפ</span></div>
+</div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>"פתילה"</b> + שם הסטודיו<br>הרשמה לסקיצה בחינם</span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+<script>
+// 8 candles + shamash drawn as thin elevation lines; candles 1-4 (from right) + shamash lit
+const g=document.getElementById('cs');let h='';
+const xs=[430,382,334,286,204,156,108,60];
+xs.forEach((x,i)=>{const on=i<4;const top=150;
+ h+=`<rect x="${x-13}" y="${top}" width="26" height="${222-top}" rx="5" stroke="${on?'#fff':'rgba(160,200,255,.45)'}" stroke-width="${on?2.4:1.6}" fill="${on?'rgba(63,149,246,.28)':'none'}"/>`;
+ if(on)h+=`<path d="M${x} ${top-6} c-10 -12 -6 -26 0 -36 c6 10 10 24 0 36z" fill="#9CD0FF" stroke="#3F95F6" stroke-width="2" style="filter:drop-shadow(0 0 10px #3F95F6)"/>`;
+ else h+=`<path d="M${x} ${top} v-10" stroke="rgba(160,200,255,.45)" stroke-width="1.6"/>`;});
+// shamash in the middle, taller
+h+=`<rect x="232" y="104" width="26" height="118" rx="5" stroke="#fff" stroke-width="2.4" fill="rgba(63,149,246,.28)"/><path d="M245 98 c-10 -12 -6 -26 0 -36 c6 10 10 24 0 36z" fill="#9CD0FF" stroke="#3F95F6" stroke-width="2" style="filter:drop-shadow(0 0 10px #3F95F6)"/>`;
+g.innerHTML=h;
+</script>
+</section>
+</body></html>
