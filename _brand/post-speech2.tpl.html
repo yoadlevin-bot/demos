@@ -1,0 +1,93 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST (09.12) SPEECH THERAPISTS, HANUKKAH night 6 (code לביבה). NEW "speech-bubble hanukkiah" layout: phone RIGHT (concept 'צליל', speech therapy for kids, Yehud), left column: tonight's offer + a hanukkiah drawn as 8 glass speech bubbles + shamash bubble, 6 lit with blue flames. CTA band. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(44% 36% at 28% 64%,rgba(63,149,246,.26),transparent 72%),radial-gradient(40% 34% at 78% 60%,rgba(63,149,246,.18),transparent 72%),#050A16;color:#fff}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(140,185,255,.16) 1.6px,transparent 1.8px);background-size:36px 36px;-webkit-mask-image:radial-gradient(70% 55% at 40% 62%,#000,transparent)}
+.slide>.logo{top:auto;bottom:52px;right:90px;z-index:7}
+.eb{position:absolute;top:84px;right:90px;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;font:800 32px/1 Heebo;padding:15px 28px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.45)}
+.eb .f{width:13px;height:20px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 72%,#fff 0 25%,#BFE0FF 55%,#9CD0FF 75%);box-shadow:0 0 10px #fff}
+.h1{position:absolute;top:166px;right:90px;left:80px;font:900 120px/1.0 Heebo;letter-spacing:-.025em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+.h1 .lt{font-weight:800;display:block;font-size:54px;white-space:nowrap;margin-bottom:14px;color:#9CC3FF}
+/* phone RIGHT */
+#ph{position:absolute;right:86px;top:478px;width:380px;height:572px;transform:scale(1.1);transform-origin:100% 0;z-index:4;filter:drop-shadow(0 46px 56px rgba(0,0,0,.6)) drop-shadow(0 0 60px rgba(63,149,246,.3))}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:56px 56px 0 0;-webkit-mask-image:linear-gradient(#000 84%,transparent)}
+.phone{width:380px;height:780px;border-radius:56px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:354px;height:754px;border-radius:44px;overflow:hidden;position:relative;background:#FFF8EE;color:#0F3D3E}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#0F3D3E;color:#fff}
+.sb .bat{width:26px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.hero{position:relative;height:330px;background:#0F3D3E;color:#fff;overflow:hidden}
+.hero svg.art{position:absolute;left:0;right:0;bottom:0;width:100%;height:128px}
+.c-nav{position:relative;z-index:2;padding:64px 20px 0;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:40px;height:40px;border-radius:12px 12px 12px 3px;background:#E9B44C;display:grid;place-items:center;font:900 20px/1 Heebo;color:#0F3D3E;font-style:normal}
+.c-brand b{font:900 27px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#BFD7CF;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.5px solid #fff;border-bottom:2.5px solid #fff;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #fff}
+.c-h{position:relative;z-index:2;font:900 31px/1.1 Heebo;padding:16px 20px 0}.c-h em{font-style:normal;color:#E9B44C}
+.svc{padding:14px 14px 0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.svc div{background:#fff;border-radius:14px;padding:12px 8px 11px;text-align:center;box-shadow:0 8px 18px -14px rgba(15,61,62,.6)}
+.svc i{display:block;width:34px;height:34px;margin:0 auto 7px;border-radius:50%;background:#FBE9C2;font:900 17px/34px Heebo;color:#0F3D3E;font-style:normal}
+.svc b{font:800 13.5px/1.15 Heebo;display:block}
+.hrs{margin:10px 14px 0;font:600 13px/1.3 Heebo;color:#4d6b69;display:flex;justify-content:space-between}
+.c-wa{margin:10px 14px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:15px;border-radius:12px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+/* left column */
+.how{position:absolute;left:84px;width:470px;top:500px;z-index:5}
+.how .k{font:800 34px/1 Heebo;color:#9CC3FF}
+.how .t{font:800 42px/1.2 Heebo;margin-top:16px}
+.how .t b{color:#3F95F6;font-weight:900}
+.how .s{font:500 32px/1.32 Heebo;color:rgba(255,255,255,.84);margin-top:14px}
+.how .s b{color:#fff;font-weight:800}
+.hk{position:absolute;left:60px;width:540px;top:800px;height:270px;z-index:5}
+.hk svg{width:100%;height:100%;overflow:visible}
+.hk .lbl{font:700 23px Heebo;fill:#9CC3FF}
+/* band */
+.band{position:absolute;left:60px;right:60px;top:1094px;height:132px;border-radius:24px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:6;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 30px/1.18 Heebo}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}
+.band .tel{font:900 60px/1 Heebo;direction:ltr;white-space:nowrap}
+.fict{position:absolute;top:1280px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.74);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+</style></head><body>
+<section class="slide grain on-dark">
+<div class="dots"></div>
+{{LOGO_D}}
+<div class="eb"><span class="f"></span>חנוכה · נר שישי · סקיצה בחינם</div>
+<div class="h1"><span class="lt">קלינאיות וקלינאי תקשורת:</span>הורים מחפשים.<br>מוצאים <em>מתחרה.</em></div>
+<div class="how"><div class="k">הערב, <span dir="ltr">9.12</span>:</div><div class="t">בוחרים עסק אחד<br>ובונים לו <b>סקיצה<br>של אתר.</b></div><div class="s"><b style="font-size:40px;color:#fff">בחינם ובלי התחייבות.</b><br>כך בכל ערב, עד <span dir="ltr">11.12</span></div></div>
+<div class="hk"><svg viewBox="0 0 500 250" fill="none"><g id="cs"></g>
+ <path d="M24 236 H476" stroke="#3F95F6" stroke-width="5" stroke-linecap="round" style="filter:drop-shadow(0 0 10px rgba(63,149,246,.9))"/>
+</svg></div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>18:12</span><span class="bat"></span></div>
+ <div class="hero">
+  <div class="c-nav"><div class="c-brand"><i>צ</i><div><b>צליל</b><small>קלינאית תקשורת · יהוד</small></div></div><span class="bg"></span></div>
+  <div class="c-h">ליווי בשפה ובדיבור,<br><em>בגובה העיניים.</em></div>
+  <svg class="art" viewBox="0 0 354 170" preserveAspectRatio="xMidYMax slice">
+   <path d="M0 170 V120 C70 96 120 140 190 118 C250 100 300 120 354 104 V170z" fill="#FFF8EE" opacity=".1"/>
+   <g transform="translate(36,28)"><rect width="128" height="74" rx="26" fill="#E9B44C"/><path d="M28 74 l-6 22 l26-22z" fill="#E9B44C"/><text x="64" y="50" text-anchor="middle" font-family="Heebo" font-weight="900" font-size="34" fill="#0F3D3E">אַבָּא</text></g>
+   <g transform="translate(186,60)"><rect width="132" height="70" rx="26" fill="#FFF8EE"/><path d="M104 70 l8 20 l-26-20z" fill="#FFF8EE"/><text x="66" y="47" text-anchor="middle" font-family="Heebo" font-weight="900" font-size="32" fill="#0F3D3E">כַּדּוּר</text></g>
+   
+  </svg>
+ </div>
+ <div class="svc"><div><i>א</i><b>דיבור<br>והגייה</b></div><div><i>ב</i><b>שפה<br>והבנה</b></div><div><i>ג</i><b>שטף<br>וגמגום</b></div></div>
+ <div class="hrs"><span>ילדים בגילאי <span dir="ltr">2–12</span></span><span>בימים א׳ עד ה׳</span></div>
+ <div class="c-wa">{{WA}}<span>שיחת היכרות בוואטסאפ</span></div>
+</div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>"לביבה"</b> + שם הקליניקה<br>הרשמה לסקיצה בחינם</span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+<script>
+// hanukkiah of speech bubbles: 8 candles (bubbles) + shamash; candles 1-6 (from the right, as lit in Hebrew order) + shamash lit
+const g=document.getElementById('cs');let h='';
+const xs=[452,402,352,302,198,148,98,48];
+xs.forEach((x,i)=>{const on=i<6;const top=112,bh=100,w=40;
+ const st=on?'#fff':'rgba(160,200,255,.42)';
+ h+=`<path d="M${x-w/2+12} ${top} h${w-24} a12 12 0 0 1 12 12 v${bh-24} a12 12 0 0 1 -12 12 h-${w-24} a12 12 0 0 1 -12 -12 v-${bh-24} a12 12 0 0 1 12 -12z" stroke="${st}" stroke-width="${on?2.6:1.6}" fill="${on?'rgba(63,149,246,.30)':'rgba(255,255,255,.03)'}"/>`;
+ h+=`<path d="M${x-8} ${top+bh} l-6 14 l16 -14" fill="${on?'rgba(63,149,246,.30)':'none'}" stroke="${st}" stroke-width="${on?2.2:1.4}" stroke-linejoin="round"/>`;
+ h+=`<g fill="${on?'#fff':'rgba(160,200,255,.4)'}"><circle cx="${x-9}" cy="${top+50}" r="3.4"/><circle cx="${x}" cy="${top+50}" r="3.4"/><circle cx="${x+9}" cy="${top+50}" r="3.4"/></g>`;
+ if(on)h+=`<path d="M${x} ${top-8} c-11 -13 -7 -28 0 -40 c7 12 11 27 0 40z" fill="#9CD0FF" stroke="#3F95F6" stroke-width="2" style="filter:drop-shadow(0 0 10px #3F95F6)"/>`;
+ else h+=`<path d="M${x} ${top} v-10" stroke="rgba(160,200,255,.42)" stroke-width="1.6"/>`;});
+// shamash bubble, taller, in the middle
+const sx=250,st2=62,sh=150;
+h+=`<path d="M${sx-8} ${st2} h16 a12 12 0 0 1 12 12 v${sh-24} a12 12 0 0 1 -12 12 h-16 a12 12 0 0 1 -12 -12 v-${sh-24} a12 12 0 0 1 12 -12z" stroke="#fff" stroke-width="2.6" fill="rgba(63,149,246,.30)"/><path d="M${sx} ${st2-8} c-11 -13 -7 -28 0 -40 c7 12 11 27 0 40z" fill="#9CD0FF" stroke="#3F95F6" stroke-width="2" style="filter:drop-shadow(0 0 10px #3F95F6)"/>`;
+g.innerHTML=h;
+</script>
+</section>
+</body></html>

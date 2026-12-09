@@ -1,0 +1,192 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL42 (09.12) COSMETICIANS. Format 11 "אמונה שגויה": 'אינסטגרם זה לא אתר.' NEW look: soft sky-blue gradient stage with drifting blurred bokeh (no grid, no floor), ONE phone CENTERED that FLIPS (rotateY) on the drop from a generic social profile grid to the concept site 'נוגה'. Three question bubbles around the phone (price / where / how to book) turn into blue check answers after the flip. Push into WA button, tap, sent bubble. Light end card. 104 bpm tropical house. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#EAF1FB}
+.stage{position:absolute;inset:0;overflow:hidden;background:linear-gradient(170deg,#F7FAFE 0%,#E6EEFA 55%,#DCE8F9 100%);color:#0B1324}
+.bk{position:absolute;border-radius:50%;filter:blur(36px);opacity:.55}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#0B1324}.stage>.logo .wm small{font-size:14px;color:#2563EB}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#3a4659;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+.hl{position:absolute;right:90px;left:60px;top:352px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 112px/1.02 Heebo;letter-spacing:-.03em;white-space:nowrap;color:#0B1324}
+.H .lt{font-weight:800;font-size:58px;display:block;margin-bottom:10px;color:#2563EB}
+.H em{font-style:normal;color:#2563EB}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:668px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;border:1.5px solid #D5E2F5;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 14px 30px -18px rgba(11,19,36,.35)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900}.cp .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324}
+/* phone */
+#pw{position:absolute;left:350px;top:800px;width:380px;height:780px;z-index:5;perspective:1600px}
+#pc{position:absolute;inset:0;transform-origin:50% 50%}
+.phone{position:absolute;inset:0;border-radius:56px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:13px;box-shadow:0 50px 90px -30px rgba(11,19,36,.55),0 0 0 2px #2b3550 inset;backface-visibility:hidden}
+.scr{width:354px;height:754px;border-radius:44px;overflow:hidden;position:relative;background:#fff}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo}
+.sb .bat{width:26px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+/* social profile (generic, no brand) */
+#prof .sb{background:#fff;color:#111}
+.pr-top{position:absolute;top:54px;left:0;right:0;height:56px;display:flex;align-items:center;justify-content:center;font:800 19px/1 Heebo;direction:ltr;color:#111;border-bottom:1px solid #eee}
+.pr-head{position:absolute;top:122px;left:18px;right:18px;display:flex;align-items:center;gap:16px;direction:rtl}
+.pr-av{width:78px;height:78px;border-radius:50%;background:conic-gradient(#3F95F6,#9CC3FF,#3F95F6);padding:3px}.pr-av i{display:block;width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#F7E6DA,#C9A48E)}
+.pr-st{display:flex;gap:16px;font:700 13px/1.2 Heebo;color:#333;text-align:center}.pr-st b{display:block;font:900 18px/1 Heebo;color:#111}
+.pr-bio{position:absolute;top:214px;right:18px;left:18px;font:500 14px/1.35 Heebo;color:#333}.pr-bio b{font-weight:800;color:#111}
+.pr-hl{position:absolute;top:268px;right:14px;display:flex;gap:14px}.pr-hl i{width:50px;height:50px;border-radius:50%;border:2px solid #ddd;background:#F4EEE9}
+#grid{position:absolute;top:336px;left:0;right:0;display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+#grid div{aspect-ratio:1;position:relative;overflow:hidden}
+#grid div:after{content:"";position:absolute;left:30%;top:28%;width:40%;height:46%;border-radius:12px 12px 8px 8px;background:rgba(255,255,255,.55);box-shadow:0 8px 14px -6px rgba(0,0,0,.25)}
+#grid div:nth-child(3n+2):after{border-radius:50%;width:44%;height:44%;left:28%}
+#grid div:nth-child(4n):after{width:22%;height:58%;left:39%;top:20%;border-radius:20px 20px 6px 6px}
+/* site 'נוגה' */
+#site{background:#F3E9E2;color:#3A2A25;display:none}
+#site .sb{background:#3A2A25;color:#fff}
+#sc{position:absolute;left:0;right:0;top:0}
+.n-hero{position:relative;height:360px;background:linear-gradient(160deg,#3A2A25,#5A4238);color:#fff;overflow:hidden}
+.n-nav{position:absolute;top:64px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:center}
+.n-br{display:flex;align-items:center;gap:10px}.n-br i{width:40px;height:40px;border-radius:50%;background:#9BB19A;display:grid;place-items:center;font:900 20px/1 Heebo;color:#3A2A25;font-style:normal}
+.n-br b{font:900 27px/1 Heebo;display:block;letter-spacing:.02em}.n-br small{font:600 12px/1 Heebo;color:#D8C7BC;display:block;margin-top:5px}
+.n-bg{width:24px;height:15px;border-top:2.5px solid #fff;border-bottom:2.5px solid #fff;position:relative}.n-bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #fff}
+.n-h{position:absolute;top:128px;right:20px;font:300 32px/1.1 Heebo}.n-h b{font-weight:900;display:block}.n-h em{font-style:normal;font-weight:900;color:#C9DCC8}
+.n-art{position:absolute;left:0;right:0;bottom:0;height:150px}
+.n-sec{padding:16px 16px 0}
+.n-k{font:800 13px/1 Heebo;color:#7E9A7D;letter-spacing:.02em;margin-bottom:8px}
+.n-row{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:7px;font:700 15px/1 Heebo;box-shadow:0 6px 14px -12px rgba(58,42,37,.6)}
+.n-row span:last-child{font:900 15px/1 Heebo;color:#3A2A25;direction:rtl}
+.n-info{display:flex;gap:8px;margin:4px 16px 0}
+.n-info div{flex:1;background:#E7D9CF;border-radius:14px;padding:11px 10px;font:700 12.5px/1.3 Heebo;color:#3A2A25}
+.n-info b{display:block;font:900 14px/1 Heebo;margin-bottom:5px}
+#wa{margin:12px 16px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 18px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8);position:relative}#wa svg{width:22px;height:22px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+#sent{position:absolute;left:14px;right:14px;top:420px;background:#D9FDD3;border-radius:22px 6px 22px 22px;padding:14px 16px 26px;font:600 17px/1.32 Heebo;color:#111;box-shadow:0 14px 30px -10px rgba(0,0,0,.35);opacity:0;z-index:25}
+#sent small{position:absolute;left:12px;bottom:8px;font:600 12px/1 Heebo;direction:ltr;color:#667}
+.tap{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(11,19,36,.35);z-index:30;opacity:0}
+/* question / answer bubbles */
+.q{position:absolute;z-index:7;width:262px;padding:20px 22px;border-radius:30px;background:#fff;box-shadow:0 22px 44px -22px rgba(11,19,36,.45);font:800 36px/1.16 Heebo;color:#0B1324;opacity:0}
+.q .ic{position:absolute;top:-22px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:900 30px/1 Heebo;color:#fff;background:#0B1324}
+.q.r{right:78px}.q.r .ic{left:-14px}.q.l{left:24px}.q.l .ic{right:-14px}
+.q .a{display:none;color:#2563EB}
+.q.ok{background:#2563EB;color:#fff}.q.ok .a{display:block;color:#fff}.q.ok .qq{display:none}.q.ok .ic{background:#fff;color:#2563EB}
+/* end card */
+#end{position:absolute;inset:0;z-index:10;display:none;background:linear-gradient(#F4F8FE 66%,rgba(244,248,254,0) 84%)}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em;color:#0B1324}
+.e-h em{font-style:normal;color:#2563EB}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#3a4659}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:space-between;box-shadow:0 24px 50px -20px rgba(37,99,235,.7)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 44px/1.38 Heebo;color:#3a4659}#e3 b{color:#0B1324;font-weight:900}
+#e4{position:absolute;top:1150px;right:90px;font:800 46px/1 Heebo;color:#0B1324}
+#prog{position:absolute;left:0;top:0;height:6px;background:#2563EB;z-index:12}
+</style></head><body>
+<div class="stage grain on-light">
+<div class="bk" id="b1" style="width:520px;height:520px;background:#9CC3FF;left:-160px;top:980px"></div>
+<div class="bk" id="b2" style="width:420px;height:420px;background:#BFD7FB;right:-120px;top:1240px"></div>
+<div class="bk" id="b3" style="width:300px;height:300px;background:#7FB0F5;right:120px;top:760px;opacity:.35"></div>
+<div id="pw"><div id="pc">
+ <div class="phone"><div class="scr" id="prof"><div class="notch"></div><div class="sb"><span>21:07</span><span class="bat"></span></div>
+  <div class="pr-top">noga.beauty</div>
+  <div class="pr-head"><div class="pr-av"><i></i></div><div class="pr-st"><div><b>214</b>פוסטים</div><div><b>1,180</b>עוקבים</div><div><b>390</b>נעקבים</div></div></div>
+  <div class="pr-bio"><b>נוגה · קוסמטיקה</b><br>✨ טיפולי פנים · ריסים · הסרת שיער</div>
+  <div class="pr-hl"><i></i><i></i><i></i><i></i><i></i></div>
+  <div id="grid"></div>
+ </div>
+ <div class="scr" id="site"><div class="sb"><span>21:08</span><span class="bat"></span></div><div class="notch"></div>
+  <div id="sc">
+   <div class="n-hero">
+    <div class="n-nav"><div class="n-br"><i>נ</i><div><b>נוגה</b><small>קוסמטיקה · ראש העין</small></div></div><span class="n-bg"></span></div>
+    <div class="n-h">טיפולי פנים<b>בראש העין,</b><em>בנחת.</em></div>
+    <svg class="n-art" viewBox="0 0 354 150" preserveAspectRatio="xMidYMax slice">
+     <ellipse cx="236" cy="150" rx="170" ry="34" fill="#2C201C"/>
+     <rect x="196" y="58" width="56" height="78" rx="12" fill="#F3E9E2"/><rect x="190" y="44" width="68" height="20" rx="6" fill="#9BB19A"/>
+     <rect x="268" y="84" width="40" height="52" rx="20" fill="#C9DCC8"/>
+     <path d="M150 136 v-70 a12 12 0 0 1 24 0 v70z" fill="#E7D9CF"/><rect x="155" y="40" width="14" height="22" rx="4" fill="#9BB19A"/>
+     <circle cx="70" cy="40" r="44" fill="#9BB19A" opacity=".18"/>
+    </svg>
+   </div>
+   <div class="n-sec"><div class="n-k">מחירון</div>
+    <div class="n-row"><span>טיפול פנים קלאסי</span><span>320 ₪</span></div>
+    <div class="n-row"><span>הרמת ריסים</span><span>220 ₪</span></div>
+    <div class="n-row"><span>הסרת שיער · שפם</span><span>60 ₪</span></div>
+   </div>
+   <div class="n-info"><div><b>שעות</b>ימים א׳ עד ה׳<br><span dir="ltr">9:00–20:00</span></div><div><b>איפה</b>ראש העין<br>ניווט בוויז</div></div>
+   <div id="wa">{{WA}}<span>קביעת תור בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+  </div>
+  <div id="dim" style="position:absolute;inset:0;background:rgba(40,28,24,.55);opacity:0;z-index:24"></div><div id="sent">היי נוגה, ראיתי את המחירון באתר. יש תור לטיפול פנים ביום שלישי?<small>21:08 ✓✓</small></div>
+ </div></div>
+</div></div>
+<div class="q r" id="q1" style="top:880px"><span class="ic">?</span><span class="qq">כמה עולה<br>טיפול פנים?</span><span class="a">מחירון<br>במסך הראשון</span></div>
+<div class="q l" id="q2" style="top:1090px"><span class="ic">?</span><span class="qq">איפה<br>זה?</span><span class="a">כתובת<br>וניווט בוויז</span></div>
+<div class="q r" id="q3" style="top:1300px"><span class="ic">?</span><span class="qq">איך קובעים<br>תור?</span><span class="a">וואטסאפ<br>בלחיצה</span></div>
+<div id="prog"></div>
+{{LOGO_L}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">קוסמטיקאיות:</span></span><span class="ln"><span>״כמה עולה?״</span></span><span class="ln"><span><em>בפעם ה־20 היום.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">באתר שלכם:</span></span><span class="ln"><span>התשובה</span></span><span class="ln"><span><em>כבר שם.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">ולפני שמשלמים:</span></span><span class="ln"><span>סקיצה ראשונה</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>סקיצה בחינם · שלחו <b>'טיפוח'</b></span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_L}}
+ <div class="e-chip">סקיצה ראשונה בחינם</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'טיפוח'</em></span></span></div>
+ <div id="e0">+ שם העסק בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">בונים לכם סקיצה של אתר,<br><b>בחינם ובלי התחייבות.</b><br>רואים לפני שמשלמים.</div>
+ <div id="e4">אתר מלא: 2,900 ₪, מחיר קבוע.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+// tile colors (beauty-ish, abstract product shots)
+const cols=['#E9D6CB','#C9DCC8','#F1E3D3','#D8C7BC','#E2CFC6','#B9CDB8','#F3E9E2','#CDB4A6','#E8DCD2','#D5E3D3','#EAD2C4','#C2AE9F','#F0E2D8','#BFD2BE','#E4D3C7','#D2BFB2','#EEE2D9','#C7D9C6'];
+const tags={1:'תורים פנויים',4:'לפני / אחרי',6:'חדש בסטודיו ✨',9:'ריסים',12:'טיפול פנים'};
+$('grid').innerHTML=cols.map((c,i)=>`<div style="background:radial-gradient(70% 60% at ${30+i*13%50}% ${25+i*17%40}%,#fff8,transparent 70%),linear-gradient(${120+i*37%120}deg,${c},${cols[(i+5)%cols.length]})">${tags[i]?`<b style="position:absolute;left:6px;right:6px;bottom:8px;z-index:2;font:800 12px/1.1 Heebo;color:#3A2A25;background:#fffd;border-radius:6px;padding:4px;text-align:center">${tags[i]}</b>`:''}</div>`).join('');
+const B=60/104, g=b=>b*B; const END=g(15); const T=END+3.4; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const Q=[-1,g(1),g(2)], FLIP=g(6), A=[g(6),g(6.25),g(6.5)], PUSH=g(8), TAP=g(10), SENT=g(10.5);
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(5.25),true,t); lines('h2',FLIP,PUSH,false,t); lines('h3',g(12),END-0.3,false,t);
+ // bokeh drift
+ $('b1').style.transform=`translate(${Math.sin(t*.6)*40}px,${Math.cos(t*.5)*30}px)`;$('b2').style.transform=`translate(${Math.cos(t*.7)*-36}px,${Math.sin(t*.4)*28}px)`;$('b3').style.transform=`translate(${Math.sin(t*.9)*24}px,${Math.cos(t*.8)*-20}px)`;
+ // profile grid scrolls from frame 0
+ $('grid').style.transform=`translateY(${-Math.min(t,FLIP)*62}px)`;
+ // flip on the drop (half-beat stop 5.5 -> drop 6): 0..90 deg until FLIP, then -90..0
+ const f1=eio(p(t,g(5.5),FLIP)), f2=eo(p(t,FLIP,FLIP+0.32));
+ let ang=t<FLIP?90*f1:-90*(1-f2); const showSite=t>=FLIP;
+ $('prof').style.display=showSite?'none':'block'; $('site').style.display=showSite?'block':'none';
+ // push into WA button (WA stays in place), then release
+ const push=eio(p(t,PUSH,TAP-0.12)), rel=eio(p(t,g(11.25),g(12)));
+ const k=push*(1-rel); const S0=1.1, S=S0+0.45*k; const YW=657; const ty=(S0-S)*(YW-390);
+ $('pc').style.transform=`translateY(${ty}px) scale(${S}) rotateY(${ang}deg)`;
+ $('pw').style.zIndex=k>0.02?11:5;
+ $('main').querySelector('.cp').style.opacity=1-cl(k*8);
+ // site auto-scroll a bit after flip
+ 
+ // questions pop in (from frame-0 rhythm), then become answers after the flip
+ ['q1','q2','q3'].forEach((id,i)=>{const el=$(id);const a=eb(p(t,Q[i],Q[i]+.32));el.style.opacity=cl(a*1.4)*(1-p(t,PUSH,PUSH+.25));
+  const ok=t>=A[i]; el.classList.toggle('ok',ok); el.querySelector('.ic').textContent=ok?'✓':'?'; const pk=ok?1+0.08*Math.sin(p(t,A[i],A[i]+.25)*Math.PI):1;
+  el.style.transform=`translateY(${(1-a)*40}px) scale(${(.9+.1*a)*pk})`;});
+ // tap + ripple + sent bubble
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('wa').style.transform=`scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const s1=eb(p(t,SENT,SENT+.34)); $('sent').style.opacity=(t>=SENT&&t<g(11.75))?1:0; $('dim').style.opacity=(t>=SENT&&t<g(11.75))?cl(p(t,SENT,SENT+.2)):0; $('sent').style.transform=`translateY(${(1-s1)*30}px) scale(${.92+.08*s1})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ $('pw').style.filter=isE?'blur(8px)':''; $('pw').style.opacity=isE?.5:1;
+ ['q1','q2','q3'].forEach(id=>{if(isE)$(id).style.opacity=0});
+ if(isE){ $('pc').style.transform='translateY(300px) scale(.95)';
+  $('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
