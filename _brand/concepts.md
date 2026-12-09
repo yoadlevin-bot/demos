@@ -49,3 +49,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | מתאר | architecture studio (private homes, additions) | מודיעין | slate #1F2A33 + concrete #EEECE8 + ochre #C8913A, vector modernist house render (glass + wood slats) | post-arch | POST 07.12 |
 | שחר | personal trainer (1:1, pairs, park) | רמת השרון | burgundy #7A1F2B + sand #EFE9E1 + peach sun, kettlebell/dumbbell hero, weekly schedule rows | reel40 | REEL 07.12 |
 | שיבולת | clinical dietitian (clinic + Zoom; sport, kids, vegetarian) | רחובות | forest #1F4D3A + cream #FAF6EE + tomato #E2553B, plate hero | reel41 | REEL2 07.12 |
+| צליל | speech therapist (kids 2–12: speech, language, fluency) | יהוד | cream #FFF8EE + deep teal #0F3D3E + mustard #E9B44C, speech bubbles with nikud words hero, 3 letter-icon service tiles | post-speech2 | POST 09.12 |
+| נוגה | cosmetician (facials, lash lift, hair removal) + generic social profile 'noga.beauty' | ראש העין | blush sand #F3E9E2 + espresso #3A2A25 + sage #9BB19A, jars illustration hero, price list rows | reel42 | REEL 09.12 |
+| בוכנה | car garage (service, test prep, brakes, AC) | רמלה | OLD: 2009 blue gradient header, yellow marquee, visitor counter, tiny Arial; NEW: graphite #15181D + signal yellow #FFC83D, line-art car hero, desktop + mobile | reel43 | REEL2 09.12 |
