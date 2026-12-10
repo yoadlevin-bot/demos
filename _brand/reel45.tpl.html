@@ -1,0 +1,182 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* REEL45 (10.12) MORTGAGE ADVISORS, HANUKKAH night 7. Format 2 "מאפס לאתר". NEW composition: a HANUKKIAH OF GLASS STRIPS. A wide desktop site
+   (concept 'אופק', mortgage advisor, Bat Yam, ink navy + gold) is seen through 8 vertical candle slots + a raised shamash. Each candle lights on a beat
+   and its strip of the site rises in. On the drop the slots slide together into one browser window; a mouse CURSOR clicks the WhatsApp button,
+   a chat card pops. Warm LIGHT cream stage with fine grid. Klezmer-pop 116 bpm. render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#F6F1E7}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 40% at 50% 62%,rgba(63,149,246,.14),transparent 70%),linear-gradient(#FAF7F0,#F1EADC);color:#0B1324}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(37,99,235,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(37,99,235,.07) 1px,transparent 1px);background-size:54px 54px;-webkit-mask-image:radial-gradient(75% 60% at 50% 60%,#000,transparent)}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#0B1324}.stage>.logo .wm small{font-size:14px;color:#2563EB}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#3a4659;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+.hl{position:absolute;right:90px;left:60px;top:350px;z-index:9;height:330px}
+.H{position:absolute;top:0;right:0;font:900 118px/1.0 Heebo;letter-spacing:-.03em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:58px;display:block;margin-bottom:12px;color:#2563EB;letter-spacing:0}
+.H em{font-style:normal;color:#2563EB}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:688px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;border:1.5px solid #D5E2F5;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 14px 30px -18px rgba(11,19,36,.35)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900}.cp .tel{font:900 42px/1 Heebo;direction:ltr}
+/* hanukkiah strips */
+#hk{position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:5}
+.slot{position:absolute;top:910px;height:560px;overflow:hidden;border-radius:18px;background:linear-gradient(90deg,rgba(214,228,250,.7),rgba(255,255,255,.85) 40%,rgba(214,228,250,.7));border:2px solid rgba(37,99,235,.35);box-shadow:0 30px 50px -30px rgba(11,19,36,.4)}
+.slot .site{position:absolute;top:0;width:960px;height:600px}
+.slot .cov{position:absolute;left:0;right:0;bottom:0;height:100%;background:rgba(246,241,231,.0)}
+.fl{position:absolute;width:54px;height:88px;margin-left:-27px;z-index:6;opacity:0;transform-origin:50% 100%;filter:drop-shadow(0 0 14px rgba(63,149,246,.9)) drop-shadow(0 0 30px rgba(156,208,255,.7))}
+.wick{position:absolute;top:882px;width:3px;height:24px;margin-left:-1.5px;background:#7a8396;z-index:6}
+#base{position:absolute;left:70px;right:70px;top:1488px;height:10px;border-radius:6px;background:#2563EB;box-shadow:0 0 30px rgba(63,149,246,.6);z-index:5}
+#tom{position:absolute;top:1504px;font:800 34px/1 Heebo;color:#2563EB;z-index:6;white-space:nowrap}
+/* browser chrome */
+#chrome{position:absolute;left:60px;top:860px;width:960px;height:50px;border-radius:18px 18px 0 0;background:#E8E2D6;z-index:6;display:flex;align-items:center;gap:10px;padding:0 20px;direction:ltr;opacity:0}
+#chrome i{width:14px;height:14px;border-radius:50%;background:#C9C0AE}
+#chrome span{margin-left:16px;flex:1;height:28px;border-radius:14px;background:#fff;font:600 15px/28px Heebo;color:#556;padding:0 14px}
+/* the site (desktop, 960x600) */
+.site{background:#FBF7EF;color:#1C2541;font-family:Heebo}
+.s-nav{position:absolute;top:0;left:0;right:0;height:70px;background:#1C2541;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 30px}
+.s-br{display:flex;align-items:center;gap:12px}.s-br i{width:42px;height:42px;border-radius:12px;background:#E9B949;display:grid;place-items:center;font-style:normal}
+.s-br b{font:900 26px/1 Heebo;display:block}.s-br small{font:600 13px/1 Heebo;color:#B9C0D6;display:block;margin-top:5px}
+.s-links{display:flex;gap:24px;font:600 16px/1 Heebo;color:#DDE2F0}
+.s-hero{position:absolute;top:70px;left:0;right:0;height:300px;background:linear-gradient(100deg,#232E52,#1C2541);color:#fff;overflow:hidden}
+.s-h{position:absolute;top:44px;right:34px;font:900 46px/1.06 Heebo}.s-h em{font-style:normal;color:#E9B949;display:block}
+.s-sub{position:absolute;top:160px;right:34px;font:500 18px/1.4 Heebo;color:#C8CFE3}
+.s-wa{position:absolute;top:220px;right:34px;display:flex;align-items:center;gap:10px;background:#25D366;color:#073B1F;font:800 19px/1 Heebo;padding:16px 22px;border-radius:12px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}.s-wa svg{width:22px;height:22px}
+.s-2{position:absolute;top:220px;right:290px;border:2px solid #E9B949;color:#E9B949;font:800 18px/1 Heebo;padding:15px 20px;border-radius:12px}
+.s-art{position:absolute;left:20px;top:20px;width:400px;height:280px}
+.s-cards{position:absolute;top:388px;left:30px;right:30px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.s-cards div{background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 10px 22px -16px rgba(28,37,65,.55);font:900 20px/1.15 Heebo}
+.s-cards i{display:block;width:32px;height:32px;border-radius:10px;background:#F6E7BF;margin-bottom:8px}
+.s-cards small{display:block;font:500 14px/1.35 Heebo;color:#5B6B85;margin-top:6px}
+.s-strip{position:absolute;top:506px;left:30px;right:30px;height:44px;border-radius:12px;background:#1C2541;color:#fff;display:flex;align-items:center;justify-content:space-around;font:700 15px/1 Heebo}
+.s-strip b{color:#E9B949}
+/* cursor + chat */
+#cur{position:absolute;width:46px;height:58px;z-index:8;opacity:0;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+#rip{position:absolute;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #25D366;opacity:0;z-index:8}
+#card{position:absolute;left:96px;top:1210px;width:430px;z-index:8;opacity:0;background:#fff;border-radius:22px;box-shadow:0 30px 60px -20px rgba(11,19,36,.5);overflow:hidden}
+#card .tp{background:#1F2C34;color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:center}
+#card .tp i{width:40px;height:40px;border-radius:12px;background:#E9B949;display:grid;place-items:center;font-style:normal}
+#card .tp b{font:800 19px/1 Heebo;display:block}#card .tp small{font:500 13px/1 Heebo;color:#AEBAC1}
+#card .bd{background:#ECE5DD;padding:16px 14px 18px}
+#card .bub{background:#D9FDD3;border-radius:14px 4px 14px 14px;padding:12px 14px 22px;font:600 20px/1.32 Heebo;position:relative;color:#111}
+#card .bub small{position:absolute;left:10px;bottom:6px;font:600 11px/1 Heebo;direction:ltr;color:#667}
+/* end card */
+#end{position:absolute;inset:0;z-index:10;display:none;background:linear-gradient(#F7F2E8 64%,rgba(247,242,232,0) 86%)}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-chip .f2{width:16px;height:26px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 72%,#fff 0 25%,#BFE0FF 55%,#9CD0FF 75%)}
+.e-h{position:absolute;top:440px;right:90px;left:40px;font:900 116px/1.0 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.e-h em{font-style:normal;color:#2563EB}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#3a4659}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:space-between;box-shadow:0 24px 50px -20px rgba(37,99,235,.7)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 42px/1.38 Heebo;color:#3a4659}#e3 b{color:#0B1324;font-weight:900}
+#e4{position:absolute;top:1150px;right:90px;font:800 46px/1 Heebo}
+#prog{position:absolute;left:0;top:0;height:6px;background:#2563EB;z-index:12}
+</style></head><body>
+<div class="stage grain on-light">
+<div class="grid"></div>
+<template id="tpl"><div class="site">
+ <div class="s-nav"><div class="s-br"><i><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#1C2541" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M6 10v10h12V10"/><circle cx="12" cy="14" r="2"/></svg></i><div><b>אופק</b><small>ייעוץ משכנתאות · בת ים</small></div></div>
+  <div class="s-links"><span>מחזור משכנתא</span><span>משכנתא ראשונה</span><span>איך זה עובד</span></div></div>
+ <div class="s-hero">
+  <svg class="s-art" viewBox="0 0 400 280" fill="none">
+   <circle cx="150" cy="150" r="120" fill="#E9B949" opacity=".12"/>
+   <path d="M40 250 C110 230 150 170 210 160 C270 150 300 90 370 60" stroke="#E9B949" stroke-width="5" stroke-linecap="round"/>
+   <path d="M350 54 l22 4 -6 21" stroke="#E9B949" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+   <g stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M90 190 L150 140 L210 190"/><path d="M104 180 V250 H196 V180"/><path d="M138 250 V214 H162 V250"/></g>
+   <g transform="translate(232,196) rotate(-30)" stroke="#E9B949" stroke-width="5" stroke-linecap="round"><circle cx="0" cy="0" r="16"/><path d="M16 0 H62 M48 0 v12 M58 0 v9"/></g>
+  </svg>
+  <div class="s-h">משכנתא שמתאימה לכם,<em>בלי לרוץ בין בנקים.</em></div>
+  <div class="s-sub">בדיקת מסלולים, מחזור משכנתא וליווי עד החתימה.</div>
+  <div class="s-wa">{{WA}}<span>שיחת ייעוץ בוואטסאפ</span></div><div class="s-2">איך זה עובד</div>
+ </div>
+ <div class="s-cards"><div><i></i>משכנתא ראשונה<small>מהבדיקה הראשונה ועד החתימה</small></div><div><i></i>מחזור משכנתא<small>בודקים אם אפשר לשפר את התנאים</small></div><div><i></i>משכנתא לכל מטרה<small>שיפוץ, השלמת הון או עסק</small></div></div>
+ <div class="s-strip"><span><b>1</b> שיחת היכרות</span><span><b>2</b> בדיקת מסלולים</span><span><b>3</b> ליווי מול הבנק</span></div>
+</div></template>
+<div id="hk"><div id="chrome"><i></i><i></i><i></i><span>ofek.concept-site</span></div><div id="slots"></div><div id="full" style="position:absolute;left:60px;top:910px;width:960px;height:560px;overflow:hidden;border-radius:0 0 18px 18px;display:none;box-shadow:0 40px 70px -40px rgba(11,19,36,.5)"></div></div>
+<div id="base"></div><div id="tom">נר 8: מחר, הערב האחרון ↑</div>
+<svg id="cur" viewBox="0 0 46 58"><path d="M4 3 L4 46 L15 35 L23 54 L31 50 L23 32 L40 32 Z" fill="#0B1324" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+<div id="rip"></div>
+<div id="card"><div class="tp"><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1C2541" stroke-width="2.4"><path d="M3 11l9-7 9 7"/><path d="M6 10v10h12V10"/></svg></i><div><b>אופק משכנתאות</b></div></div>
+ <div class="bd"><div class="bub">היי, אנחנו באמצע לקנות דירה ולא יודעים מאיפה להתחיל עם המשכנתא. אפשר לדבר מחר?<small>20:31 ✓✓</small></div></div></div>
+<div id="prog"></div>
+{{LOGO_L}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">יועצי משכנתאות:</span></span><span class="ln"><span>נר שביעי.</span></span><span class="ln"><span><em>סקיצה שביעית.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">בחינם ובלי התחייבות:</span></span><span class="ln"><span>סקיצה של</span></span><span class="ln"><span><em>האתר שלכם.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">נשאר רק ערב אחד:</span></span><span class="ln"><span>מחר, <span dir="ltr">11.12</span>,</span></span><span class="ln"><span><em>נר אחרון.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>סקיצה בחינם · שלחו <b>'חנוכייה'</b></span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_L}}
+ <div class="e-chip"><span class="f2"></span>חנוכה · נשאר ערב אחד</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'חנוכייה'</em></span></span></div>
+ <div id="e0">+ שם העסק בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">בכל ערב בוחרים עסק אחד מבין הנרשמים<br><b>ובונים לו סקיצה של אתר, בחינם.</b><br>בלי התחייבות. רואים לפני שמחליטים.</div>
+ <div id="e4">אתר מלא: 2,900 ₪, מחיר קבוע.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/116, g=b=>b*B; const END=g(18); const T=END+3.4; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a)), L=(a,b,k)=>a+(b-a)*k;
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// 9 slots, index 0 = rightmost. order: candles 1-4 (right), shamash (4), candles 5-8 (left)
+const N=9, X0=60, W=960, GAP=14, ws=(W-GAP*(N-1))/N, wc=W/N;
+const tpl=$('tpl').innerHTML; let h='';
+for(let i=0;i<N;i++){h+=`<div class="slot" id="s${i}">${tpl}</div><div class="wick" id="w${i}"></div><svg class="fl" id="f${i}" viewBox="0 0 54 88"><defs><radialGradient id="gf${i}" cx="50%" cy="72%" r="60%"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#CFE6FF"/><stop offset=".75" stop-color="#5BA6FF"/><stop offset="1" stop-color="#2563EB"/></radialGradient></defs><path d="M27 2 C14 24 6 42 9 60 C12 78 21 86 27 86 C33 86 42 78 45 60 C48 42 40 24 27 2Z" fill="url(#gf${i})"/><path d="M27 40 C21 52 20 62 22 70 C24 78 30 78 32 70 C34 62 33 52 27 40Z" fill="#fff" opacity=".9"/></svg>`}
+$('slots').innerHTML=h; $('full').innerHTML=tpl;
+const candleOf=i=>i<4?i+1:(i===4?0:i); // slot -> candle number (0 = shamash)
+const LIT=c=>c===0?-1:g(c); // candle c lights on beat c (1..7); shamash from frame 0
+const DROP=g(10), CUR=g(12), CLICK=g(14), CARD=g(14.5);
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(9.5),true,t); lines('h2',DROP,g(14.6),false,t); lines('h3',g(15),END-0.3,false,t);
+ const m=eio(p(t,DROP,DROP+0.5));
+ for(let i=0;i<N;i++){
+  const c=candleOf(i); const xr=X0+W-(i+1)*ws-i*GAP; const xc=X0+W-(i+1)*wc; const x=L(xr,xc,m), w=L(ws,wc,m);
+  const s=$('s'+i); s.style.left=x+'px'; s.style.width=(w+(m>0.5?1.5:0))+'px'; s.style.boxShadow=m>0.5?'none':'';
+  const lift=(c===0?-30:0)*(1-m); s.style.top=(910+lift)+'px';
+  s.style.borderRadius=m>0.02?`${i===0?(1-m)*18:0}px ${i===N-1?0:0}px 0 0`:'18px';
+  if(m>0.02){s.style.borderRadius=`${i===N-1?18*m:18*(1-m)}px ${i===0?18*m:18*(1-m)}px ${i===0?18*m:18*(1-m)}px ${i===N-1?18*m:18*(1-m)}px`}
+  s.style.borderWidth=(2*(1-m))+'px';
+  s.querySelector('.site').style.left=(-(x-X0))+'px';
+  const lt=c===8?DROP:LIT(c); const r=t<lt?0:eo(p(t,lt,lt+0.35));
+  const site=s.querySelector('.site'); site.style.clipPath=`inset(${(1-r)*100}% 0 0 0)`; site.style.transform=`translateY(${(1-r)*40}px)`;
+  const fx=x+w/2; const fl=$('f'+i), wk=$('w'+i);
+  fl.style.left=fx+'px'; wk.style.left=fx+'px'; fl.style.top=(792+lift)+'px'; wk.style.top=(882+lift)+'px';
+  const on=c!==8&&t>=lt; const flick=1+0.06*Math.sin(t*17+i*2)+0.04*Math.sin(t*29+i);
+  fl.style.opacity=(on?eb(p(t,lt,lt+.25)):0)*(1-m); fl.style.transform=`scale(${(on?flick:0)})`;
+  wk.style.opacity=1-m;
+  // dashed 8th
+  if(c===8){s.style.borderStyle=m>0?'solid':'dashed'; s.style.borderColor=`rgba(37,99,235,${.28+.4*Math.pow(Math.sin(t*4),2)*(t>g(8)?1:0)})`}
+ }
+ const done=m>=0.999; $('full').style.display=done?'block':'none'; $('slots').style.visibility=done?'hidden':'visible';
+ $('tom').style.left=(X0+30)+'px'; $('tom').style.opacity=t<DROP?eo(p(t,g(8),g(8.4))):0;
+ $('chrome').style.opacity=m; $('chrome').style.transform=`translateY(${(1-m)*20}px)`; $('base').style.opacity=1-m;
+ // gentle camera push after the drop
+ const cz=1+0.05*eio(p(t,DROP+.5,CLICK));
+ $('hk').style.transform=`scale(${cz})`; $('hk').style.transformOrigin='70% 50%'; 
+ // cursor glides to the WA button (hero button: site coords right:34, top:70+220) -> stage coords
+ const bx=X0+W-34-120, by=910+290+26; const cp=eio(p(t,CUR,CLICK-0.1));
+ const cx=L(330,bx,cp), cy=L(1420,by,cp)-Math.sin(cp*Math.PI)*90; const ck=Math.sin(p(t,CLICK-.08,CLICK+.12)*Math.PI);
+ $('cur').style.opacity=t>=CUR&&t<END?cl(p(t,CUR,CUR+.2)):0; $('cur').style.left=cx+'px'; $('cur').style.top=cy+'px'; $('cur').style.transform=`scale(${1-.15*ck})`;
+ const rp=p(t,CLICK,CLICK+0.5); $('rip').style.left=bx+'px'; $('rip').style.top=by+'px'; $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*7})`;
+ const ca=eb(p(t,CARD,CARD+.36)); $('card').style.opacity=t>=CARD?1:0; $('card').style.transform=`translateY(${(1-ca)*40}px) scale(${.9+.1*ca})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ ['hk','chrome','card'].forEach(id=>{$(id).style.filter=isE?'blur(8px)':'';if(isE)$(id).style.opacity=id==='hk'?.45:0}); if(!isE)$('hk').style.opacity=1;
+ if(isE){ $('hk').style.transform='translateY(330px) scale(.95)';
+  $('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const kk=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=kk;$(id).style.transform=`translateY(${(1-kk)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
