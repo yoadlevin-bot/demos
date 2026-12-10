@@ -1,0 +1,174 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+/* REEL44 (10.12) PHYSIOTHERAPISTS. Format 10 "הכפתור". NEW composition: opens as a MACRO on the sticky WhatsApp button (sonar rings pulse on every beat),
+   camera pulls back on the drop to a 3D-tilted phone (concept 'ליבה', physio, Kfar Saba, navy + lime), site scrolls under the sticky button,
+   camera pushes back into the button, TAP, screen turns into the WhatsApp chat. Deep navy stage + concentric rings. 2-step garage 130 bpm. render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#050A16}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 40% at 50% 72%,rgba(63,149,246,.22),transparent 70%),#050A16;color:#fff}
+.ring{position:absolute;left:540px;top:1250px;width:200px;height:200px;margin:-100px;border-radius:50%;border:3px solid rgba(99,160,255,.55);opacity:0;z-index:1}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.78);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:350px;z-index:9;height:330px}
+.H{position:absolute;top:0;right:0;font:900 118px/1.0 Heebo;letter-spacing:-.03em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:58px;display:block;margin-bottom:12px;color:#9CC3FF;letter-spacing:0}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:688px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:rgba(255,255,255,.1);border:1.5px solid rgba(160,200,255,.4);border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;backdrop-filter:blur(10px)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900}.cp .tel{font:900 42px/1 Heebo;direction:ltr}
+/* phone */
+#pw{position:absolute;left:350px;top:820px;width:380px;height:780px;z-index:5;perspective:1800px}
+#pc{position:absolute;inset:0;transform-origin:190px 709px}
+.phone{position:absolute;inset:0;border-radius:56px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:13px;box-shadow:0 0 0 2px #2b3550 inset}
+#shadow{position:absolute;left:330px;top:1560px;width:420px;height:70px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.75),transparent);z-index:4;filter:blur(6px)}
+.scr{width:354px;height:754px;border-radius:44px;overflow:hidden;position:relative;background:#F5F6F2;color:#172033}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#172033;color:#fff}
+.sb .bat{width:26px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+#sc{position:absolute;left:0;right:0;top:0}
+.l-hero{position:relative;height:400px;background:#172033;color:#fff;overflow:hidden}
+.l-nav{position:absolute;top:64px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:center}
+.l-br{display:flex;align-items:center;gap:10px}.l-br i{width:40px;height:40px;border-radius:12px;background:#C6F36B;display:grid;place-items:center;font:900 21px/1 Heebo;color:#172033;font-style:normal}
+.l-br b{font:900 27px/1 Heebo;display:block}.l-br small{font:600 12px/1 Heebo;color:#AAB4C8;display:block;margin-top:5px}
+.l-bg{width:24px;height:15px;border-top:2.5px solid #fff;border-bottom:2.5px solid #fff;position:relative}.l-bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #fff}
+.l-h{position:absolute;top:126px;right:20px;font:900 34px/1.08 Heebo}.l-h em{font-style:normal;color:#C6F36B;display:block}
+.l-s{position:absolute;top:212px;right:20px;font:500 15px/1.35 Heebo;color:#C9D1E0}
+.l-art{position:absolute;left:0;right:0;bottom:0;height:150px}
+.l-sec{padding:18px 16px 0}
+.l-k{font:800 13px/1 Heebo;color:#5B6B85;margin-bottom:10px}
+.l-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.l-cards div{background:#fff;border-radius:16px;padding:14px 12px;box-shadow:0 8px 18px -14px rgba(23,32,51,.6);font:800 15px/1.2 Heebo}
+.l-cards i{display:block;width:30px;height:30px;border-radius:9px;background:#EAF7CF;margin-bottom:8px}
+.l-cards small{display:block;font:500 12px/1.3 Heebo;color:#5B6B85;margin-top:4px}
+.l-steps{margin:14px 16px 0;background:#172033;color:#fff;border-radius:18px;padding:16px}
+.l-steps b{font:900 18px/1 Heebo;display:block;margin-bottom:10px}
+.l-steps div{display:flex;gap:10px;align-items:center;font:600 14px/1.3 Heebo;margin-top:8px}.l-steps span{flex:none;width:24px;height:24px;border-radius:50%;background:#C6F36B;color:#172033;font:900 13px/24px Heebo;text-align:center}
+.l-hrs{margin:12px 16px 0;background:#fff;border-radius:16px;padding:14px;font:600 14px/1.4 Heebo;color:#3a4659}
+.l-hrs b{color:#172033}
+.pad{height:160px}
+#wa{position:absolute;left:14px;right:14px;top:664px;height:64px;z-index:18;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#073B1F;font:800 19px/1 Heebo;border-radius:16px;box-shadow:0 12px 26px -8px rgba(37,211,102,.85),0 0 0 4px rgba(255,255,255,.9)}#wa svg{width:24px;height:24px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(11,19,36,.35);z-index:30;opacity:0}
+/* chat */
+#chat{position:absolute;inset:0;z-index:22;background:#ECE5DD;opacity:0}
+.c-top{position:absolute;top:0;left:0;right:0;height:120px;background:#1F2C34;color:#fff;display:flex;align-items:flex-end;gap:12px;padding:0 18px 14px}
+.c-top i{width:42px;height:42px;border-radius:50%;background:#C6F36B;display:grid;place-items:center;font:900 20px/1 Heebo;color:#172033;font-style:normal}
+.c-top b{font:800 19px/1 Heebo;display:block}.c-top small{font:500 13px/1 Heebo;color:#AEBAC1;display:block;margin-top:5px}
+.c-day{position:absolute;top:140px;left:50%;transform:translateX(-50%);background:#fff;border-radius:8px;padding:5px 12px;font:700 12px/1 Heebo;color:#556}
+.bub{position:absolute;right:12px;max-width:310px;padding:14px 16px 24px;border-radius:4px 14px 14px 14px;background:#fff;font:600 21px/1.32 Heebo;color:#111;box-shadow:0 2px 4px rgba(0,0,0,.12);opacity:0}
+.bub small{position:absolute;left:10px;bottom:6px;font:600 11px/1 Heebo;direction:ltr;color:#667}
+.c-in{position:absolute;left:10px;right:10px;bottom:16px;height:50px;border-radius:25px;background:#fff;display:flex;align-items:center;padding:0 18px;font:500 15px/1 Heebo;color:#99a}
+/* end card */
+#end{position:absolute;inset:0;z-index:10;display:none;background:linear-gradient(#060C1A 64%,rgba(6,12,26,0) 86%)}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C9D6EA}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 70px rgba(63,149,246,.55)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 44px/1.38 Heebo;color:#C9D6EA}#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1150px;right:90px;font:800 46px/1 Heebo}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:12}
+</style></head><body>
+<div class="stage grain on-dark">
+<div class="ring" id="r0"></div><div class="ring" id="r1"></div><div class="ring" id="r2"></div><div class="ring" id="r3"></div>
+<div id="shadow"></div><div id="veil" style="position:absolute;left:0;right:0;top:0;height:1150px;z-index:6;background:linear-gradient(#050A16 0,#050A16 68%,rgba(5,10,22,0) 100%)"></div>
+<div id="pw"><div id="pc"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:12</span><span class="bat"></span></div>
+ <div id="sc">
+  <div class="l-hero">
+   <div class="l-nav"><div class="l-br"><i>ל</i><div><b>ליבה</b><small>פיזיותרפיה · כפר סבא</small></div></div><span class="l-bg"></span></div>
+   <div class="l-h">מתחילים טיפול<em>בלי לחכות חודש.</em></div>
+   <div class="l-s">גב, צוואר, ברכיים, ספורט<br>ושיקום אחרי ניתוח.</div>
+   <svg class="l-art" viewBox="0 0 354 150" preserveAspectRatio="xMidYMax slice">
+    <path d="M0 150 V118 C80 100 140 130 220 112 C280 98 320 110 354 102 V150z" fill="#F5F6F2" opacity=".08"/>
+    <circle cx="276" cy="58" r="44" fill="#C6F36B" opacity=".16"/>
+    <g fill="none" stroke="#C6F36B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><circle cx="252" cy="30" r="11" fill="#C6F36B" stroke="none"/><path d="M248 46 l-12 34 l22 22 l-6 34"/><path d="M236 80 l-26 16 l-10 30"/><path d="M246 56 l28 12 l18 -10"/><path d="M246 56 l-22 6 l-12 18"/></g>
+    <path d="M40 132 h120" stroke="#5B6B85" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+   </svg>
+  </div>
+  <div class="l-sec"><div class="l-k">במה מטפלים</div>
+   <div class="l-cards"><div><i><svg viewBox="0 0 24 24" width="22" height="22" style="margin:4px" fill="none" stroke="#172033" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d='M12 3v18'/><path d='M8 6h8M7 10h10M8 14h8M9 18h6'/></svg></i>גב וצוואר<small>כאבים ותנועה</small></div><div><i><svg viewBox="0 0 24 24" width="22" height="22" style="margin:4px" fill="none" stroke="#172033" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx='15' cy='4.5' r='2'/><path d='M13 8l-3 5 4 3-1 5M10 13l-4 1M13 8l4 3 3-1'/></svg></i>פציעות ספורט<small>ריצה, כדור, חדר כושר</small></div><div><i><svg viewBox="0 0 24 24" width="22" height="22" style="margin:4px" fill="none" stroke="#172033" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d='M9 3c0 5 1 7 3 9s2 5 1 9'/><circle cx='12' cy='12' r='2.5'/></svg></i>ברכיים וכתפיים<small>טיפול ותרגול</small></div><div><i><svg viewBox="0 0 24 24" width="22" height="22" style="margin:4px" fill="none" stroke="#172033" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x='4' y='9' width='16' height='6' rx='3' transform='rotate(-35 12 12)'/><path d='M11 11h.01M13 13h.01'/></svg></i>אחרי ניתוח<small>שיקום בליווי</small></div></div>
+  </div>
+  <div class="l-steps"><b>איך מתחילים</b><div><span>1</span>כותבים בוואטסאפ מה כואב</div><div><span>2</span>קובעים פגישת אבחון</div><div><span>3</span>מקבלים תוכנית תרגול לבית</div></div>
+  <div class="l-hrs"><b>שעות:</b> ימים א׳ עד ה׳, <span dir="ltr">8:00–20:00</span><br><b>איפה:</b> כפר סבא, חניה ליד הקליניקה</div>
+  <div class="pad"></div>
+ </div>
+ <div id="wa">{{WA}}<span>כתבו לנו בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+ <div id="chat"><div class="c-top"><i style="background:#9AA7B8;color:#fff">ד</i><div><b>דני</b><small>הודעה חדשה מהאתר</small></div></div><div class="c-day">היום</div>
+  <div class="bub" id="m1" style="top:186px">היי, ראיתי את האתר. כואב לי הגב כבר שבוע מהישיבה מול המחשב. אפשר לקבוע פגישת אבחון השבוע?<small>21:13</small></div>
+  <div class="c-in">הודעה</div></div>
+</div></div></div></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">פיזיותרפיסטים:</span></span><span class="ln"><span>כפתור אחד.</span></span><span class="ln"><span><em>מטופל חדש.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">21:12. כואב לו הגב.</span></span><span class="ln"><span>הוא קורא</span></span><span class="ln"><span><em>ולוחץ.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">ההודעה כבר אצלכם.</span></span><span class="ln"><span>סקיצה ראשונה</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>סקיצה בחינם · שלחו <b>'תנועה'</b></span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">סקיצה ראשונה בחינם</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>'תנועה'</em></span></span></div>
+ <div id="e0">+ שם הקליניקה בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">בונים לכם סקיצה של אתר,<br><b>בחינם ובלי התחייבות.</b><br>רואים לפני שמשלמים.</div>
+ <div id="e4">אתר מלא: 2,900 ₪, מחיר קבוע.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/130, g=b=>b*B; const END=g(20); const T=END+3.4; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a)), L=(a,b,k)=>a+(b-a)*k;
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const PULL=g(4), PULLE=g(6), PUSH=g(12), TAP=g(14), CHAT=g(14.5), REL=g(15.5);
+// button anchor on screen when not transformed: phone left 350 + 190, top 820 + 709
+const AX=540, AY=1529;
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(3.6),true,t); lines('h2',g(6),g(11.6),false,t); lines('h3',g(16),END-0.3,false,t);
+ // camera: macro (k=1) -> pulled back (k=0) -> push (k=.75) -> release
+ const pull=eio(p(t,PULL,PULLE)), push=eio(p(t,PUSH,TAP-0.1)), rel=eio(p(t,CHAT,REL));
+ let k=(1-pull)+0.72*push*(1-rel);
+ const S=L(0.98,2.6,k), yTarget=L(AY,1390,k);
+ const tilt=(1-k)*(1-rel*0)*1; const ry=L(-16,0,k)*(t<CHAT?1:1-rel), rx=L(6,0,k)*(t<CHAT?1:1-rel);
+ const sway=Math.sin(t*1.3)*2*(1-k);
+ $('pc').style.transform=`translateY(${(yTarget-AY)}px) scale(${S}) rotateY(${ry+sway}deg) rotateX(${rx}deg)`;
+ $('shadow').style.opacity=cl(1-k*1.6)*.9; $('veil').style.opacity=t>=END?0:cl(k*1.3); $('shadow').style.transform=`scaleX(${1+ry/-60})`;
+ // rings pulse on each beat until the tap, centered on the button
+ const bx=AX, by=yTarget;
+ ['r0','r1','r2','r3'].forEach((id,i)=>{const el=$(id);const bt=t/B-i;const ph=((bt%4)+4)%4/4; // one ring per beat offset
+  const age=((t/B)%1); const show=t<TAP&&!(t>=g(13.5)&&t<TAP);
+  const a=p(((t/B)-i)%4,0,4); const r=40+a*620*(0.6+0.4*(1-k));
+  el.style.top=by+'px'; el.style.left=bx+'px'; el.style.width=el.style.height=(r*2)+'px'; el.style.margin=(-r)+'px';
+  el.style.opacity=show?(1-a)*.75:0;});
+ // site scrolls only while pulled back
+ const sc=eio(p(t,g(6.5),g(11.5)));
+ $('sc').style.transform=`translateY(${-sc*360}px)`;
+ // button breathing on beats before the tap
+ const bp=Math.pow(1-((t/B)%1),4); $('wa').style.transform=`scale(${t<TAP?1+0.035*bp:1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ 
+ // tap + ripple
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ // chat (hard cut on CHAT), message lands on beat 15
+ $('chat').style.opacity=t>=CHAT?1:0; $('wa').style.visibility=t>=CHAT?'hidden':'visible';
+ const m=eb(p(t,g(15),g(15)+.34)); $('m1').style.opacity=t>=g(15)?1:0; $('m1').style.transform=`translateY(${(1-m)*24}px) scale(${.9+.1*m})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ $('pw').style.filter=isE?'blur(8px)':''; $('pw').style.opacity=isE?.45:1; $('shadow').style.opacity=isE?0:$('shadow').style.opacity;
+ if(isE){ $('pc').style.transform='translateY(320px) scale(.95)'; ['r0','r1','r2','r3'].forEach(id=>$(id).style.opacity=0);
+  $('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const kk=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=kk;$(id).style.transform=`translateY(${(1-kk)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
