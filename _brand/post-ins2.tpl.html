@@ -1,0 +1,91 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+/* POST (10.12) INSURANCE AGENTS, HANUKKAH night 7 (code מנורה). NEW "countdown" layout: giant outlined numeral 2 behind the headline,
+   a glass timeline of 8 nights (7 lit, night 8 'מחר' dashed), phone LEFT (concept 'עוגן', insurance agency, Ramat Gan), CTA band. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(50% 40% at 78% 30%,rgba(63,149,246,.26),transparent 72%),radial-gradient(40% 34% at 22% 66%,rgba(63,149,246,.2),transparent 72%),#050A16;color:#fff}
+.lines{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(140,185,255,.07) 0 1px,transparent 1px 54px);-webkit-mask-image:radial-gradient(70% 60% at 60% 40%,#000,transparent)}
+.slide>.logo{top:auto;bottom:52px;right:90px;z-index:7}
+.big2{position:absolute;top:40px;left:330px;font:900 760px/1 Heebo;color:transparent;-webkit-text-stroke:3px rgba(99,160,255,.24);letter-spacing:-.05em;z-index:1;direction:ltr}
+.eb{position:absolute;top:84px;right:90px;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;font:800 32px/1 Heebo;padding:15px 28px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.45);z-index:3}
+.f{display:inline-block;width:13px;height:20px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 72%,#fff 0 25%,#BFE0FF 55%,#9CD0FF 75%);box-shadow:0 0 10px #fff}
+.h1{position:absolute;top:172px;right:90px;left:90px;font:900 96px/1.04 Heebo;white-space:nowrap;letter-spacing:-.025em;z-index:3}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.6)}
+.h1 .lt{font-weight:800;display:block;font-size:56px;margin-bottom:18px;color:#9CC3FF;letter-spacing:0}
+/* timeline of nights */
+.tl{position:absolute;top:520px;right:90px;width:470px;z-index:3}
+.tl .row{display:flex;gap:10px;direction:rtl}
+.tl .n{flex:1;height:96px;border-radius:16px;background:rgba(255,255,255,.07);border:1.6px solid rgba(160,200,255,.35);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:12px;font:800 22px/1 Heebo;color:#9CC3FF;position:relative}
+.tl .n.on{background:rgba(63,149,246,.24);border-color:#fff;color:#fff}
+.tl .n.on .f{position:absolute;top:16px;width:18px;height:28px}
+.tl .n.today{background:#2563EB;box-shadow:0 0 34px rgba(63,149,246,.7)}
+.tl .n.next{border-style:dashed;border-color:rgba(160,200,255,.6);color:#fff}
+.tl .n.next i{position:absolute;top:22px;width:2px;height:20px;background:rgba(160,200,255,.6)}
+.tl .cap{display:flex;justify-content:space-between;margin-top:14px;font:700 26px/1 Heebo;color:#9CC3FF}
+.tl .cap b{color:#fff}
+.how{position:absolute;right:90px;width:480px;top:712px;z-index:3}
+.how .t{font:800 38px/1.24 Heebo}
+.how .t b{color:#3F95F6;font-weight:900}
+.how .s{font:500 32px/1.34 Heebo;color:rgba(255,255,255,.86);margin-top:18px}
+.how .s b{color:#fff;font-weight:800}
+/* phone LEFT */
+#ph{position:absolute;left:96px;top:486px;width:380px;height:570px;transform:scale(1.08);transform-origin:0 0;z-index:4;filter:drop-shadow(0 46px 56px rgba(0,0,0,.6)) drop-shadow(0 0 60px rgba(63,149,246,.3))}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:56px 56px 0 0;-webkit-mask-image:linear-gradient(#000 84%,transparent)}
+.phone{width:380px;height:780px;border-radius:56px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:354px;height:754px;border-radius:44px;overflow:hidden;position:relative;background:#F4EFE6;color:#13294B}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#13294B;color:#fff}
+.sb .bat{width:26px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.hero{position:relative;height:318px;background:#13294B;color:#fff;overflow:hidden}
+.hero svg.art{position:absolute;left:0;right:0;bottom:0;width:100%;height:120px}
+.c-nav{position:relative;z-index:2;padding:64px 20px 0;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:40px;height:40px;border-radius:50%;background:#8FC1E3;display:grid;place-items:center}
+.c-brand i svg{width:24px;height:24px}
+.c-brand b{font:900 27px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#B9CDE4;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.5px solid #fff;border-bottom:2.5px solid #fff;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #fff}
+.c-h{position:relative;z-index:2;font:900 30px/1.12 Heebo;padding:16px 20px 0}.c-h em{font-style:normal;color:#8FC1E3}
+.svc{padding:14px 14px 0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.svc div{background:#fff;border-radius:14px;padding:12px 6px 11px;text-align:center;box-shadow:0 8px 18px -14px rgba(19,41,75,.6)}
+.svc i{display:block;width:34px;height:34px;margin:0 auto 7px;border-radius:10px;background:#E1ECF6}
+.svc i svg{width:22px;height:22px;margin-top:6px}
+.svc b{font:800 14px/1.15 Heebo;display:block}
+.hrs{margin:10px 14px 0;font:600 13px/1.3 Heebo;color:#4E6280;display:flex;justify-content:space-between}
+.c-wa{margin:10px 14px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:15px;border-radius:12px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+/* band */
+.band{position:absolute;left:60px;right:60px;top:1094px;height:132px;border-radius:24px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:6;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 30px/1.18 Heebo}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}
+.band .tel{font:900 60px/1 Heebo;direction:ltr;white-space:nowrap}
+.fict{position:absolute;top:1280px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.74);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+</style></head><body>
+<section class="slide grain on-dark">
+<div class="lines"></div>
+<div class="big2">2</div>
+{{LOGO_D}}
+<div class="eb"><span class="f"></span>חנוכה · נר שביעי</div>
+<div class="h1"><span class="lt">סוכני ביטוח:</span>נשארו <em>2</em> ערבים.<br>2 סקיצות אתר בחינם.</div>
+<div class="tl"><div class="row">
+ <div class="n on"><span class="f"></span>1</div><div class="n on"><span class="f"></span>2</div><div class="n on"><span class="f"></span>3</div><div class="n on"><span class="f"></span>4</div><div class="n on"><span class="f"></span>5</div><div class="n on"><span class="f"></span>6</div><div class="n on today"><span class="f"></span>7</div><div class="n next"><i></i>8</div>
+</div><div class="cap"><span></span><span>נר 7 <b>הערב</b> · נר 8 <b>מחר</b> ↑</span></div></div>
+<div class="how"><div class="t">בכל ערב, מבין כל הנרשמים,<br>בוחרים עסק אחד <br>ובונים לו <b>סקיצה של אתר.</b></div><div class="s"><b style="font-size:40px">בחינם ובלי התחייבות.</b><br>נרשמים בוואטסאפ, עד <span dir="ltr">11.12</span></div></div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>19:05</span><span class="bat"></span></div>
+ <div class="hero">
+  <div class="c-nav"><div class="c-brand"><i><svg viewBox="0 0 24 24" fill="none" stroke="#13294B" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="5" r="2.2"/><path d="M12 7.5V20M6 11h12M4.5 15c1 3 4 5 7.5 5s6.5-2 7.5-5"/></svg></i><div><b>עוגן</b><small>סוכנות ביטוח · רמת גן</small></div></div><span class="bg"></span></div>
+  <div class="c-h">רכב, דירה ועסק.<br><em>הצעה בוואטסאפ.</em></div>
+  <svg class="art" viewBox="0 0 354 150" preserveAspectRatio="xMidYMax slice">
+   <path d="M0 150 V112 C60 96 110 124 180 108 C250 92 300 112 354 98 V150z" fill="#F4EFE6" opacity=".12"/>
+   <g transform="translate(40,40)" fill="none" stroke="#8FC1E3" stroke-width="3" stroke-linejoin="round"><path d="M10 52 l12-26 h44 l14 26z"/><path d="M0 52 h100 v22 h-100z" fill="#8FC1E3" fill-opacity=".18"/><circle cx="22" cy="78" r="9" fill="#13294B"/><circle cx="78" cy="78" r="9" fill="#13294B"/></g>
+   <g transform="translate(206,18)" fill="none" stroke="#F4EFE6" stroke-width="3" stroke-linejoin="round"><path d="M0 46 L52 8 L104 46"/><path d="M14 38 V100 H90 V38"/><path d="M42 100 V68 H62 V100"/></g>
+  </svg>
+ </div>
+ <div class="svc">
+  <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#13294B" stroke-width="2.2" stroke-linejoin="round"><path d="M4 15l2-5h12l2 5v4H4z"/><circle cx="8" cy="19" r="1.6"/><circle cx="16" cy="19" r="1.6"/></svg></i><b>ביטוח<br>רכב</b></div>
+  <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#13294B" stroke-width="2.2" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M6 9v11h12V9"/></svg></i><b>ביטוח<br>דירה</b></div>
+  <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#13294B" stroke-width="2.2" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5h6v3"/></svg></i><b>ביטוח<br>עסק</b></div>
+ </div>
+ <div class="hrs"><span>השוואת הצעות לפי הצורך</span><span>א׳–ה׳</span></div>
+ <div class="c-wa">{{WA}}<span>בקשת הצעה בוואטסאפ</span></div>
+</div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>"מנורה"</b> + שם הסוכנות<br>הרשמה לסקיצה בחינם</span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section>
+</body></html>
