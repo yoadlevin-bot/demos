@@ -55,3 +55,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | עוגן | insurance agency (car, home, business) | רמת גן | sand #F4EFE6 + navy #13294B + sky #8FC1E3, anchor icon, car + house line art | post-ins2 | POST 10.12 |
 | ליבה | physiotherapy clinic (back/neck, sports, knees/shoulders, post-op) | כפר סבא | off-white #F5F6F2 + midnight #172033 + lime #C6F36B, runner line art, 'how to start' 3 steps, sticky WA button | reel44 | REEL 10.12 |
 | אופק | mortgage advisor (first mortgage, refinancing) | בת ים | DESKTOP 960px: cream #FBF7EF + ink navy #1C2541 + gold #E9B949, house + key + rising line hero, 3 service cards, 3-step strip | reel45 | REEL2 10.12 |
+| תנאי | labor-law lawyers (dismissals, hearings, wages) | חולון | off-white #F6F5F1 + petrol #10333F + mustard #E0A93B, document + scales hero | post-miluim3 | POST 12.12 |
+| מרפסת | real-estate agency (sale/rent, Givatayim) | גבעתיים | OLD: 2010 orange header, blue table, '[אין תמונה]'; NEW: white + deep green #173B34 + terracotta #D9734E, balcony-building hero, listing cards, sticky WA | reel46 | REEL 12.12 |
+| שקט | clinical psychologist (adults, parent guidance, Zoom) | נס ציונה | A: cream #F4F1EA + sage #6E8B74 + ink #243028, armchair+arched window; B: ink #1C2230 + sand #E8C9A0, moon hero full-bleed, 3 service tiles | reel47 | REEL2 12.12 |
