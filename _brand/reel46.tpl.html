@@ -1,0 +1,199 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL46 (12.12) REALTORS, format 4 ישן מול חדש, code נכס. NEW composition: LIGHT paper-grid stage, ONE big phone with a 2010 desktop site squeezed into it (pinch-zoom wobble, 3 rings) -> tape-stop -> on the DROP a SECOND phone slides in from the left with the new site; SPLIT before/after (old phone right, grey, 'לפני'; new phone left, 'אחרי'); camera dolly: old phone exits right, new phone to center + scroll through listings; WA tap + bubble; light end card. 100 bpm lo-fi -> synthwave. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#F3F5F9}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(55% 30% at 50% 70%,rgba(63,149,246,.16),transparent 70%),#F3F5F9;color:#0B1324}
+.stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(11,19,36,.055) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(11,19,36,.055) 1.5px,transparent 1.5px);background-size:72px 72px}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#0B1324}.stage>.logo .wm small{font-size:14px;color:#2563EB}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#4A5468;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 14px 30px -12px rgba(37,99,235,.7)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 88px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap;color:#0B1324}
+.H .lt{font-weight:800;font-size:54px;display:block;margin-bottom:10px;color:#2563EB}
+.H em{font-style:normal;color:#2563EB}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:752px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#0B1324;color:#fff;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 18px 40px -16px rgba(11,19,36,.6)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900}.cp .tel{font:900 42px/1 Heebo;direction:ltr}
+/* phones */
+.ph{position:absolute;width:400px;height:820px;top:870px;transform-origin:50% 0}
+.phone{position:absolute;inset:0;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:0 50px 80px -30px rgba(11,19,36,.55),0 0 0 2px #3a4566 inset}
+.scr{width:374px;height:794px;border-radius:48px;overflow:hidden;position:relative;background:#fff}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#fff;color:#111}
+.sb .bat{width:25px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+.tag{position:absolute;top:240px;z-index:25;left:50%;transform:translateX(-50%);font:800 34px/1 Heebo;padding:12px 26px;border-radius:99px;white-space:nowrap}
+#tagO{background:#E3E7EF;color:#4A5468}#tagN{background:#2563EB;color:#fff}
+/* OLD desktop site inside the phone */
+#ovp{position:absolute;top:54px;left:0;width:1000px;height:2100px;transform-origin:0 0;font-family:Arial,sans-serif;color:#333;background:#e9e2cf}
+.o-col{margin:0 30px;background:#fff;border:1px solid #999;height:2100px}
+.o-hd{height:120px;background:linear-gradient(#e46b14,#f5a442);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+.o-hd b{font:bold 50px "Times New Roman",serif;text-shadow:2px 2px 0 #7a3000}
+.o-hd small{font:13px Arial;margin-top:6px}
+.o-nav{display:flex;gap:14px;justify-content:center;padding:10px 0;font:15px Arial;color:#0033cc;text-decoration:underline;border-bottom:1px dotted #999;background:#fff7e6}
+.o-t{margin:18px;border-collapse:collapse;width:calc(100% - 36px);font:14px Arial;direction:rtl}
+.o-t td,.o-t th{border:1px solid #aaa;padding:8px;text-align:right}
+.o-t th{background:#1d4fa0;color:#fff}
+.o-t .im{width:110px;height:70px;background:#eee;color:#999;font:11px Arial;text-align:center}
+.o-p{margin:10px 18px;font:13px/1.5 Arial;color:#555;direction:rtl}
+.o-ft{margin:16px 18px;padding-top:10px;border-top:1px solid #999;font:12px Arial;color:#777;direction:rtl}
+.o-ct{display:inline-flex;gap:2px;direction:ltr}.o-ct i{background:#000;color:#7CFC00;font:bold 14px monospace;padding:2px 4px;font-style:normal}
+.ring{position:absolute;border:6px solid #2563EB;border-radius:50%;box-shadow:0 0 0 6px rgba(37,99,235,.18);opacity:0;z-index:30}
+.mk{position:absolute;z-index:12;display:flex;align-items:center;gap:14px;background:#fff;border:1.5px solid #D5E2F5;border-radius:20px;padding:14px 22px;font:800 34px/1 Heebo;color:#0B1324;opacity:0;box-shadow:0 18px 36px -16px rgba(11,19,36,.45);white-space:nowrap}
+.mk i{width:46px;height:46px;border-radius:50%;background:#2563EB;color:#fff;display:grid;place-items:center;font:900 26px/1 Heebo;font-style:normal}
+/* NEW mobile site */
+.view{position:absolute;top:0;left:0;width:374px;color:#173B34;font-family:Heebo}
+.m-nav{padding:64px 20px 12px;display:flex;justify-content:space-between;align-items:center}
+.br{display:flex;align-items:center;gap:10px}.br i{width:40px;height:40px;border-radius:11px;background:#173B34;display:grid;place-items:center}.br i svg{width:24px;height:24px}
+.br b{font:900 26px/1 Heebo;display:block}.br small{font:600 12px/1 Heebo;color:#B85A38;display:block;margin-top:5px}
+.bg{width:22px;height:14px;border-top:2.5px solid #173B34;border-bottom:2.5px solid #173B34;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #173B34}
+.m-hero{margin:0 14px;height:190px;border-radius:22px;overflow:hidden;position:relative;background:#173B34}
+.m-hero svg{position:absolute;inset:0;width:100%;height:100%}
+.m-h{font:900 31px/1.08 Heebo;padding:14px 20px 0}.m-h em{font-style:normal;color:#D9734E}
+.m-ch{display:flex;gap:8px;padding:12px 20px 0}.m-ch span{font:700 14px/1 Heebo;padding:9px 13px;border-radius:99px;background:#EEF2EE;color:#173B34}.m-ch span.on{background:#173B34;color:#fff}
+.lst{padding:14px 14px 0;display:flex;flex-direction:column;gap:12px}
+.card{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 10px 24px -14px rgba(23,59,52,.45);border:1px solid #E6ECE8}
+.card svg{display:block;width:100%;height:150px}
+.card .cx{padding:11px 14px 13px;display:flex;justify-content:space-between;align-items:center}
+.card b{font:800 17px/1.1 Heebo;display:block}.card small{font:500 13px/1.2 Heebo;color:#5B6B66;display:block;margin-top:4px}
+.card .pill{font:700 12px/1 Heebo;background:#FBEAE3;color:#B85A38;padding:7px 10px;border-radius:99px;white-space:nowrap}
+#mwa{position:absolute;left:14px;right:14px;bottom:18px;z-index:18;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#06301A;font:800 18px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9)}#mwa svg{width:22px;height:22px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0}
+#bub{position:absolute;right:70px;width:330px;top:1180px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 27px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(11,19,36,.45);opacity:0;z-index:25}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#667}
+/* end */
+#end{position:absolute;inset:0;z-index:20;display:none;background:#F3F5F9}
+#end:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(11,19,36,.055) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(11,19,36,.055) 1.5px,transparent 1.5px);background-size:72px 72px}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo .wm b{color:#0B1324}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em;color:#0B1324}
+.e-h em{font-style:normal;color:#2563EB}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#3B4458}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:space-between;box-shadow:0 30px 60px -20px rgba(37,99,235,.7)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 50px/1.36 Heebo;color:#3B4458}#e3 b{color:#0B1324;font-weight:900}
+#e4{position:absolute;top:1190px;right:90px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:#fff;border:1.5px solid #D5E2F5;color:#0B1324}
+.fg{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;background:rgba(255,255,255,.55);border:5px solid #fff;box-shadow:0 10px 26px rgba(11,19,36,.35);z-index:31;opacity:0}
+#e5{position:absolute;top:1300px;right:90px;font:800 44px/1.2 Heebo;color:#2563EB}
+#prog{position:absolute;left:0;top:0;height:6px;background:#2563EB;z-index:30}
+</style></head><body>
+<div class="stage grain on-light">
+<div class="ph" id="pO"><div class="tag" id="tagO">לפני</div><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>20:14</span><span class="bat"></span></div>
+ <div id="ovp"><div class="o-col">
+  <div class="o-hd"><b>*** מרפסת נכסים ***</b><small>ברוכים הבאים! · עודכן לאחרונה: 06/2010</small></div>
+  <div class="o-nav"><span>דף הבית</span>|<span>נכסים</span>|<span>אודות</span>|<span>מאמרים</span>|<span>צור קשר</span></div>
+  <table class="o-t"><tr><th>תמונה</th><th>סוג נכס</th><th>חדרים</th><th>קומה</th><th>פרטים</th></tr>
+   <tr><td class="im">[אין תמונה]</td><td>דירה</td><td>4</td><td>3</td><td>לפרטים התקשרו למשרד</td></tr>
+   <tr><td class="im">[אין תמונה]</td><td>דירת גן</td><td>5</td><td>0</td><td>לפרטים התקשרו למשרד</td></tr>
+   <tr><td class="im">[אין תמונה]</td><td>דירה</td><td>3</td><td>2</td><td>לפרטים התקשרו למשרד</td></tr>
+   <tr><td class="im">[אין תמונה]</td><td>פנטהאוז</td><td>5</td><td>8</td><td>לפרטים התקשרו למשרד</td></tr></table>
+  <div class="o-p">משרד מרפסת נכסים מתמחה בתיווך דירות למכירה ולהשכרה. אנו מזמינים אתכם ליצור קשר עם המשרד בשעות הפעילות לקבלת פרטים נוספים על הנכסים המוצגים באתר ועל נכסים נוספים שאינם מופיעים כאן.</div>
+  <div class="o-p"><b>מאמרים:</b> איך לבחור דירה? · מה חשוב לבדוק לפני שקונים? · טיפים למשכירים · שאלות נפוצות על תיווך · כל מה שצריך לדעת על משכנתא · לחצו כאן לקריאה</div><div class="o-p"><b>מאמרים:</b> איך לבחור דירה? · מה חשוב לבדוק לפני שקונים? · טיפים למשכירים · שאלות נפוצות על תיווך · כל מה שצריך לדעת על משכנתא · לחצו כאן לקריאה</div><div class="o-p"><b>מאמרים:</b> איך לבחור דירה? · מה חשוב לבדוק לפני שקונים? · טיפים למשכירים · שאלות נפוצות על תיווך · כל מה שצריך לדעת על משכנתא · לחצו כאן לקריאה</div><div class="o-p"><b>מאמרים:</b> איך לבחור דירה? · מה חשוב לבדוק לפני שקונים? · טיפים למשכירים · שאלות נפוצות על תיווך · כל מה שצריך לדעת על משכנתא · לחצו כאן לקריאה</div><div class="o-p"><b>מאמרים:</b> איך לבחור דירה? · מה חשוב לבדוק לפני שקונים? · טיפים למשכירים · שאלות נפוצות על תיווך · כל מה שצריך לדעת על משכנתא · לחצו כאן לקריאה</div><div class="o-p"><b>מאמרים:</b> איך לבחור דירה? · מה חשוב לבדוק לפני שקונים? · טיפים למשכירים · שאלות נפוצות על תיווך · כל מה שצריך לדעת על משכנתא · לחצו כאן לקריאה</div><div class="o-ft">טלפון: ראו בדף "צור קשר" · מבקר מספר: <span class="o-ct"><i>0</i><i>0</i><i>2</i><i>3</i><i>8</i><i>1</i></span></div>
+ </div></div>
+</div></div></div>
+<div class="ph" id="pN"><div class="tag" id="tagN">אחרי</div><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>20:14</span><span class="bat"></span></div>
+ <div class="view" id="nv">
+  <div class="m-nav"><div class="br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#F2C9B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-5 8 5v12"/><path d="M8 21v-5h8v5M7 12h10"/></svg></i><div><b>מרפסת</b><small>תיווך נדל״ן · גבעתיים</small></div></div><span class="bg"></span></div>
+  <div class="m-hero"><svg viewBox="0 0 346 190" preserveAspectRatio="xMidYMid slice">
+   <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C9A8"/><stop offset="1" stop-color="#F7E6D6"/></linearGradient></defs>
+   <rect width="346" height="190" fill="url(#sky)"/><circle cx="80" cy="60" r="34" fill="#F29A6B" opacity=".7"/>
+   <rect x="150" y="40" width="150" height="150" fill="#173B34"/>
+   <g fill="#F7E6D6" opacity=".9"><rect x="168" y="58" width="30" height="22" rx="3"/><rect x="210" y="58" width="30" height="22" rx="3"/><rect x="252" y="58" width="30" height="22" rx="3"/><rect x="168" y="100" width="30" height="22" rx="3"/><rect x="252" y="100" width="30" height="22" rx="3"/><rect x="168" y="142" width="30" height="22" rx="3"/><rect x="210" y="142" width="30" height="22" rx="3"/></g>
+   <g fill="#D9734E"><rect x="160" y="80" width="130" height="7" rx="3"/><rect x="160" y="122" width="130" height="7" rx="3"/><rect x="160" y="164" width="130" height="7" rx="3"/></g>
+   <rect x="206" y="98" width="38" height="26" rx="3" fill="#FFD9A0"/>
+   <rect x="40" y="110" width="90" height="80" fill="#2C564C"/><g fill="#F7E6D6" opacity=".85"><rect x="54" y="124" width="22" height="16" rx="2"/><rect x="92" y="124" width="22" height="16" rx="2"/><rect x="54" y="152" width="22" height="16" rx="2"/></g>
+  </svg></div>
+  <div class="m-h">דירות בגבעתיים.<br><em>צפייה בוואטסאפ.</em></div>
+  <div class="m-ch"><span class="on">למכירה</span><span>להשכרה</span><span><span dir="ltr">3–4</span> חד׳</span></div>
+  <div class="lst">
+   <div class="card"><svg viewBox="0 0 346 150" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="w1" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6EA"/><stop offset="1" stop-color="#D9CBB8"/></linearGradient><linearGradient id="lb" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="fl1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9B08E"/><stop offset="1" stop-color="#A88B66"/></linearGradient></defs><rect width="346" height="150" fill="url(#w1)"/><polygon points="190,18 310,18 200,150 40,150" fill="url(#lb)"/><rect x="190" y="18" width="120" height="96" rx="6" fill="#BFD9E8"/><path d="M250 18v96M190 66h120" stroke="#fff" stroke-width="5"/><rect x="0" y="118" width="346" height="32" fill="url(#fl1)"/><ellipse cx="94" cy="122" rx="70" ry="6" fill="#000" opacity=".18"/><rect x="34" y="70" width="120" height="50" rx="12" fill="#173B34"/><rect x="40" y="56" width="40" height="26" rx="8" fill="#2C564C"/><rect x="110" y="56" width="40" height="26" rx="8" fill="#2C564C"/><circle cx="300" cy="104" r="12" fill="#6E9A6A"/><rect x="296" y="112" width="8" height="10" fill="#B85A38"/></svg>
+    <div class="cx"><div><b>4 חדרים · מרפסת שמש</b><small>קומה 3 · מעלית · חניה</small></div><span class="pill">למכירה</span></div></div>
+   <div class="card"><svg viewBox="0 0 346 150" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="w2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3F8F4"/><stop offset="1" stop-color="#CBD9CF"/></linearGradient><linearGradient id="lb2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect width="346" height="150" fill="url(#w2)"/><polygon points="30,20 120,20 300,150 120,150" fill="url(#lb2)"/><g fill="#6E9A6A"><circle cx="330" cy="40" r="26"/><circle cx="312" cy="70" r="22"/></g><rect x="30" y="20" width="90" height="100" rx="6" fill="#C9E0EC"/><path d="M75 20v100" stroke="#fff" stroke-width="5"/><rect x="0" y="120" width="346" height="30" fill="#C2B59E"/><rect x="170" y="76" width="140" height="18" rx="4" fill="#B85A38"/><rect x="180" y="94" width="8" height="28" fill="#7A4A30"/><rect x="292" y="94" width="8" height="28" fill="#7A4A30"/><circle cx="215" cy="66" r="10" fill="#F2C9B8"/></svg>
+    <div class="cx"><div><b>דירת גן · 5 חדרים</b><small>גינה פרטית · ממ״ד</small></div><span class="pill">למכירה</span></div></div>
+<div class="card"><svg viewBox="0 0 346 150" preserveAspectRatio="xMidYMid slice"><rect width="346" height="150" fill="#F1E9E1"/><rect x="40" y="16" width="266" height="100" rx="6" fill="#CFE3EE"/><path d="M173 16v100M40 66h266" stroke="#fff" stroke-width="5"/><rect y="116" width="346" height="34" fill="#C8B59A"/><rect x="120" y="86" width="110" height="34" rx="10" fill="#D9734E"/><circle cx="60" cy="100" r="14" fill="#6E9A6A"/></svg><div class="cx"><div><b>3 חדרים · משופצת</b><small>קומה 2 · מזגנים</small></div><span class="pill">להשכרה</span></div></div>
+  </div>
+ </div>
+ <div id="mwa">{{WA}}<span>לתיאום צפייה בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+</div></div></div>
+<i class="fg" id="f1"></i><i class="fg" id="f2"></i><div class="ring" id="r1"></div><div class="ring" id="r2"></div><div class="ring" id="r3"></div>
+<div class="mk" id="k1" style="top:880px;left:30px"><i>1</i>קטן מדי לקריאה</div>
+<div class="mk" id="k2" style="top:1080px;left:30px"><i>2</i>אין תמונות</div>
+<div class="mk" id="k3" style="top:1280px;left:30px"><i>3</i>אין וואטסאפ</div>
+<div id="bub">היי, ראיתי את הדירה עם מרפסת השמש. אפשר לתאם צפייה?<small>20:15 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_L}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">סקיצה ראשונה בחינם</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">מתווכי נדל״ן:</span></span><span class="ln"><span>לקוח פותח את האתר</span></span><span class="ln"><span><em>ומגדיל עם האצבעות.</em></span></span></div>
+ <div class="H" id="h2" style="font-size:80px"><span class="ln"><span class="lt">אחרי:</span></span><span class="ln"><span>נכסים בתמונות.</span></span><span class="ln"><span><em>תיאום צפייה בוואטסאפ.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">רואים לפני שמשלמים:</span></span><span class="ln"><span>סקיצה ראשונה</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>שלחו <b>״נכס״</b> ל־</span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_L}}
+ <div class="e-chip">סקיצה ראשונה בחינם, בלי התחייבות</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״נכס״</em></span></span></div>
+ <div id="e0">+ שם המשרד בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר למשרד תיווך: <b>2,900 ₪,</b><br><b>מחיר קבוע.</b> רואים את הסקיצה<br>לפני שמשלמים.</div>
+ <div id="e4"><span>מותאם לטלפון</span><span>נגיש</span><span>5 סבבי תיקונים</span></div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/100, g=b=>b*B; const END=g(15); const T=END+3.4; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// rings in stage px (old phone centred at x=340..740, screen top ~883)
+const R=[[540,962,360,80],[688,1090,95,200],[560,1224,370,48]];
+R.forEach((r,i)=>{const e=$('r'+(i+1));e.style.left=r[0]-r[2]/2+'px';e.style.top=r[1]-r[3]/2+'px';e.style.width=r[2]+'px';e.style.height=r[3]+'px'});
+const RT=[-0.3,g(2.75),g(4)], DROP=g(6), DOLLY=g(8), TAP=g(10), BUB=g(10.5);
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(5.25),true,t); lines('h2',DROP+.1,g(11),false,t); lines('h3',g(11.5),END-0.3,false,t);
+ // OLD phone: centred; pinch-zoom wobble on the tiny desktop site
+ const zoomA=.374*(1+.6*eio(p(t,0,.45))*(1-eio(p(t,.55,.85))));
+ const ox=-(zoomA-.374)*600, oy=-(zoomA-.374)*260;
+ $('ovp').style.transform=`translate(${ox}px,${oy}px) scale(${zoomA})`;
+ const pin=p(t,0,.5), fo=1-p(t,.75,.95); const sp=40+110*eio(pin);
+ [['f1',-1],['f2',1]].forEach(([id,k])=>{$(id).style.left=(560+k*sp*.7)+'px';$(id).style.top=(1060-k*sp*.5)+'px';$(id).style.opacity=t<.95?fo:0;});
+ const ts=p(t,g(5.5),DROP);
+ const split=eio(p(t,DROP,DROP+.5)), dol=eio(p(t,DOLLY,DOLLY+g(1.25)));
+ const oX=340+ (620-340)*split + 520*dol, oS=1-.26*split, intro=1.16-.16*eo(p(t,0,g(2)));
+ $('pO').style.left=oX+'px'; $('pO').style.transform=`scale(${oS*intro}) rotate(${3*split}deg)`;
+ $('pO').style.filter=split>0?`grayscale(${split}) brightness(${1-.08*split})`:(ts>0?`saturate(${1-ts*.8})`:'');
+ $('pO').style.opacity=1-dol*.9;
+ $('tagO').style.opacity=cl(split*2)*(1-dol); $('tagN').style.opacity=cl(split*2)*(1-dol);
+ // NEW phone slides in from the left on the drop, then to centre and up
+ const nX=-450+(70+450)*eb(p(t,DROP,DROP+.32)) + (340-70)*dol, nS=(.96+.04*dol)*(1+.12*eio(p(t,DOLLY,DOLLY+g(1.25))));
+ $('pN').style.left=nX+'px'; $('pN').style.transform=`scale(${nS}) rotate(${-3*split*(1-dol)}deg)`; $('pN').style.top=(870-190*dol)+'px'; $('main').querySelector('.cp').style.opacity=1-dol;
+ $('pN').style.visibility=t<DROP?'hidden':'visible';
+ // scroll through listings during the dolly
+ $('nv').style.transform=`translateY(${-420*eio(p(t,DOLLY+.2,TAP-.35))}px)`;
+ // rings + markers
+ [1,2,3].forEach(i=>{const a=eb(p(t,RT[i-1],RT[i-1]+.3));const gone=p(t,g(5.5),DROP);
+  $('r'+i).style.opacity=cl(a*1.4)*(1-gone);$('r'+i).style.transform=`scale(${.7+.3*a})`;
+  $('k'+i).style.opacity=cl(a*1.4)*(1-gone);$('k'+i).style.transform=`translateY(${(1-a)*24}px) scale(${.9+.1*a})`;});
+ // tap + bubble
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('mwa').style.transform=`scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const b1=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=cl(b1*1.5); $('bub').style.top='1060px'; $('bub').style.transform=`translateY(${(1-b1)*30}px) scale(${.92+.08*b1})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
