@@ -1,0 +1,159 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL47 (12.12) PSYCHOLOGISTS, format 6 A או B, code שקט. NEW composition: TWO PHONES side by side in real 3D (rotateY toward each other) on a dark navy stage with two soft spotlights; A lights + steps forward on beat 2, B on beat 4, both on the drop (beat 6) with giant A/B letters; synced scroll; tap on A's WA button + bubble; light-on-dark end card with the A/B question. 96 bpm bossa nova. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#060B17}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(40% 30% at 28% 62%,rgba(63,149,246,.0),transparent 70%),#060B17;color:#fff}
+.spot{position:absolute;top:700px;width:640px;height:1100px;border-radius:50%;filter:blur(40px);background:radial-gradient(closest-side,rgba(63,149,246,.38),transparent);opacity:.25}
+#sA{left:510px}#sB{left:-70px}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.75);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 0 34px rgba(63,149,246,.5)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 96px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:54px;display:block;margin-bottom:10px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:752px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 0 40px rgba(63,149,246,.35)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900}.cp .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324}
+#dev{position:absolute;inset:0;perspective:1600px;z-index:5}
+.ph{position:absolute;width:374px;height:794px;top:850px;transform-origin:50% 0;transform-style:preserve-3d}
+#pA{left:586px}#pB{left:120px}
+.phone{position:absolute;inset:-13px;border-radius:60px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:13px;box-shadow:0 50px 80px -20px rgba(0,0,0,.8),0 0 0 2px #2b3550 inset}
+.scr{width:374px;height:794px;border-radius:48px;overflow:hidden;position:relative}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo}
+.sb .bat{width:25px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+.dim{position:absolute;inset:0;background:#060B17;z-index:22;pointer-events:none;border-radius:48px}
+.L{position:absolute;top:60px;z-index:30;width:120px;height:120px;border-radius:50%;display:grid;place-items:center;font:900 76px/1 Heebo;color:#fff;background:#2563EB;box-shadow:0 0 50px rgba(63,149,246,.8);direction:ltr}
+#lA{right:-56px}#lB{left:-56px}
+/* site A: light sage */
+.va{position:absolute;top:0;left:0;width:374px;background:#F4F1EA;color:#243028;font-family:Heebo}
+.sa .sb{background:#F4F1EA;color:#243028}.sa .scr{background:#F4F1EA}.sbB .scr{background:#1C2230}
+.nav{padding:64px 20px 12px;display:flex;justify-content:space-between;align-items:center}
+.br{display:flex;align-items:center;gap:10px}.br i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center}.br i svg{width:24px;height:24px}
+.br b{font:900 25px/1 Heebo;display:block}.br small{font:600 12px/1 Heebo;display:block;margin-top:5px}
+.bg{width:22px;height:14px;border-top:2.5px solid currentColor;border-bottom:2.5px solid currentColor;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid currentColor}
+.hero{margin:0 14px;height:200px;border-radius:24px;overflow:hidden;position:relative}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hh{font:900 32px/1.08 Heebo;padding:16px 20px 0}
+.pp{font:500 16px/1.45 Heebo;padding:8px 20px 0;color:inherit}
+.rows{padding:14px 14px 0;display:flex;flex-direction:column;gap:9px}
+.rows div{display:flex;justify-content:space-between;align-items:center;font:700 17px/1 Heebo;padding:15px 16px;border-radius:14px}
+.rows div small{font:600 13px/1 Heebo;opacity:1}
+.wa{position:absolute;left:14px;right:14px;bottom:18px;z-index:18;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#06301A;font:800 18px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9)}.wa svg{width:22px;height:22px}
+.rip{position:absolute;left:18%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:5px solid #3F95F6;opacity:0}
+.tap{position:absolute;left:18%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0}
+/* site B: dark ink + sand */
+.vb{position:absolute;top:0;left:0;width:374px;background:#1C2230;color:#F3EBDD;font-family:Heebo}
+.vb .hero{margin:0;border-radius:0;height:300px}.vb .hh{position:absolute;top:250px;right:0;left:0;text-align:center;font-size:38px}.vb .pp{padding-top:104px;text-align:center}
+.vb .rows{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.vb .rows div{flex-direction:column;gap:8px;font-size:15px;padding:16px 8px;text-align:center;border:1px solid #3A4458}
+.vb .nav{position:absolute;top:0;left:0;right:0;z-index:3}
+.sbB .sb{background:#1C2230;color:#F3EBDD}
+#bub{position:absolute;left:330px;width:330px;top:1120px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 27px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(0,0,0,.6);opacity:0;z-index:25}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#667}
+/* end */
+#end{position:absolute;inset:0;z-index:20;display:none;background:radial-gradient(60% 30% at 50% 75%,rgba(63,149,246,.25),transparent 70%),#060B17}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 34px rgba(63,149,246,.5)}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#DCE6F5}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#2563EB;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 70px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 48px/1.38 Heebo;color:#DCE6F5}#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1170px;right:90px;left:90px;display:flex;gap:24px;align-items:center;font:800 44px/1.2 Heebo;color:#fff}
+#e4 i{flex:none;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;font:900 60px/1 Heebo;font-style:normal;background:rgba(63,149,246,.18);border:2px solid #3F95F6;direction:ltr}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:30}
+</style></head><body>
+<div class="stage grain on-dark">
+<div class="spot" id="sA"></div><div class="spot" id="sB"></div>
+<div id="dev">
+ <div class="ph sa" id="pA"><div class="L" id="lA">A</div><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:30</span><span class="bat"></span></div>
+  <div class="va" id="vA">
+   <div class="nav"><div class="br"><i style="background:#6E8B74"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F1EA" stroke-width="2" stroke-linecap="round"><path d="M5 15c3-6 11-6 14 0M8 18h8"/><circle cx="12" cy="8" r="2.4"/></svg></i><div><b>שקט</b><small style="color:#6E8B74">פסיכולוגיה קלינית · נס ציונה</small></div></div><span class="bg" style="color:#243028"></span></div>
+   <div class="hero" style="background:#DDE5DB"><svg viewBox="0 0 346 200" preserveAspectRatio="xMidYMid slice"><rect width="346" height="200" fill="#DDE5DB"/><rect x="200" y="22" width="110" height="120" rx="55" fill="#F4F1EA"/><path d="M255 22v120M200 82h110" stroke="#DDE5DB" stroke-width="5"/><rect y="160" width="346" height="40" fill="#C9D3C5"/><path d="M50 160c0-40 20-58 56-58h40c30 0 44 18 44 58z" fill="#6E8B74"/><rect x="40" y="128" width="160" height="40" rx="16" fill="#58745E"/><path d="M300 160c-6-30 6-48 20-56M312 160c4-24 18-36 30-38" stroke="#58745E" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="292" y="150" width="34" height="14" rx="4" fill="#C08B5C"/></svg></div>
+   <div class="hh">מקום שקט<br><span style="color:#58745E">לדבר.</span></div>
+   <div class="pp">טיפול פרטני למבוגרים, בקליניקה או בזום.</div>
+   <div class="rows"><div style="background:#E8E4DA">טיפול פרטני<small>50 דק׳</small></div><div style="background:#E8E4DA">הדרכת הורים<small>פגישה ראשונה</small></div><div style="background:#E8E4DA">טיפול בזום<small>מכל מקום</small></div></div>
+  </div>
+  <div class="wa" id="waA">{{WA}}<span>לפנייה דיסקרטית בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+  <div class="dim" id="dA"></div>
+ </div></div></div>
+ <div class="ph sbB" id="pB"><div class="L" id="lB">B</div><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:30</span><span class="bat"></span></div>
+  <div class="vb" id="vB">
+   <div class="nav"><div class="br"><i style="background:#E8C9A0"><svg viewBox="0 0 24 24" fill="none" stroke="#1C2230" stroke-width="2" stroke-linecap="round"><path d="M16 4a8 8 0 100 16 6.5 6.5 0 010-16z"/></svg></i><div><b>שקט</b><small style="color:#E8C9A0">פסיכולוגיה קלינית · נס ציונה</small></div></div><span class="bg" style="color:#F3EBDD"></span></div>
+   <div class="hero" style="background:#252D3E"><svg viewBox="0 0 374 300" preserveAspectRatio="xMidYMid slice"><rect width="374" height="300" fill="#252D3E"/><circle cx="187" cy="150" r="56" fill="#E8C9A0"/><circle cx="212" cy="134" r="50" fill="#252D3E"/><g fill="#F3EBDD" opacity=".7"><circle cx="60" cy="40" r="2"/><circle cx="120" cy="70" r="1.6"/><circle cx="90" cy="110" r="2.2"/><circle cx="170" cy="30" r="1.6"/></g><path d="M0 230c60-30 130-30 190-6s130 20 184-6v82H0z" fill="#1C2230"/><path d="M0 214c70-20 150-14 210 2s120 8 164-4v14H0z" fill="#E8C9A0" opacity=".25"/></svg></div>
+   <div class="hh">שיחה ראשונה,<br><span style="color:#E8C9A0">בלי לחץ.</span></div>
+   <div class="pp">טיפול פרטני למבוגרים, בקליניקה או בזום.</div>
+   <div class="rows"><div style="background:#262E40">טיפול פרטני<small>50 דק׳</small></div><div style="background:#262E40">הדרכת הורים<small>פגישה ראשונה</small></div><div style="background:#262E40">טיפול בזום<small>מכל מקום</small></div></div>
+  </div>
+  <div class="wa" style="background:#E8C9A0;color:#1C2230;box-shadow:none">{{WA}}<span>לפנייה דיסקרטית בוואטסאפ</span></div>
+  <div class="dim" id="dB"></div>
+ </div></div></div>
+</div>
+<div id="bub">היי, אשמח לשמוע על טיפול פרטני. יש מקום בימי שלישי?<small>21:31 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">סקיצה ראשונה בחינם · 2,900 ₪ קבוע</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">פסיכולוגיות ופסיכולוגים:</span></span><span class="ln"><span>אותה קליניקה.</span></span><span class="ln"><span><em>שני אתרים.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">איזה מתאים לכם?</span></span><span class="ln"><span>כתבו בתגובות:</span></span><span class="ln"><span><em>A או B</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">ואם זו הקליניקה שלכם?</span></span><span class="ln"><span>סקיצה ראשונה</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>שלחו <b>״שקט״</b> ל־</span><span class="tel">058-7336636</span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">סקיצה ראשונה בחינם, בלי התחייבות</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״שקט״</em></span></span></div>
+ <div id="e0">בוואטסאפ, ונחזור אליכם:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר לקליניקה: <b>2,900 ₪, מחיר קבוע.</b><br>רואים את הסקיצה לפני שמשלמים.</div>
+ <div id="e4"><i>A</i><i>B</i><span>A או B? כתבו בתגובות</span></div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/96, g=b=>b*B; const END=g(15); const T=END+3.4; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const AON=g(2), BON=g(4), DROP=g(6), SCR=g(8), TAP=g(10), BUB=g(10.5);
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(5.6),true,t); lines('h2',DROP,g(11),false,t); lines('h3',g(11.5),END-0.3,false,t);
+ const intro=eo(p(t,0,g(1.5)));
+ // focus: 0..1 per phone
+ const a1=eb(p(t,AON,AON+.35)), a0=eio(p(t,BON,BON+.3)), b1=eb(p(t,BON,BON+.35)), both=eb(p(t,DROP,DROP+.4));
+ let fA=Math.min(1,a1*(1-a0*.75)+both*.75), fB=Math.min(1,b1+0*both);
+ if(t>=DROP){fA=.75+.25*both; fB=1-.25*both*0+(-.25+.25)*0; fB=.75+.25*both*(1-0)}
+ if(t>=TAP-0.6){const k=eio(p(t,TAP-.6,TAP-.2));fA=1;fB=1-.6*k;}
+ if(t<AON){fA=.5+.15*intro;fB=.5+.15*intro}
+ const sA=.84+.1*fA, sB=.84+.1*fB;
+ $('pA').style.transform=`translateY(${(1-intro)*120+(1-fA)*30}px) rotateY(${-18+8*fA}deg) scale(${sA})`;
+ $('pB').style.transform=`translateY(${(1-intro)*120+(1-fB)*30}px) rotateY(${18-8*fB}deg) scale(${sB})`;
+ $('dA').style.opacity=(1-fA)*.75; $('dB').style.opacity=(1-fB)*.75;
+ $('sA').style.opacity=.15+.75*fA; $('sB').style.opacity=.15+.75*fB;
+ $('lA').style.transform=`scale(${.6+.4*fA+.15*Math.sin(p(t,AON,AON+.3)*Math.PI)})`; $('lB').style.transform=`scale(${.6+.4*fB+.15*Math.sin(p(t,BON,BON+.3)*Math.PI)})`;
+ $('lA').style.filter=`brightness(${.45+.55*fA})`; $('lB').style.filter=`brightness(${.45+.55*fB})`;
+ // synced scroll
+ const sc=-100*eio(p(t,SCR,TAP-.7)); $('vA').style.transform=`translateY(${sc}px)`; $('vB').style.transform=`translateY(${sc}px)`;
+ // tap + bubble
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('waA').style.transform=`scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const bb=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=cl(bb*1.5); $('bub').style.transform=`translateY(${(1-bb)*30}px) scale(${.92+.08*bb})`;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
