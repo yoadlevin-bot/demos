@@ -58,3 +58,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | תנאי | labor-law lawyers (dismissals, hearings, wages) | חולון | off-white #F6F5F1 + petrol #10333F + mustard #E0A93B, document + scales hero | post-miluim3 | POST 12.12 |
 | מרפסת | real-estate agency (sale/rent, Givatayim) | גבעתיים | OLD: 2010 orange header, blue table, '[אין תמונה]'; NEW: white + deep green #173B34 + terracotta #D9734E, balcony-building hero, listing cards, sticky WA | reel46 | REEL 12.12 |
 | שקט | clinical psychologist (adults, parent guidance, Zoom) | נס ציונה | A: cream #F4F1EA + sage #6E8B74 + ink #243028, armchair+arched window; B: ink #1C2230 + sand #E8C9A0, moon hero full-bleed, 3 service tiles | reel47 | REEL2 12.12 |
+| זנב | vet clinic (open-now badge, WA booking) | הרצליה | sand #F6F0E6 + navy-ink #1E2B3A + apricot #F2A65A, dog-face + cat hero | post-vet | POST 13.12 |
+| יתרה | accountant for the self-employed (tax refunds, annual reports, opening a file) | ראשון לציון | ivory #FAF7F2 + deep green #0F4C45 + amber #E3A33B, document + bar-chart hero | reel48 | REEL 13.12 |
+| צמצם | wedding & event photographer | מודיעין | OLD: 2011 grey Georgia header, loading spinners, long form; NEW: charcoal #17181B + cream #F3EEE6 + amber #E0A458, assets/gen photos + couple silhouette hero | reel49 | REEL2 13.12 |

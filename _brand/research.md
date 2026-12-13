@@ -25,3 +25,11 @@ Sources: Meta Ad Library (Israel, active, "בניית אתרים", ~330 results,
 - Either/or questions get the most comments; weekly recurring series build return viewers. → today: A/B dentists reel; idea for the week: 'A או B?' as a weekly series with next-day reveal. (yourdigitalpeople.com/?p=2661)
 - Israeli competitors sell fixed price lists (e.g. basic site ₪2,000, custom ₪4,800, landing ₪1,000–2,500) with 'עיצוב ייחודי' and no preview. Nobody shows the client's own draft before paying → our 'רואים לפני שמשלמים' is the gap. (b144 listing)
 - DIY AI page builders target small businesses (Morning: AI business page, pay to go live). → idea: reel 'אתר AI ב־24 ₪ לחודש מול אתר שנבנה לכם' (no competitor name, facts only) — propose to Yoad first.
+
+## 2026-12-13 (Sunday, Meta Ad Library IL "בניית אתרים" / "דף נחיתה" sorted by impressions + 3 web pages, ~15 min)
+- Monthly-subscription offers dominate the big spenders: NeedYou 299/499 ₪ per month (+landing page), B144 Facebook packages from 1,197 ₪/month for 3 months, וויקס לי 495 ₪/month. → our one-time fixed price + see-before-you-pay stays the contrast (don't claim "no monthly costs" before Yoad confirms hosting/domain).
+- Zap Group's long-running ad: "before calling a professional, a customer searches, checks reviews, compares — and now asks ChatGPT". → today's accountants reel turns that journey into a timestamp story; later idea: a reel about how clients compare 2 sites before writing (no AI promises).
+- Story ads with timestamps (יוסי לוי: "09:30 … 10:15 … 16:00") read like a mini-film. → USED today: reel48 split-flap clock 20:14→20:17.
+- Comment-bait ("תגיבו 'סקיל'") and AI-course ads are everywhere; site builders (smoove, QwikPage) push DIY landing pages "in minutes". → keep showing a finished, personal site; nobody shows the client's own sketch first.
+- Reels craft (opus.pro Dec 2026, fluxnote Apr 2026, mean.ceo Dec 2026; vendor rules of thumb): strongest word in the first second, a visual + text hook together, sound-off captions, reply to comments fast; Meta weighs watch time, replays, shares, saves, profile taps. Nothing new vs our rules.
+- Idea for the week: "השוואה" reel: two sites of competitors side by side as a client sees them in the evening (fictional), then the client picks the one with the clear WA button.
