@@ -1,0 +1,83 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST (13.12) VETS, code 'פתוח'. NEW "magnifier" layout: straight phone on the LEFT (cropped by design), a glass lens on the right magnifies the site's live "open now" badge, thin connector, 3 chips, CTA band. Concept זנב (vet clinic, Herzliya). */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(42% 34% at 26% 70%,rgba(63,149,246,.30),transparent 70%),radial-gradient(50% 28% at 100% 0%,rgba(37,99,235,.20),transparent 70%),#060B17;color:#fff}
+#floor{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:7}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6);color:#E6F0FF;font:700 32px/1 Heebo;padding:15px 28px;border-radius:99px}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.h1{position:absolute;top:160px;right:90px;left:80px;font:900 122px/1.0 Heebo;letter-spacing:-.03em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+.h1 .lt{font:800 48px/1 Heebo;display:block;margin-bottom:18px;color:#fff;letter-spacing:-.01em}
+.sub{position:absolute;top:478px;right:90px;left:90px;font:600 40px/1.25 Heebo;color:rgba(255,255,255,.86)}
+/* phone */
+#ph{position:absolute;left:70px;top:585px;width:410px;height:500px;transform:scale(1.18);transform-origin:0 0;z-index:5;filter:drop-shadow(0 46px 56px rgba(0,0,0,.65)) drop-shadow(0 0 60px rgba(63,149,246,.28))}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:60px 60px 0 0;height:425px}
+.phone{width:410px;height:834px;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:384px;height:808px;border-radius:48px;overflow:hidden;position:relative;background:#F6F0E6}
+.notch{position:absolute;top:18px;left:50%;margin-left:-50px;width:100px;height:29px;border-radius:16px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:58px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 34px 0;direction:ltr;font:700 18px/1 Heebo;color:#1E2B3A;background:#F6F0E6}
+.sb .bat{width:27px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:384px;color:#1E2B3A;background:#F6F0E6}
+.c-nav{padding:68px 22px 10px;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:42px;height:42px;border-radius:50%;background:#1E2B3A;display:grid;place-items:center}.c-brand i svg{width:26px;height:26px}
+.c-brand b{font:900 28px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#B5652A;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.5px solid currentColor;border-bottom:2.5px solid currentColor;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid currentColor}
+.open{margin:4px 22px 0;display:inline-flex;align-items:center;gap:9px;background:#fff;border:1.5px solid #E3D8C6;border-radius:99px;padding:9px 14px;font:800 16px/1 Heebo;color:#1E2B3A}
+.open i{width:10px;height:10px;border-radius:50%;background:#1FA463;box-shadow:0 0 0 4px rgba(31,164,99,.18)}
+.open span{font-weight:600;color:#5A6472}
+.hero{margin:12px 14px 0;height:170px;border-radius:22px;overflow:hidden;position:relative;background:#F2A65A}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-h{font:900 30px/1.08 Heebo;padding:12px 22px 0}.c-h em{font-style:normal;color:#B5652A}
+.c-wa{margin:10px 22px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:15px;border-radius:14px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+/* lens */
+.ring{position:absolute;left:246px;top:744px;width:276px;height:56px;border:3px solid #3F95F6;border-radius:99px;z-index:6;box-shadow:0 0 22px rgba(63,149,246,.8)}
+.conn{position:absolute;z-index:6;left:522px;top:771px;width:53px;height:3px;background:linear-gradient(90deg,#3F95F6,rgba(63,149,246,.4))}
+.lens{position:absolute;left:575px;right:90px;top:630px;height:300px;border-radius:40px;z-index:6;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);box-shadow:0 30px 60px -20px rgba(0,0,0,.6),0 0 50px rgba(63,149,246,.22);display:flex;flex-direction:column;justify-content:center;padding:0 22px}
+.lens .bd{display:inline-flex;align-items:center;gap:16px;background:#fff;border-radius:99px;padding:17px 22px;font:900 30px/1 Heebo;color:#1E2B3A;align-self:flex-start;white-space:nowrap}
+.lens .bd i{width:20px;height:20px;border-radius:50%;background:#1FA463;box-shadow:0 0 0 8px rgba(31,164,99,.2)}
+.lens .bd span{font-weight:600;color:#5A6472}
+.lens p{margin:20px 4px 0;font:600 31px/1.3 Heebo;color:rgba(255,255,255,.9)}
+.chips{position:absolute;right:90px;top:966px;display:flex;flex-direction:column;gap:18px;z-index:5;align-items:flex-start}
+.chips span{display:inline-flex;align-items:center;gap:16px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.16);font:700 36px/1 Heebo;padding:18px 28px;border-radius:99px;white-space:nowrap}
+.chips span i{width:36px;height:36px;border-radius:50%;background:#2563EB;display:grid;place-items:center;box-shadow:0 0 16px rgba(63,149,246,.7)}.chips span i svg{width:21px;height:21px}
+.band{position:absolute;left:60px;right:60px;top:1100px;height:126px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:7;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 34px/1.15 Heebo}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}
+.band .tel{font:900 64px/1 Heebo;direction:ltr;white-space:nowrap}
+.lgmask{position:absolute;right:60px;bottom:30px;width:330px;height:100px;background:radial-gradient(closest-side,#060B17 60%,transparent);z-index:6}
+.fict{position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.fade{position:absolute;left:40px;top:1010px;width:560px;height:90px;background:linear-gradient(180deg,rgba(6,11,23,0),#060B17 80%);z-index:6}
+</style></head><body>
+<section class="slide grain on-dark">
+<svg id="floor" viewBox="0 0 1080 1350"></svg>
+<div class="lgmask"></div>{{LOGO_D}}
+<div class="eb">לבעלי מרפאות וטרינריות</div>
+<div class="h1"><span class="lt">השאלה שחוזרת כל יום בטלפון:</span>״אתם פתוחים<br><em>עכשיו?״</em></div>
+<div class="sub">באתר שלכם רואים את זה מיד, בלי להתקשר.</div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>12:30</span><span class="bat"></span></div>
+<div class="view">
+  <div class="c-nav"><div class="c-brand"><i><svg viewBox="0 0 24 24" fill="#F2A65A"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><circle cx="6.4" cy="10" r="1.9"/><circle cx="9.8" cy="6.6" r="1.9"/><circle cx="14.2" cy="6.6" r="1.9"/><circle cx="17.6" cy="10" r="1.9"/></svg></i><div><b>זנב</b><small>מרפאה וטרינרית · הרצליה</small></div></div><span class="bg"></span></div>
+  <div class="open"><i></i>פתוח עכשיו<span>· עד 20:00</span></div>
+  <div class="c-wa">{{WA}}<span>קביעת תור בוואטסאפ</span></div>
+  <div class="hero"><svg viewBox="0 0 356 150" preserveAspectRatio="xMidYMid slice">
+   <rect width="356" height="150" fill="#F2A65A"/><circle cx="300" cy="10" r="90" fill="#F6C48E" opacity=".7"/>
+   <rect y="122" width="356" height="28" fill="#E08E3F"/>
+   <g transform="translate(96 84)"><ellipse cx="-30" cy="-2" rx="13" ry="30" fill="#14202D" transform="rotate(14 -30 -2)"/><ellipse cx="30" cy="-2" rx="13" ry="30" fill="#14202D" transform="rotate(-14 30 -2)"/><ellipse cx="0" cy="0" rx="30" ry="32" fill="#1E2B3A"/><ellipse cx="0" cy="18" rx="17" ry="13" fill="#F6F0E6"/><ellipse cx="0" cy="11" rx="7" ry="5" fill="#14202D"/><circle cx="-11" cy="-6" r="4" fill="#F6F0E6"/><circle cx="11" cy="-6" r="4" fill="#F6F0E6"/><path d="M-6 24q6 5 12 0" stroke="#14202D" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+   <g fill="#F6F0E6"><path d="M206 122c-2-22 6-38 22-42l4-16 9 14 9-14 4 16c14 6 20 20 18 42z"/><circle cx="231" cy="96" r="2.6" fill="#1E2B3A"/><circle cx="249" cy="96" r="2.6" fill="#1E2B3A"/><path d="M262 118c18 2 30-6 32-24" fill="none" stroke="#F6F0E6" stroke-width="8" stroke-linecap="round"/></g>
+  </svg></div>
+  </div>
+</div></div></div></div>
+
+<div class="ring"></div><div class="conn"></div>
+<div class="lens"><div class="bd"><i></i>פתוח עכשיו<span>· עד 20:00</span></div><p>רואים מתי אתם פתוחים וקובעים תור בוואטסאפ, בלי להפריע באמצע טיפול.</p></div>
+<div class="chips"><span><i>{{CKB}}</i>2,900 ₪, מחיר קבוע</span></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>״פתוח״</b><br>לסקיצה ראשונה בחינם:</span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section>
+<script>
+(function(){const s=document.getElementById('floor'),hy=960,cx=290;let g='<defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3F95F6" stop-opacity="0"/><stop offset=".25" stop-color="#3F95F6" stop-opacity=".7"/><stop offset="1" stop-color="#3F95F6" stop-opacity=".85"/></linearGradient></defs><g stroke="url(#fg)" stroke-width="2" opacity=".72">';
+for(let i=-16;i<=16;i++){g+=`<line x1="${cx+i*14}" y1="${hy}" x2="${cx+i*240}" y2="1350"/>`}
+for(let k=1;k<11;k++){const y=hy+Math.pow(k/10,2.1)*390;g+=`<line x1="0" y1="${y.toFixed(1)}" x2="1080" y2="${y.toFixed(1)}"/>`}
+g+='</g><ellipse cx="'+cx+'" cy="'+hy+'" rx="560" ry="60" fill="#3F95F6" opacity=".22" filter="blur(30px)"/>';s.innerHTML=g})();
+</script></body></html>
