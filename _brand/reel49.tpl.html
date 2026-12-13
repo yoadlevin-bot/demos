@@ -1,0 +1,193 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL49 (13.12) PHOTOGRAPHERS, format 8 "the mistake that costs clients", code גלריה.
+   NEW composition: DARKROOM stage (near-black with a warm-neutral vignette + film-strip perforations on both edges, no grid),
+   ONE centred phone; the CAMERA dives (macro zoom) into 3 mistakes on an old site, ringed + numbered caption chip;
+   tension stop, then a DEVELOP wipe (the new site 'develops' from top to bottom like a print) on the drop; gallery scroll, WA tap + client bubble.
+   87 bpm tension → 174 liquid drum & bass. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#07080B}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(55% 40% at 50% 62%,#1A1C22 0%,#0B0C10 60%,#050608 100%);color:#fff}
+.film{position:absolute;top:0;bottom:0;width:46px;background:repeating-linear-gradient(180deg,transparent 0 22px,rgba(255,255,255,.10) 22px 48px,transparent 48px 70px);opacity:.9;z-index:1}
+.film.l{left:18px}.film.r{right:18px}
+.film:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.0),rgba(0,0,0,0))}
+.glow{position:absolute;left:190px;top:820px;width:700px;height:800px;border-radius:50%;filter:blur(60px);background:radial-gradient(closest-side,rgba(63,149,246,.28),transparent);z-index:1}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:12}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:12;font:600 26px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:12;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 0 34px rgba(63,149,246,.5)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:12;height:300px}
+.H{position:absolute;top:0;right:0;font:900 88px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:52px;display:block;margin-bottom:10px;color:#C9D8EE}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:712px;right:90px;z-index:12;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 0 40px rgba(63,149,246,.3)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900}.cp .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324!important;display:inline-block}
+/* caption chip for mistakes */
+#cap{position:absolute;left:50%;top:812px;z-index:12;transform:translateX(-50%);display:flex;align-items:center;gap:18px;background:rgba(11,19,36,.92);border:2px solid #3F95F6;border-radius:99px;padding:14px 30px 14px 22px;font:800 40px/1 Heebo;white-space:nowrap;box-shadow:0 0 40px rgba(63,149,246,.4);opacity:0}
+#cap i{width:58px;height:58px;border-radius:50%;background:#2563EB;display:grid;place-items:center;font:900 32px/1 Heebo;font-style:normal;direction:ltr}
+/* camera + phone */
+#cam{position:absolute;inset:0;z-index:5}
+#win{position:absolute;inset:0;z-index:5;clip-path:inset(796px 0 380px 0 round 0)}
+#main{position:relative;z-index:12}
+#ph{position:absolute;left:340px;top:812px;width:400px;height:820px;transform-origin:50% 0}
+.phone{position:absolute;inset:0;border-radius:60px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:13px;box-shadow:0 60px 90px -20px rgba(0,0,0,.85),0 0 0 2px #2b3550 inset,0 0 80px rgba(63,149,246,.18)}
+.scr{width:374px;height:794px;border-radius:48px;overflow:hidden;position:relative;background:#fff}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo}
+.sb .bat{width:25px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+/* OLD site */
+#old{position:absolute;inset:0;background:#EDEDED;color:#333;font-family:Arial,sans-serif}
+#old .sb{background:#9A9A9A;color:#fff}
+.o-head{margin-top:54px;background:linear-gradient(#A8A8A8,#8C8C8C);padding:12px 14px;color:#fff;font:bold 19px/1.2 Georgia,serif;text-align:center;border-bottom:3px solid #6E6E6E}
+.o-head small{display:block;font:11px/1.3 Arial;color:#EEE}
+.o-nav{display:flex;justify-content:center;gap:10px;font:11px/1 Arial;color:#0645AD;text-decoration:underline;padding:7px 0;background:#F6F6F6;border-bottom:1px solid #CCC}
+.o-t{font:bold 15px/1.2 Georgia,serif;padding:10px 14px 4px;color:#444}
+.o-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:4px 12px}
+.o-grid div{aspect-ratio:1;background:#D2D2D2;border:1px solid #BDBDBD;display:grid;place-items:center}
+.spin{width:22px;height:22px;border-radius:50%;border:3px solid #BBB;border-top-color:#777}
+.o-p{font:10.5px/1.45 Arial;padding:8px 14px;color:#555}
+.o-form{margin:4px 12px;padding:8px;border:1px solid #BBB;background:#F8F8F8;font:10px/1.3 Arial;color:#666}
+.o-form b{display:block;font:bold 12px/1.3 Arial;color:#333;margin-bottom:5px}
+.o-form span{display:block;height:15px;border:1px solid #BBB;background:#fff;margin:3px 0}
+.o-form em{display:inline-block;font-style:normal;background:#C8C8C8;border:1px solid #999;padding:3px 10px;margin-top:5px;color:#333}
+.o-foot{font:9px/1.4 Arial;color:#888;text-align:center;padding:10px}
+.ring{position:absolute;border:4px solid #3F95F6;border-radius:16px;box-shadow:0 0 18px rgba(63,149,246,.9),inset 0 0 12px rgba(63,149,246,.4);opacity:0;z-index:15}
+.xb{position:absolute;width:30px;height:30px;border-radius:50%;background:#0B1324;border:2px solid #3F95F6;color:#9CC3FF;font:900 18px/26px Heebo;text-align:center;z-index:16;opacity:0}
+/* NEW site */
+#neu{position:absolute;inset:0;background:#F3EEE6;color:#17181B;font-family:Heebo}
+#neu .sb{background:#17181B;color:#F3EEE6}
+.n-in{position:absolute;top:0;left:0;width:374px}
+.n-nav{position:absolute;top:54px;left:0;right:0;z-index:4;padding:12px 18px;display:flex;justify-content:space-between;align-items:center;color:#F3EEE6;background:linear-gradient(rgba(23,24,27,.75),transparent)}
+.n-nav b{font:900 24px/1 Heebo;letter-spacing:.02em}.n-nav small{display:block;font:600 11px/1 Heebo;color:#E0A458;margin-top:4px}
+.n-hero{height:430px;background:url(assets/gen/ph-hero.jpg) center/cover;position:relative}
+.n-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,24,27,.55),transparent 35%,transparent 55%,rgba(23,24,27,.85))}
+.n-hh{position:absolute;bottom:22px;right:18px;left:18px;z-index:2;color:#fff;font:900 34px/1.05 Heebo}.n-hh em{font-style:normal;color:#E0A458}
+.n-date{margin:14px 14px 0;padding:14px 16px;border-radius:16px;background:#17181B;color:#F3EEE6;display:flex;justify-content:space-between;align-items:center;font:800 17px/1 Heebo}
+.n-date span{font:600 13px/1 Heebo;color:#E0A458}
+.n-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:12px 14px}
+.n-gal div{border-radius:12px;background-size:cover;background-position:center;height:150px}
+.n-gal div.t{grid-row:span 2;height:306px}
+.n-pk{display:flex;gap:6px;padding:0 14px}.n-pk div{flex:1;border:1.5px solid #D9CFBF;border-radius:12px;padding:10px 6px;text-align:center;font:800 14px/1.2 Heebo;background:#fff}.n-pk small{display:block;font:600 11px/1.2 Heebo;color:#8A7A62;margin-top:3px}
+.wa{position:absolute;left:14px;right:14px;bottom:18px;z-index:18;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#06301A;font:800 18px/1 Heebo;padding:17px;border-radius:14px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9)}.wa svg{width:22px;height:22px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:5px solid #3F95F6;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0}
+#dev{position:absolute;left:0;right:0;height:60px;background:linear-gradient(180deg,rgba(224,164,88,0),rgba(224,164,88,.55),rgba(255,255,255,.0));z-index:17;opacity:0;mix-blend-mode:screen}
+#bub{position:absolute;right:70px;width:400px;top:1280px;background:#D9FDD3;border-radius:22px 22px 6px 22px;padding:18px 22px 38px;font:600 28px/1.32 Heebo;color:#111;box-shadow:0 24px 40px -16px rgba(0,0,0,.7);opacity:0;z-index:13}
+#bub:before{content:"וואטסאפ · צמצם";display:block;font:800 20px/1 Heebo;color:#128C4A;margin-bottom:10px}
+#bub small{position:absolute;left:16px;bottom:11px;font:600 18px/1 Heebo;direction:ltr;color:#667}
+/* end */
+#end{position:absolute;inset:0;z-index:20;display:none;background:radial-gradient(60% 30% at 50% 72%,rgba(63,149,246,.25),transparent 70%),#07080B}
+#end .logo{top:236px;right:90px;bottom:auto}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 34px rgba(63,149,246,.5)}
+.e-h{position:absolute;top:520px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:680px;right:90px;font:600 46px/1.2 Heebo;color:#DCE6F5}
+#e1{position:absolute;top:772px;right:90px;left:90px;padding:40px;border-radius:34px;background:#2563EB;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 70px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:1030px;right:90px;left:90px;font:500 46px/1.38 Heebo;color:#DCE6F5}#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1250px;right:90px;left:90px;display:flex;flex-direction:column;gap:18px}
+#e4 span{display:inline-flex;align-items:center;gap:16px;font:700 38px/1 Heebo;color:#fff}#e4 span i{width:40px;height:40px;border-radius:50%;background:#2563EB;display:grid;place-items:center;box-shadow:0 0 16px rgba(63,149,246,.7)}#e4 span i svg{width:24px;height:24px}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:30}
+</style></head><body>
+<div class="stage grain on-dark">
+<div class="film l"></div><div class="film r"></div><div class="glow"></div>
+<div id="win"><div id="cam"><div id="ph"><div class="phone"><div class="scr"><div class="notch"></div>
+ <div id="old"><div class="sb"><span>20:30</span><span class="bat"></span></div>
+  <div class="o-head">צמצם - צילום אירועים<small>ברוכים הבאים לאתר הרשמי שלנו!!!</small></div>
+  <div class="o-nav"><span>ראשי</span><span>גלריה</span><span>אודות</span><span>צור קשר</span></div>
+  <div class="o-t">הגלריה שלנו</div>
+  <div class="o-grid" id="og"><div><i class="spin"></i></div><div><i class="spin"></i></div><div><i class="spin"></i></div><div><i class="spin"></i></div><div><i class="spin"></i></div><div><i class="spin"></i></div></div>
+  <div class="o-p" id="op">אנו מתמחים בצילום אירועים, חתונות, בר/בת מצווה, בריתות ועוד. אנו מאמינים שכל רגע הוא חשוב ולכן אנו מגיעים עם ציוד מתקדם ביותר ומחויבים לשירות אישי ומקצועי. לפרטים נוספים, מחירים וזמינות תאריכים אנא צרו איתנו קשר באמצעות הטופס או התקשרו בשעות הפעילות.</div>
+  <div class="o-form" id="of"><b>טופס יצירת קשר</b>שם מלא:<span></span>טלפון:<span></span>תאריך האירוע:<span></span>סוג האירוע:<span></span>הודעה:<span style="height:30px"></span><em>שלח</em></div>
+  <div class="o-foot">כל הזכויות שמורות © 2011</div>
+  <div class="ring" id="k1" style="left:8px;top:150px;width:358px;height:260px"></div><div class="xb" id="x1" style="left:16px;top:140px">✕</div>
+  <div class="ring" id="k2" style="left:6px;top:500px;width:362px;height:196px"></div><div class="xb" id="x2" style="left:14px;top:490px">✕</div>
+  <div class="ring" id="k3" style="left:6px;top:416px;width:362px;height:84px"></div><div class="xb" id="x3" style="left:14px;top:406px">✕</div>
+ </div>
+ <div id="neu"><div class="n-in" id="ni">
+  <div class="sb"><span>20:30</span><span class="bat"></span></div>
+  <div class="n-nav"><div><b>צמצם</b><small>צילום חתונות ואירועים · מודיעין</small></div><span style="width:22px;height:14px;border-top:2.5px solid #F3EEE6;border-bottom:2.5px solid #F3EEE6"></span></div>
+  <div class="n-hero"><svg style="position:absolute;inset:0;width:100%;height:100%;z-index:1" viewBox="0 0 374 430" preserveAspectRatio="xMidYMid slice"><g fill="#1E1A17" opacity=".92"><circle cx="232" cy="214" r="13"/><path d="M220 230h24l6 60-4 60h-10l-4-50-4 50h-10l-4-60z"/><circle cx="262" cy="210" r="12"/><path d="M252 226c8-2 16-2 20 0l4 30 22 96h-70l20-96z"/><path d="M244 236l12 6" stroke="#1E1A17" stroke-width="6" stroke-linecap="round"/></g></svg><div class="n-hh">הרגעים שלכם,<br><em>כמו שהם.</em></div></div>
+  <div class="n-date">בודקים תאריך פנוי?<span>תשובה בוואטסאפ</span></div>
+  <div class="n-gal"><div class="t" style="background-image:url(assets/gen/ph-night.jpg)"></div><div style="background-image:url(assets/gen/ph-sea.jpg)"></div><div style="background-image:url(assets/gen/ph-hero.jpg);background-position:20% 60%"></div></div>
+  <div class="n-pk"><div>חתונה<small>יום מלא</small></div><div>בר/בת מצווה<small>אירוע + סטודיו</small></div><div>משפחה<small>בחוץ</small></div></div>
+ </div>
+ <div class="wa" id="wa">{{WA}}<span>בדיקת תאריך בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+ </div>
+ <div id="dev"></div>
+</div></div></div></div></div>
+<div id="bub">היי! אנחנו מתחתנים במודיעין. אתם פנויים ב-14 במאי?<small>20:31 ✓✓</small></div>
+<div id="cap"><i id="capn">1</i><span id="capt">הגלריה עוד נטענת</span></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">סקיצה ראשונה בחינם · 2,900 ₪ קבוע</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">צלמות וצלמים:</span></span><span class="ln"><span>הגלריה עוד נטענת.</span></span><span class="ln"><span><em>הזוג כבר יצא.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">ועוד 2 טעויות</span></span><span class="ln"><span>שחוזרות</span></span><span class="ln"><span><em>באתרי צילום.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">התיקון:</span></span><span class="ln"><span>הגלריה במסך הראשון.</span></span><span class="ln"><span><em>תאריך? בוואטסאפ.</em></span></span></div>
+ <div class="H" id="h4"><span class="ln"><span class="lt">ואם זה האתר שלכם?</span></span><span class="ln"><span>סקיצה ראשונה</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>שלחו <b>״גלריה״</b> ל־<span class="tel">058-7336636</span></span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">סקיצה ראשונה בחינם, בלי התחייבות</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״גלריה״</em></span></span></div>
+ <div id="e0">בוואטסאפ, ונחזור אליכם:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר לצלמות ולצלמים: <b>2,900 ₪, מחיר קבוע.</b><br>רואים את הסקיצה לפני שמשלמים.</div>
+ <div id="e4"><span><i>{{CKB}}</i>גלריה שנפתחת מהר בטלפון</span><span><i>{{CKB}}</i>כפתור וואטסאפ בכל מסך</span><span><i>{{CKB}}</i>5 סבבי תיקונים</span></div>
+</div>
+<div id="prog"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/87, g=b=>b*B; const END=g(16); const T=END+3.4; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const M1=g(.15), M2=g(3), M3=g(5), STOP=g(7.5), DROP=g(8), SCR=g(10), TAP=g(12), BUB=g(12.5);
+// focus points (stage coords) of each mistake: phone left 340 + 13 + x, top 900 + 13 + y
+const Fp=(px,py)=>({x:540+(13+px-200)*.88,y:812+(13+py)*.88}); const F=[Fp(187,280),Fp(187,598),Fp(187,458)];
+const CAP=['הגלריה עוד נטענת','רק טופס, בלי וואטסאפ','טקסט קטן, בלי מחיר ותאריך'];
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,M2-0.12,true,t); lines('h2',M2,DROP-0.12,false,t); lines('h3',DROP,g(13.5)-0.12,false,t); lines('h4',g(13.5),END-0.2,false,t);
+ // camera: zoom to mistake k between Mk and next; pull back at STOP
+ let z=0, fx=540, fy=1310; const zs=[[M1,F[0]],[M2,F[1]],[M3,F[2]]];
+ let k=-1; zs.forEach(([s],i)=>{if(t>=s)k=i});
+ if(k>=0 && t<STOP){const s=zs[k][0]; const a=eio(p(t,s,s+.35)); const prev=k>0?zs[k-1][1]:null; const f=zs[k][1];
+  if(prev){fx=prev.x+(f.x-prev.x)*a; fy=prev.y+(f.y-prev.y)*a; z=1;} else {fx=f.x; fy=f.y; z=a;}}
+ const back=eio(p(t,STOP,DROP+.15)); if(t>=STOP){const f=F[2]; fx=f.x; fy=f.y; z=1-back;}
+ const S=1+1.0*z; const cx=540, cy=1190;
+ $('cam').style.transformOrigin=`${fx}px ${fy}px`;
+ $('cam').style.transform=`translate(${(cx-fx)*z}px,${(cy-fy)*z}px) scale(${S})`;
+ // spinners rotate
+ document.querySelectorAll('.spin').forEach((s,i)=>s.style.transform=`rotate(${t*360*1.4+i*40}deg)`);
+ // rings & badges
+ [M1,M2,M3].forEach((s,i)=>{const a=eb(p(t,s+.25,s+.5)); const on=t>=s+.25&&t<DROP; $('k'+(i+1)).style.opacity=on?cl(a):0; $('k'+(i+1)).style.transform=`scale(${1.15-.15*a})`; $('x'+(i+1)).style.opacity=on?cl(a):0; $('x'+(i+1)).style.transform=`scale(${a})`});
+ // caption chip
+ if(k>=0&&t<STOP){$('capn').textContent=k+1;$('capt').textContent=CAP[k];const s=zs[k][0];const a=eb(p(t,Math.max(s+.2,.55),Math.max(s+.5,.85)));$('cap').style.opacity=cl(a);$('cap').style.transform=`translateX(-50%) scale(${.85+.15*a})`}else{$('cap').style.opacity=(t>=STOP&&t<STOP+.2)?1-p(t,STOP,STOP+.2):0}
+ // develop wipe on the drop
+ const d=p(t,DROP,DROP+.8); const dv=eio(d); $('neu').style.clipPath=`inset(0 0 ${100-dv*100}% 0)`; $('neu').style.filter=`sepia(${(1-eio(p(t,DROP+.3,DROP+1.3)))}) brightness(${.75+.25*dv})`;
+ $('dev').style.opacity=d>0&&d<1?1:0; $('dev').style.top=(dv*794-30)+'px';
+ $('ph').style.transform=`scale(${.88*(1+.03*Math.sin(p(t,DROP,DROP+.3)*Math.PI))})`;
+ // gallery scroll
+ const sc=-eio(p(t,SCR,TAP-.6))*300; $('ni').style.transform=`translateY(${sc}px)`;
+ // tap
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('wa').style.transform=`scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const bb=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=cl(bb*1.5); $('bub').style.transform=`translateY(${(1-bb)*40}px) scale(${.9+.1*bb})`;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
