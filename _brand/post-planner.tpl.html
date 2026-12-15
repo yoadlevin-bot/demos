@@ -1,0 +1,79 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST (15.12) PRIVATE TUTORS, code 'מחברת'. NEW "planner" layout: glass weekly planner across the slide, one glowing slot (trial lesson) connected by a line to the WA button of a phone that rises out of the planner. Concept מילה (English tutor, Petah Tikva). */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(46% 30% at 30% 78%,rgba(63,149,246,.30),transparent 70%),radial-gradient(50% 28% at 100% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:9}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6);color:#E6F0FF;font:700 32px/1 Heebo;padding:15px 28px;border-radius:99px}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.h1{position:absolute;top:168px;right:90px;left:80px;font:900 118px/1.0 Heebo;letter-spacing:-.03em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+.sub{position:absolute;top:430px;right:90px;left:90px;font:600 40px/1.25 Heebo;color:rgba(255,255,255,.86)}
+/* planner */
+.plan{position:absolute;right:60px;left:60px;top:560px;height:470px;border-radius:34px;background:rgba(255,255,255,.045);border:1.5px solid rgba(255,255,255,.16);box-shadow:0 30px 60px -24px rgba(0,0,0,.7);z-index:2}
+.days{position:absolute;top:26px;right:34px;left:34px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;font:800 30px/1 Heebo;color:rgba(255,255,255,.75);text-align:center}
+.grid{position:absolute;top:82px;right:34px;left:34px;display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:104px;gap:16px}
+.grid i{border-radius:18px;background:rgba(255,255,255,.05);border:1.5px dashed rgba(255,255,255,.14)}
+.grid i{display:flex;flex-direction:column;justify-content:center;padding:0 18px;gap:8px}.grid u{text-decoration:none;font:800 27px/1 Heebo;color:#E6F0FF}.grid s{text-decoration:none;font:600 23px/1 Heebo;color:rgba(230,240,255,.6)}
+.grid i.b{background:rgba(63,149,246,.10);border:1.5px solid rgba(63,149,246,.28)}
+.hot{position:absolute;z-index:6;right:94px;top:882px;width:300px;height:104px;border-radius:18px;background:linear-gradient(135deg,#2563EB 70%,#F08A4B);border:2px solid #8FC1FF;box-shadow:0 0 0 8px rgba(63,149,246,.18),0 0 46px rgba(63,149,246,.85);display:flex;flex-direction:column;justify-content:center;padding:0 22px;gap:8px}
+.hot b{font:900 34px/1 Heebo;white-space:nowrap}.hot span{font:600 25px/1 Heebo;color:#DCEBFF;white-space:nowrap}
+.cl{position:absolute;inset:0;width:1080px;height:1350px;z-index:5;pointer-events:none}
+.connx{position:absolute;z-index:5;top:972px;left:514px;width:172px;height:3px;background:linear-gradient(270deg,#8FC1FF,rgba(63,149,246,.25))}
+.conn:after{content:"";position:absolute;left:-7px;top:-6px;width:15px;height:15px;border-radius:50%;background:#3F95F6;box-shadow:0 0 14px #3F95F6}
+/* phone */
+#ph{position:absolute;left:96px;top:560px;width:410px;height:540px;transform:scale(1.02);transform-origin:0 0;z-index:7;filter:drop-shadow(0 46px 56px rgba(0,0,0,.7)) drop-shadow(0 0 60px rgba(63,149,246,.28))}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:60px 60px 0 0;height:500px;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
+.phone{width:410px;height:834px;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:384px;height:808px;border-radius:48px;overflow:hidden;position:relative;background:#FFFFFF}
+.notch{position:absolute;top:18px;left:50%;margin-left:-50px;width:100px;height:29px;border-radius:16px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:58px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 34px 0;direction:ltr;font:700 18px/1 Heebo;color:#0F4C5C;background:#fff}
+.sb .bat{width:27px;height:13px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:384px;color:#12303A;background:#fff}
+.c-nav{padding:66px 22px 8px;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:44px;height:44px;border-radius:12px;background:#0F4C5C;display:grid;place-items:center;font:900 22px/1 Heebo;color:#F08A4B;font-style:normal;direction:ltr}
+.c-brand b{font:900 28px/1 Heebo;display:block;color:#0F4C5C}.c-brand small{font:600 12.5px/1 Heebo;color:#C2602A;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.5px solid #0F4C5C;border-bottom:2.5px solid #0F4C5C;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #0F4C5C}
+.hero{margin:6px 14px 0;height:150px;border-radius:22px;overflow:hidden;position:relative;background:#0F4C5C}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-h{font:900 29px/1.08 Heebo;padding:16px 22px 4px;color:#0F4C5C}.c-h em{font-style:normal;color:#C2602A}
+.tags{display:flex;gap:7px;padding:14px 22px 0}.tags span{font:700 13.5px/1 Heebo;background:#FDEBDF;color:#8A3D12;padding:8px 11px;border-radius:99px;white-space:nowrap}
+.c-wa{margin:12px 22px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:15px;border-radius:14px;box-shadow:0 0 0 4px rgba(143,193,255,.9),0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+.chips{position:absolute;right:90px;top:908px;display:flex;flex-direction:column;gap:16px;z-index:6;align-items:flex-start}
+.chips span{display:inline-flex;align-items:center;gap:14px;background:rgba(9,15,30,.85);border:1.5px solid rgba(255,255,255,.18);font:700 32px/1 Heebo;padding:16px 24px;border-radius:99px;white-space:nowrap}
+.chips span i{width:34px;height:34px;border-radius:50%;background:#2563EB;display:grid;place-items:center;box-shadow:0 0 16px rgba(63,149,246,.7)}.chips span i svg{width:20px;height:20px}
+.band{position:absolute;left:60px;right:60px;top:1078px;height:126px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:8;display:flex;align-items:center;justify-content:space-between;padding:0 36px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 33px/1.2 Heebo;white-space:nowrap}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}.band .l1 small{font:600 28px/1.3 Heebo;color:#DCEBFF}
+.band .tel{font:900 56px/1 Heebo;direction:ltr;white-space:nowrap;color:#fff}
+.fict{position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+</style></head><body>
+<section class="slide grain on-dark">
+{{LOGO_D}}
+<div class="eb">אתר למורות ולמורים פרטיים</div>
+<div class="h1">הורה רוצה לקבוע<br>שיעור. <em>ב־22:00.</em></div>
+<div class="sub">הורים בודקים בגוגל לפני שהם כותבים. באתר שלכם<br>הם רואים מקצועות וכיתות ושולחים וואטסאפ.</div>
+<div class="plan"><div class="days"><span>א׳</span><span>ב׳</span><span>ג׳</span><span>ד׳</span><span>ה׳</span></div>
+<div class="grid"><i class="b"><u>מתמטיקה</u><s>16:00</s></i><i></i><i class="b"><u>אנגלית</u><s>17:30</s></i><i></i><i class="b"></i><i></i><i class="b"><u>אנגלית</u><s>18:00</s></i><i></i><i class="b"></i><i></i><i></i><i></i><i class="b"></i><i></i><i></i></div></div>
+<div class="hot"><b>שיעור ניסיון</b><span>נשלח בוואטסאפ · 22:04</span></div>
+<svg class="cl" viewBox="0 0 1080 1350"><path d="M688 934 C620 934 590 976 512 976" fill="none" stroke="#8FC1FF" stroke-width="3" stroke-linecap="round" style="filter:drop-shadow(0 0 6px #3F95F6)"/><circle cx="512" cy="976" r="7" fill="#3F95F6"/></svg>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>22:04</span><span class="bat"></span></div>
+<div class="view">
+  <div class="c-nav"><div class="c-brand"><i>Aa</i><div><b>מילה</b><small>אנגלית לכיתות ז׳–י״ב · פתח תקווה</small></div></div><span class="bg"></span></div>
+  <div class="hero"><svg viewBox="0 0 356 150" preserveAspectRatio="xMidYMid slice">
+   <rect width="356" height="150" fill="#0F4C5C"/><circle cx="40" cy="20" r="80" fill="#155E70"/><circle cx="320" cy="150" r="70" fill="#F08A4B" opacity=".9"/>
+   <g transform="translate(150 30)"><rect x="0" y="10" width="150" height="100" rx="8" fill="#FFFDF8"/><rect x="0" y="10" width="150" height="100" rx="8" fill="none" stroke="#0B3A46" stroke-width="3"/><path d="M75 10v100" stroke="#0B3A46" stroke-width="3"/>
+   <g stroke="#9FC5CF" stroke-width="2"><path d="M12 34h52M12 50h52M12 66h40M12 82h48M88 34h50M88 50h44M88 66h50M88 82h34"/></g>
+   <text x="38" y="30" font-family="Heebo" font-weight="900" font-size="15" fill="#C2602A" text-anchor="middle" direction="ltr">ABC</text></g>
+   <g transform="translate(70 70) rotate(-30)"><rect x="-6" y="-48" width="12" height="80" rx="3" fill="#F2C14E"/><path d="M-6 32l6 14 6-14z" fill="#F6D9B8"/><rect x="-6" y="-56" width="12" height="10" rx="3" fill="#F08A4B"/></g>
+  </svg></div>
+  <div class="c-h">אנגלית בביטחון,<br><em>לקראת הבגרות.</em></div>
+  
+  <div class="c-wa">{{WA}}<span>קביעת שיעור ניסיון</span></div>
+  <div class="tags"><span>כיתות ז׳–י״ב</span><span>בבית או בזום</span><span>3–5 יח״ל</span></div>
+  </div>
+</div></div></div></div>
+
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>"מחברת"</b> לסקיצה בחינם<br><small>אתר מלא: 2,900 ₪, מחיר קבוע</small></span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section>
+</body></html>
