@@ -61,3 +61,5 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | זנב | vet clinic (open-now badge, WA booking) | הרצליה | sand #F6F0E6 + navy-ink #1E2B3A + apricot #F2A65A, dog-face + cat hero | post-vet | POST 13.12 |
 | יתרה | accountant for the self-employed (tax refunds, annual reports, opening a file) | ראשון לציון | ivory #FAF7F2 + deep green #0F4C45 + amber #E3A33B, document + bar-chart hero | reel48 | REEL 13.12 |
 | צמצם | wedding & event photographer | מודיעין | OLD: 2011 grey Georgia header, loading spinners, long form; NEW: charcoal #17181B + cream #F3EEE6 + amber #E0A458, assets/gen photos + couple silhouette hero | reel49 | REEL2 13.12 |
+| מילה | private English tutor (grades 7–12, home/Zoom) | פתח תקווה | white #FFFFFF + deep teal #0F4C5C + tangerine #F08A4B, notebook + pencil hero | post-planner | POST 15.12 |
+| קומה | interior design studio (apartments, private homes) | הוד השרון | OLD: 2009 Times + grey gradient bar + visitor counter; NEW: warm white #F5F3F0 + slate #2C3440 + clay pink #D9A99B/#B8705E, living room with arched window hero, flat room tiles | reel50 | REEL 15.12 |
