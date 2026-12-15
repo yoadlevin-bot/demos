@@ -1,0 +1,234 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL50 (15.12) INTERIOR DESIGNERS, code עיצוב. Format 4 old→new as a BEFORE/AFTER SLIDER (the tool interior designers use for their own projects).
+   NEW composition: SOLID BLUE stage, one big centered phone, 3 numbered callouts outside the phone, a finger drags the slider handle across the screen on the drop.
+   120 bpm French house (muffled → tape-stop → filter opens). Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#1D4FD8}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 30% at 20% 12%,rgba(255,255,255,.20),transparent 70%),radial-gradient(50% 30% at 85% 75%,rgba(11,19,36,.28),transparent 70%),linear-gradient(165deg,#3576F2,#2159E0 45%,#1A46C2);color:#fff}
+.stage:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 90px),repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 90px);pointer-events:none}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#fff}.stage>.logo .wm small{font-size:14px;color:#DCEBFF}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.85);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#fff;color:#1D4FD8;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 14px 30px -10px rgba(11,19,36,.45)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#2563EB}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:290px}
+.H{position:absolute;top:0;right:0;font:900 94px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:50px;display:block;margin-bottom:10px;color:#DCEBFF}
+.H em{font-style:normal;color:#0B1324}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:712px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:14px;background:rgba(11,19,36,.92);color:#fff;border-radius:99px;padding:13px 28px 13px 30px;font:600 32px/1 Heebo;box-shadow:0 14px 34px -14px rgba(11,19,36,.6)}
+.cp svg{width:42px;height:42px;color:#25D366}.cp b{font-weight:900}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff!important;display:inline-block}
+/* phone */
+#ph{position:absolute;left:315px;top:800px;width:450px;height:740px;z-index:5;transform-origin:50% 100%}
+.phone{position:absolute;inset:0;border-radius:62px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:13px;box-shadow:0 70px 90px -30px rgba(6,11,23,.75),0 0 0 2px #2b3550 inset}
+.scr{width:424px;height:714px;border-radius:50px;overflow:hidden;position:relative;background:#fff}
+.notch{position:absolute;top:16px;left:50%;margin-left:-48px;width:96px;height:28px;border-radius:15px;background:#05070d;z-index:30}
+.lay{position:absolute;inset:0;overflow:hidden}
+/* OLD site */
+#old{background:#fff;font-family:'Times New Roman',Times,serif;color:#000}
+#old .sb{background:#E8E8E8;color:#222}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 32px 0;direction:ltr;font:700 17px/1 Heebo}
+.sb .bat{width:25px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+.ov{position:absolute;top:54px;left:0;width:424px;transform-origin:0 0}
+.o-top{background:linear-gradient(#9AA6B8,#6C7A90);color:#fff;padding:8px 8px 6px;text-align:center;font:bold 19px/1.15 'Times New Roman',serif;border-bottom:3px double #444}
+.o-top small{display:block;font:11px/1.2 Arial;color:#EEF}
+.o-links{background:#D6D6D6;padding:4px 6px;font:11px/1.4 Arial;color:#00E;text-align:center;border-bottom:1px solid #999}
+.o-links u{margin:0 3px}
+.o-body{padding:8px 8px 0}
+.o-h{font:bold 15px/1.2 'Times New Roman',serif;color:#800;text-align:center;margin:4px 0 6px}
+.o-p{font:10.5px/1.35 'Times New Roman',serif;color:#222;text-align:justify}
+.o-th{display:flex;gap:5px;justify-content:center;margin:8px 0}
+.o-th i{width:58px;height:42px;border:2px solid #999;background:linear-gradient(135deg,#B9AFA2,#8C8478 50%,#A99E90);filter:blur(.6px)}
+.o-f{font:11px/1.4 Arial;color:#00E;text-align:center;margin-top:6px}
+.o-f u{display:block}
+.o-cnt{margin:10px auto 0;width:150px;border:1px solid #777;background:#000;color:#0F0;font:11px/1.6 'Courier New',monospace;text-align:center;direction:ltr}
+.o-mq{background:#FFFFC0;border:1px solid #CC9;color:#A00;font:bold 11px/1.5 Arial;text-align:center;margin:8px 0}
+/* NEW site */
+#nw{background:#F5F3F0;z-index:5}
+#nw .sb{background:#F5F3F0;color:#2C3440}
+.nv{position:absolute;top:0;left:0;width:424px;color:#2C3440;font-family:Heebo}
+.n-nav{padding:64px 22px 12px;display:flex;justify-content:space-between;align-items:center}
+.br{display:flex;align-items:center;gap:11px}.br i{width:44px;height:44px;border-radius:22px 22px 6px 6px;background:#2C3440;display:grid;place-items:center}.br i svg{width:24px;height:24px}
+.br b{font:900 28px/1 Heebo;display:block;color:#2C3440;letter-spacing:.02em}.br small{font:600 12.5px/1 Heebo;display:block;margin-top:5px;color:#B8705E}
+.bg{width:22px;height:14px;border-top:2.5px solid #2C3440;border-bottom:2.5px solid #2C3440;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #2C3440}
+.n-hero{margin:0 14px;height:250px;border-radius:26px;overflow:hidden;position:relative}
+.n-hero svg{position:absolute;inset:0;width:100%;height:100%}
+.n-h{font:900 33px/1.08 Heebo;padding:18px 22px 0;color:#2C3440}.n-h em{font-style:normal;color:#B8705E}
+.n-p{font:500 16px/1.45 Heebo;padding:8px 22px 0;color:#59606B}
+.n-tags{display:flex;gap:8px;padding:12px 22px 0}.n-tags span{font:700 14px/1 Heebo;background:#EFE1DA;color:#7A3F31;padding:9px 12px;border-radius:99px;white-space:nowrap}
+.n-sec{padding:26px 22px 10px;font:900 24px/1 Heebo;color:#2C3440;display:flex;justify-content:space-between;align-items:baseline}.n-sec small{font:600 14px/1 Heebo;color:#B8705E}
+.n-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 14px}
+.n-grid figure{margin:0;height:150px;border-radius:18px;overflow:hidden;position:relative}
+.n-grid figure svg{width:100%;height:100%;display:block}
+.n-grid figcaption{position:absolute;right:10px;bottom:10px;background:rgba(245,243,240,.92);font:800 13px/1 Heebo;color:#2C3440;padding:7px 10px;border-radius:99px}
+.n-steps{padding:4px 22px 0;display:flex;flex-direction:column;gap:10px}
+.n-steps div{display:flex;gap:12px;align-items:center;font:700 16px/1.2 Heebo;color:#2C3440;background:#fff;border-radius:16px;padding:13px 14px}
+.n-steps i{width:30px;height:30px;border-radius:50%;background:#2C3440;color:#F5F3F0;font:900 15px/30px Heebo;text-align:center;font-style:normal;flex:none}
+.n-wa{position:absolute;left:16px;right:16px;bottom:18px;z-index:22;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#073B1F;font:800 18px/1 Heebo;padding:17px;border-radius:16px;box-shadow:0 12px 26px -10px rgba(7,59,31,.6)}.n-wa svg{width:24px;height:24px}
+/* slider */
+#hdl{position:absolute;top:0;bottom:0;width:0;z-index:25}
+#hdl:before{content:"";position:absolute;top:0;bottom:0;left:-2px;width:4px;background:#fff;box-shadow:0 0 14px rgba(0,0,0,.35)}
+#hdl b{position:absolute;top:50%;left:-34px;margin-top:-34px;width:68px;height:68px;border-radius:50%;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.35);display:grid;place-items:center}
+#hdl b svg{width:40px;height:40px}
+#tch{position:absolute;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:rgba(255,255,255,.38);border:3px solid rgba(255,255,255,.9);box-shadow:0 0 0 10px rgba(255,255,255,.18);z-index:28}
+.lab{position:absolute;top:1130px;z-index:7;font:900 40px/1 Heebo;padding:14px 26px;border-radius:99px}
+#lbB{left:70px;background:rgba(11,19,36,.85);color:#fff}#lbA{right:70px;background:#fff;color:#1D4FD8}
+/* callouts */
+.co{position:absolute;z-index:7;display:flex;align-items:center;gap:14px;font:900 40px/1.08 Heebo;color:#fff;white-space:nowrap}
+.co i{width:54px;height:54px;border-radius:50%;background:#0B1324;color:#fff;font:900 28px/54px Heebo;text-align:center;font-style:normal;box-shadow:0 0 0 8px rgba(11,19,36,.2);flex:none;direction:ltr}
+.ring{position:absolute;z-index:26;border:5px solid #2563EB;border-radius:14px;box-shadow:0 0 0 3px #fff,0 0 22px rgba(37,99,235,.6)}
+#tap{position:absolute;width:90px;height:90px;margin:-45px 0 0 -45px;border-radius:50%;background:rgba(255,255,255,.5);border:3px solid #fff;z-index:40}
+#rip{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;border:3px solid #fff;z-index:40}
+#bub{position:absolute;right:70px;top:1250px;width:600px;z-index:12;background:#fff;color:#0B1324;border-radius:34px 34px 8px 34px;padding:26px 30px 20px;box-shadow:0 30px 60px -20px rgba(6,11,23,.6)}
+#bub .who{display:flex;align-items:center;gap:12px;font:800 24px/1 Heebo;color:#128C4A;margin-bottom:12px}#bub .who svg{width:30px;height:30px;color:#25D366}
+#bub p{margin:0;font:600 33px/1.3 Heebo}#bub small{display:block;text-align:left;font:600 20px/1 Heebo;color:#6B7687;margin-top:10px;direction:ltr}
+/* end card */
+#end{position:absolute;inset:0;z-index:20;display:none}
+#end .H{font-size:96px}
+#e1{position:absolute;right:90px;left:90px;top:840px;background:#fff;color:#0B1324;border-radius:40px;padding:42px 46px;box-shadow:0 40px 80px -30px rgba(6,11,23,.6)}
+#e1 .l{display:flex;align-items:center;gap:16px;font:700 40px/1.2 Heebo}#e1 .l svg{width:58px;height:58px;color:#25D366;flex:none}#e1 .l b{font-weight:900;color:#1D4FD8}
+#e1 .tel{display:block;font:900 118px/1 Heebo;direction:ltr;text-align:right;margin-top:24px;color:#0B1324;letter-spacing:-.01em}
+#e3{position:absolute;right:90px;top:1230px;display:flex;gap:16px}
+#e3 span{display:inline-flex;align-items:center;gap:12px;background:rgba(11,19,36,.35);border:1.5px solid rgba(255,255,255,.4);font:800 34px/1 Heebo;padding:18px 26px;border-radius:99px;white-space:nowrap}
+#e3 span i{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center}#e3 span i svg{width:20px;height:20px}
+#e4{position:absolute;right:90px;top:1350px;font:600 30px/1.3 Heebo;color:rgba(255,255,255,.85)}
+#prog{position:absolute;left:0;top:0;height:6px;background:#fff;z-index:50;opacity:.0}
+</style></head><body>
+<div class="stage" id="stage">
+{{LOGO_W}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">סקיצה ראשונה בחינם</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">מעצבות ומעצבי פנים:</span></span><span class="ln"><span>עיצבתם בית</span></span><span class="ln"><span>מושלם. <em>והאתר?</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">אותו סטודיו. אותו תוכן.</span></span><span class="ln"><span>רק האתר <em>עבר שיפוץ.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">לקוחה רואה פרויקט,</span></span><span class="ln"><span><em>וכותבת לכם.</em></span></span></div>
+</div>
+<div class="cp" id="cp">{{WA}}<span>שלחו <b>״עיצוב״</b> ל־<span class="tel">058-7336636</span></span></div>
+
+<div class="co" id="c1" style="left:50px;top:900px"><span>טקסט<br>זעיר</span><i>1</i></div>
+<div class="co" id="c2" style="right:40px;top:1060px"><i>2</i><span>תמונות<br>בגודל<br>בול</span></div>
+<div class="co" id="c3" style="left:50px;top:1300px"><span>בלי<br>וואטסאפ</span><i>3</i></div>
+<div class="lab" id="lbB">לפני</div><div class="lab" id="lbA">אחרי</div>
+
+<div id="ph"><div class="phone"><div class="scr" id="scr"><div class="notch"></div>
+ <div class="lay" id="old"><div class="sb"><span>21:08</span><span class="bat"></span></div>
+  <div class="ov" id="ov">
+   <div class="o-top">*** קומה עיצוב פנים ***<small>ברוכים הבאים לאתר הבית שלנו!!!</small></div>
+   <div class="o-links"><u>דף הבית</u>|<u>אודות</u>|<u>עבודות</u>|<u>מאמרים</u>|<u>צור קשר</u></div>
+   <div class="o-body">
+    <div class="o-mq">~~ עיצוב פנים ברמה הגבוהה ביותר ~~</div>
+    <div class="o-h">ברוכים הבאים</div>
+    <div class="o-p" id="op">הסטודיו שלנו עוסק בעיצוב פנים לדירות ולבתים פרטיים. אנו מאמינים שכל בית צריך להיות מותאם לאנשים שגרים בו ולכן אנו מקפידים על תכנון מדויק, בחירת חומרים, תאורה, ריהוט והלבשה. אנו מלווים את הלקוח מהשלב הראשון ועד הכניסה לבית החדש. לפרטים נוספים ניתן לפנות אלינו דרך טופס צור קשר באתר או להשאיר פרטים ונחזור אליכם בהקדם.</div>
+    <div class="o-th" id="oth"><i></i><i></i><i></i><i></i></div>
+    <div class="o-p">לחצו על התמונה להגדלה. לצפייה בכל העבודות עברו לעמוד עבודות.</div>
+    <div class="o-f" id="of"><u>לחצו כאן לטופס צור קשר</u><u>להורדת קטלוג (PDF)</u></div>
+    <div class="o-h">מאמרים</div>
+    <div class="o-f" style="text-align:right"><u>» איך לבחור צבע לסלון?</u><u>» 10 טיפים לעיצוב מטבח קטן</u><u>» תאורה נכונה לחדר שינה</u></div>
+    <div class="o-p" style="margin-top:8px">אנו עובדים באזור השרון והמרכז. שעות פעילות: א-ה. ניתן לתאם פגישה דרך טופס צור קשר בלבד. תודה שביקרתם באתר שלנו, נשמח לראותכם שוב.</div>
+    <div class="o-th"><i></i><i></i><i></i></div>
+    <div class="o-cnt">VISITORS: 001024</div>
+    <div class="o-p" style="text-align:center;margin-top:8px">כל הזכויות שמורות © 2009 | האתר מותאם ל-Internet Explorer 6</div>
+   </div>
+  </div>
+ </div>
+ <div class="lay" id="nw"><div class="sb"><span>21:08</span><span class="bat"></span></div>
+  <div class="nv" id="nv">
+   <div class="n-nav"><div class="br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#F5F3F0" stroke-width="2.4" stroke-linecap="round"><path d="M6 20V11a6 6 0 0112 0v9M4 20h16"/></svg></i><div><b>קומה</b><small>סטודיו לעיצוב פנים · הוד השרון</small></div></div><span class="bg"></span></div>
+   <div class="n-hero"><svg viewBox="0 0 376 250" preserveAspectRatio="xMidYMid slice">
+     <rect width="376" height="250" fill="#E9E1D7"/><rect y="186" width="376" height="64" fill="#CDBBA6"/>
+     <path d="M232 186V72a44 44 0 0188 0v114z" fill="#F7F1E8"/><path d="M232 186V72a44 44 0 0188 0v114z" fill="none" stroke="#2C3440" stroke-width="5"/><path d="M276 30v156M232 112h88" stroke="#2C3440" stroke-width="3"/>
+     <path d="M240 186l30-40 50 40z" fill="#fff" opacity=".35"/>
+     <rect x="40" y="128" width="170" height="52" rx="18" fill="#D9A99B"/><rect x="30" y="112" width="34" height="70" rx="14" fill="#C9907F"/><rect x="186" y="112" width="34" height="70" rx="14" fill="#C9907F"/><rect x="58" y="104" width="134" height="40" rx="16" fill="#E2B8AB"/>
+     <rect x="44" y="180" width="8" height="12" fill="#2C3440"/><rect x="198" y="180" width="8" height="12" fill="#2C3440"/>
+     <ellipse cx="128" cy="218" rx="110" ry="16" fill="#B9A58F"/><ellipse cx="150" cy="206" rx="40" ry="9" fill="#2C3440"/><rect x="146" y="206" width="8" height="18" fill="#2C3440"/>
+     <path d="M346 186v-96M330 92h32l-6-24h-20z" stroke="#2C3440" stroke-width="4" fill="#F3D9A8"/>
+     <g fill="#6E8B63"><ellipse cx="14" cy="120" rx="12" ry="30"/><ellipse cx="28" cy="132" rx="10" ry="26" transform="rotate(20 28 132)"/></g><rect x="4" y="150" width="30" height="36" rx="6" fill="#2C3440"/>
+     <circle cx="88" cy="70" r="20" fill="none" stroke="#2C3440" stroke-width="3"/><rect x="128" y="52" width="60" height="40" fill="#F7F1E8" stroke="#2C3440" stroke-width="3"/>
+   </svg></div>
+   <div class="n-h">בית שמרגיש<br><em>בדיוק כמו שלכם.</em></div>
+   <div class="n-p">דירות ובתים פרטיים, מהתכנון ועד ההלבשה האחרונה.</div>
+   <div class="n-tags"><span>פגישת היכרות</span><span>הדמיות תלת־ממד</span><span>ליווי עד הכניסה</span></div>
+   <div class="n-sec">פרויקטים<small>כאן ייכנסו התמונות שלכם</small></div>
+   <div class="n-grid">
+    <figure><svg viewBox="0 0 180 150" preserveAspectRatio="xMidYMid slice"><rect width="180" height="150" fill="#DCD3C7"/><rect y="104" width="180" height="46" fill="#2C3440"/><rect x="18" y="70" width="144" height="36" fill="#F5F3F0"/><g fill="#B8705E"><circle cx="50" cy="46" r="10"/><circle cx="90" cy="46" r="10"/><circle cx="130" cy="46" r="10"/></g><path d="M50 20v16M90 20v16M130 20v16" stroke="#2C3440" stroke-width="2"/></svg><figcaption>מטבח · רעננה</figcaption></figure>
+    <figure><svg viewBox="0 0 180 150" preserveAspectRatio="xMidYMid slice"><rect width="180" height="150" fill="#C9D3D0"/><rect y="112" width="180" height="38" fill="#A99A86"/><rect x="30" y="78" width="120" height="40" rx="8" fill="#F5F3F0"/><rect x="30" y="50" width="120" height="34" rx="8" fill="#2C3440"/><rect x="44" y="66" width="40" height="16" rx="6" fill="#E2B8AB"/><rect x="96" y="66" width="40" height="16" rx="6" fill="#E2B8AB"/></svg><figcaption>חדר שינה · כפר סבא</figcaption></figure>
+    <figure><svg viewBox="0 0 180 150" preserveAspectRatio="xMidYMid slice"><rect width="180" height="150" fill="#EFE6DA"/><rect x="0" y="0" width="70" height="150" fill="#2C3440"/><circle cx="118" cy="62" r="28" fill="none" stroke="#B8705E" stroke-width="6"/><rect x="88" y="100" width="60" height="30" rx="6" fill="#fff"/><rect x="0" y="130" width="180" height="20" fill="#D5C6B3"/></svg><figcaption>אמבטיה · הוד השרון</figcaption></figure>
+    <figure><svg viewBox="0 0 180 150" preserveAspectRatio="xMidYMid slice"><rect width="180" height="150" fill="#D9A99B"/><rect y="110" width="180" height="40" fill="#B98B7C"/><rect x="40" y="70" width="100" height="44" rx="14" fill="#F5F3F0"/><path d="M150 112V40" stroke="#2C3440" stroke-width="4"/><circle cx="150" cy="36" r="12" fill="#F3D9A8"/><rect x="20" y="28" width="40" height="30" fill="#2C3440"/></svg><figcaption>סלון · תל מונד</figcaption></figure>
+   </div>
+   <div class="n-sec">איך עובדים</div>
+   <div class="n-steps"><div><i>1</i>פגישת היכרות בבית שלכם</div><div><i>2</i>תוכנית והדמיות</div><div><i>3</i>ליווי עד הכניסה</div></div>
+  </div>
+  <div class="n-wa" id="wa">{{WA}}<span>פגישת היכרות בוואטסאפ</span></div>
+ </div>
+ <div class="ring" id="r1"></div><div class="ring" id="r2"></div><div class="ring" id="r3"></div>
+ <div id="hdl"><b><svg viewBox="0 0 40 40" fill="none" stroke="#1D4FD8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12l-8 8 8 8M25 12l8 8-8 8"/></svg></b></div>
+ <div id="tap"></div><div id="rip"></div>
+</div></div>
+ <div id="tch"></div>
+</div>
+<div id="bub"><div class="who">{{WA}}<span>הודעה חדשה · סטודיו קומה</span></div><p>היי, ראיתי את הסלון בתל מונד. אפשר לקבוע פגישת היכרות?</p><small>21:09 ✓✓</small></div>
+</div>
+
+<div id="end">
+ <div class="hl"><div class="H" id="eh"><span class="ln"><span class="lt">מעצבות ומעצבי פנים:</span></span><span class="ln"><span>תראו את האתר שלכם</span></span><span class="ln"><span><em>לפני</em> שאתם משלמים.</span></span></div></div>
+ <div id="e1"><div class="l">{{WA}}<span>שלחו <b>״עיצוב״</b> בוואטסאפ</span></div><span class="tel">058-7336636</span></div>
+ <div id="e3"><span><i>{{CKB}}</i>סקיצה ראשונה בחינם</span><span><i>{{CKB}}</i>2,900 ₪ קבוע</span></div>
+ <div id="e4">בלי התחייבות · 5 סבבי תיקונים · מותאם לטלפון</div>
+</div>
+<div id="prog"></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/120, g=b=>b*B; const END=g(22); const T=END+3.2; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const R=[g(2),g(4),g(6)], HD=g(7), DROP=g(8), DRG=g(10), S1=g(11), S2=g(14), PUSH=g(16), TAP=g(18), BUB=g(18.5);
+const scr=()=>$('scr').getBoundingClientRect();
+function ringOn(id,el,pad,t,s){const r=el.getBoundingClientRect(), o=scr(); const k=eb(p(t,s,s+.3)); const out=eio(p(t,HD,HD+.3));
+ const st=$(id).style; const lx=Math.max(6,r.left-o.left-pad), rx=Math.min(o.width-6,r.right-o.left+pad); st.left=lx+'px'; st.top=(r.top-o.top-pad)+'px'; st.width=(rx-lx)+'px'; st.height=(r.height+pad*2)+'px';
+ st.opacity=t<s?0:cl(k*1.4)*(1-out); st.transform=`scale(${1.25-.25*k})`;}
+window.render=function(t){
+ lines('h1',0,DROP-0.14,true,t); lines('h2',DROP,TAP-0.14,false,t); lines('h3',TAP,END-0.2,false,t);
+ // phone: rises at frame 0 already mostly in place, subtle float
+ const rise=eo(p(t,0,.45)); let ty=(1-rise)*50;
+ const push=eio(p(t,PUSH,TAP-.05)), back=eio(p(t,TAP+.55,TAP+1.1)); const z=push*(1-back);
+ // old site squeezes slightly on each ring (zoom into the problem)
+ const big=.25*eio(p(t,DROP,DROP+.45)); $("ph").style.transform=`translateY(${ty}px) scale(${1+big+.012*z})`;
+ // callouts
+ [['c1',R[0],1],['c2',R[1],-1],['c3',R[2],1]].forEach(([id,s,d])=>{const k=eb(p(t,s,s+.32)); const o=eio(p(t,HD,HD+.3)); const st=$(id).style; st.opacity=t<s?0:cl(k*1.4)*(1-o); st.transform=`translateX(${(1-k)*-60*d}px)`});
+ ringOn('r1',$('op'),4,t,R[0]); ringOn('r2',$('oth'),5,t,R[1]); ringOn('r3',$('of'),5,t,R[2]);
+ // slider: handle appears at right edge (HD), drag from right to left DROP→DRG
+ const W=424; const hin=eb(p(t,HD,HD+.3)); const d=eio(p(t,DROP,DRG)); const x=W-8-(W-16)*d; // px from left in screen
+ $('hdl').style.left=x+'px'; $('hdl').style.opacity=t<HD?0:(1-eio(p(t,DRG+.15,DRG+.45))); $('hdl').querySelector('b').style.transform=`scale(${.6+.4*hin})`;
+ $('nw').style.clipPath=`inset(0 0 0 ${t<DROP?100:(x/W*100)}%)`; $('nw').style.visibility=t<DROP-0.01?'hidden':'visible';
+ // touch dot follows handle (screen coords → stage coords)
+ const o=scr(), sx=o.left+x*(o.width/W), sy=o.top+o.height*0.5; const tv=t>=HD+.12&&t<DRG+.25; const tk=eo(p(t,HD+.12,HD+.4));
+ $('tch').style.left=(sx-$('ph').getBoundingClientRect().left)+'px'; $('tch').style.top=(sy-$('ph').getBoundingClientRect().top)+'px';
+ $('tch').style.opacity=tv?tk*(1-p(t,DRG,DRG+.25)):0; $('tch').style.transform=`scale(${1.3-.3*tk})`;
+ // labels before/after during the drag
+ const lb=eb(p(t,DROP,DROP+.3)), lo=eio(p(t,S1+.2,S1+.5)); ['lbB','lbA'].forEach((id,i)=>{const st=$(id).style; st.opacity=t<DROP?0:cl(lb*1.4)*(1-lo); st.transform=`translateY(${(1-lb)*30}px)`});
+ // new site scroll
+ const s1=eio(p(t,S1,S1+.7))*330, s2=eio(p(t,S2,S2+.7))*250; $('nv').style.transform=`translateY(${-(s1+s2)}px)`;
+ // old site micro-zoom on the problems
+ const oz=eio(p(t,R[0],R[0]+.4))*(1-eio(p(t,HD,HD+.4))); $('ov').style.transform=`scale(${1+.04*oz})`;
+ // tap on WA
+ const wr=$('wa').getBoundingClientRect(), phr=$('ph').getBoundingClientRect();
+ const cx=(wr.left+wr.width*0.42-o.left)/(o.width/W), cy=(wr.top+wr.height/2-o.top)/(o.height/714);
+ $('tap').style.left=cx+'px'; $('tap').style.top=cy+'px'; $('rip').style.left=cx+'px'; $('rip').style.top=cy+'px';
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('wa').style.transform=`scale(${1-0.06*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const bb=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=t<BUB?0:cl(bb*1.5); $('bub').style.transform=`translateY(${(1-bb)*50}px) scale(${.9+.1*bb})`;
+ {const k=eio(p(t,HD-.25,HD+.05)); $('cp').style.opacity=1-k; $('cp').style.transform=`translateY(${-k*20}px)`;}
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ if(isE){$('eh').querySelectorAll('.ln>span').forEach((s,i)=>s.style.transform=`translateY(${(1-eo(p(t,END+i*.06,END+i*.06+.32)))*110}%)`);
+  ['e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.1*(i+1),END+0.1*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.5,END+1.0); $('e1').style.transform+=` scale(${1+0.03*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
