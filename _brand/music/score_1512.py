@@ -108,6 +108,94 @@ def reel50(video='../out/reel50_raw.mp4', out='../out/REEL-2026-12-15.mp4'):
     return mux(video, finish(M, out + '.wav', fx), out)
 
 
+def stomp():
+    """stomp: low thud on a wooden floor (body + boxy click)"""
+    d = .35; t = T(d); y = np.sin(2 * np.pi * np.cumsum(70 + 60 * np.exp(-t * 30)) / SR) * np.exp(-t * 9)
+    y += bpf(rng.standard_normal(len(t)), 150, 1200) * np.exp(-t * 35) * .6
+    return np.tanh(y * 1.8) * .9
+
+
+def reel51(video='../out/reel51_raw.mp4', out='../out/REEL2-2026-12-15.mp4'):
+    """Pilates/yoga reservists RECEIPT. INDIE-FOLK STOMP & CLAP 92 bpm, A major (A | F#m | D | E, 2 beats each).
+    Frame 0: steel-string guitar strums alone. Each receipt line (beats 2-7) prints with a soft printer tick and ADDS one instrument:
+    stomps, hand claps, upright bass, glockenspiel hook, tambourine, piano. Totals (8-10): band thins to guitar + stomps, strike = scratch,
+    half-beat stop 10.5, DROP on 11 ('2,600'): full band + choir 'aah' + crash. Free sketch (12) = glock sparkle; STAMP 13 = big stomp + low piano.
+    Half-beat cut 15.5, END on 16 = ringing A chord, lighter groove under the number."""
+    B = 60 / 92; g = lambda b: b * B; END = 16; DROP = 11; STAMP = 13; secs = g(END) + 3.2; M = Mix(secs); NB = int(secs / B) + 1
+    cut = lambda b: (15.5 <= b < 16) or (10.5 <= b < 11)
+    thin = lambda b: 8 <= b < 11
+    prog = [(45, [57, 61, 64, 69]), (42, [54, 57, 61, 66]), (38, [57, 62, 66, 69]), (40, [56, 59, 64, 68])]
+    ch = lambda b: prog[int(b // 2) % 4]
+    # guitar strums from frame 0: D DU UDU pattern in 8ths/16ths
+    gt = []
+    for i in range(0, NB * 4):
+        b = i / 4
+        if cut(b) or b >= END + 3: continue
+        pos = i % 8
+        if pos in (0, 2, 3, 5, 6, 7) or (pos == 4):
+            down = pos in (0, 2, 4, 6); v = (96 if pos == 0 else 80 if down else 66) - (14 if b >= END else 0)
+            notes = ch(b)[1] if down else ch(b)[1][1:]
+            for j, m in enumerate(notes if down else notes[::-1]): gt.append((g(b) + j * .009, m - 12 + 12, .4 * B, v))
+    M.bus['gtr'] = sf_part(gt, secs, 0, 25, gain=-2, rev=25)
+    # stomps from item 1 (beat 2): on every beat (1-2-3-4 stomp feel), claps from item 2 (beat 3) on 2&4
+    for i in range(2, NB):
+        b = float(i)
+        if cut(b): continue
+        M.add('dr', g(b), stomp(), .5 if b >= END else .8); M.kicks.append(g(b))
+        if i >= 3 and i % 2 == 1 and not thin(b): M.add('dr', g(b), clap(), .3 if b >= END else .42, .1)
+    # tambourine from item 5 (beat 6): 8ths with accent on offbeats
+    for i in range(6 * 2, NB * 2):
+        b = i / 2
+        if cut(b) or thin(b): continue
+        M.add('dr', g(b), hat(open_=bool(i % 2)), .06 if i % 2 else .04, -.35)
+    # upright bass from item 3 (beat 4)
+    bs = []
+    for i in range(4, NB):
+        b = float(i)
+        if cut(b) or (thin(b) and i % 2): continue
+        r = ch(b)[0]; m = r if i % 2 == 0 else r + 7
+        bs.append((g(b), m, .8 * B, 100 if b < END else 80))
+    M.bus['bass'] = sf_part(bs, secs, 0, 32, gain=-1, rev=10)
+    # glockenspiel hook from item 4 (beat 5), sparkle on the free line, end
+    hook = [(0, 76), (.5, 78), (1, 81), (1.5, 78), (2, 76), (2.5, 73), (3, 74), (3.5, 76)]
+    gl = []
+    for start in (5, 11, 13):
+        for o, m in hook:
+            b = start + o
+            if cut(b) or thin(b) or b >= 15.5: continue
+            gl.append((g(b), m, .5 * B, 92))
+    gl += [(g(12) + k * .06, m, .5, 90) for k, m in enumerate((81, 85, 88, 93))]
+    gl += [(g(END), 81, 1.4, 90), (g(END) + .08, 85, 1.4, 86)]
+    M.bus['glk'] = sf_part(gl, secs, 0, 9, gain=-2, rev=40)
+    # piano offbeat chords from item 6 (beat 7)
+    pn = []
+    for i in range(7, NB):
+        b = i + .5
+        if cut(b) or thin(b) or b >= END + 2: continue
+        pn += [(g(b), m, .3 * B, 78) for m in ch(b)[1]]
+    pn += [(g(STAMP), m, 1.4 * B, 108) for m in (33, 45, 52)] + [(g(END), m, 2.5 * B, 96) for m in (57, 61, 64, 69, 73)]
+    M.bus['pno'] = sf_part(pn, secs, 0, 0, gain=-2, rev=35)
+    # choir aah from the drop
+    chs = []
+    for b0 in range(DROP, END, 2):
+        d = min(2, 15.5 - b0) * B
+        if d > 0: chs += [(g(b0), m, d, 84) for m in ch(b0)[1][:3]]
+    chs += [(g(END), m, 2.6 * B, 80) for m in (57, 61, 64)]
+    M.bus['choir'] = sf_part(chs, secs, 0, 52, gain=-2, rev=60)
+    M.add('dr', g(DROP), crash(), .06, .2); M.add('dr', g(END), crash(), .05, -.2)
+    M.add('dr', g(STAMP), stomp(), 1.0); M.add('dr', g(STAMP) + .01, kick(.5, 45), .6)
+    import os
+    for k, f in (('gtr', 2.0), ('bass', .9), ('glk', 2.8), ('pno', 1.0), ('choir', 1.3), ('dr', .8)): M.bus[k] = M.bus[k] * f
+    if os.environ.get('DUMP'):
+        for k, v in M.bus.items(): print(k, round(20 * np.log10(np.sqrt((v[int(g(11) * SR):int(g(15) * SR)] ** 2).mean()) + 1e-9), 1))
+    sc = M.sidechain(.25)
+    for k in ('gtr', 'bass'): M.bus[k] = M.bus[k] * (0.75 + 0.25 * sc)
+    fx = [(0.0, 'tick', .1, 0)] + [(g(b), 'tick', .12, (-.3, .3)[b % 2]) for b in range(2, 8)] + [
+          (g(8), 'tick', .12, 0), (g(9), 'marker', .16, -.3), (g(10), 'tick', .12, .3), (g(DROP), 'whoosh', .2, 0, {'up': True, 'd': .4}),
+          (g(12), 'tick', .1, 0), (g(STAMP), 'impact', .25, 0), (g(END), 'impact', .22, 0), (g(END) + .45, 'digits', .22, 0)]
+    return mux(video, finish(M, out + '.wav', fx), out)
+
+
 if __name__ == '__main__':
     w = sys.argv[1] if len(sys.argv) > 1 else 'all'
     if w in ('50', 'all'): print(reel50())

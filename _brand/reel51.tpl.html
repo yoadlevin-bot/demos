@@ -1,0 +1,133 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL51 (15.12) PILATES & YOGA STUDIOS + RESERVISTS 2,600 (code מילואים). Format 7 'what you get' as a RECEIPT that unrolls from a glowing slot.
+   NEW composition: NO DEVICE, close-up on one object (thermal receipt) on a deep navy stage with a top spotlight cone; one item per beat, totals, a blue 'thank you' stamp.
+   92 bpm indie-folk stomp & clap, one instrument per receipt line. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#060B17}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(38% 46% at 50% 38%,rgba(63,149,246,.22),transparent 70%),radial-gradient(60% 30% at 50% 100%,rgba(37,99,235,.18),transparent 70%),#060B17;color:#fff}
+.cone{position:absolute;left:140px;right:140px;top:760px;height:900px;background:linear-gradient(180deg,rgba(143,193,255,.16),rgba(143,193,255,0) 80%);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%);filter:blur(8px)}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.75);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.7);color:#E6F0FF;font:800 34px/1 Heebo;padding:16px 28px;border-radius:99px}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:230px}
+.H{position:absolute;top:0;right:0;font:900 96px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:46px;display:block;margin-bottom:12px;color:rgba(255,255,255,.88)}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.55)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:640px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;border-radius:99px;padding:13px 28px 13px 30px;font:600 32px/1 Heebo;box-shadow:0 0 40px rgba(63,149,246,.45)}
+.cp svg{width:42px;height:42px;color:#fff}.cp b{font-weight:900}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff!important;display:inline-block}
+/* printer slot + receipt */
+.slot{position:absolute;left:100px;right:100px;top:752px;height:34px;border-radius:17px;background:linear-gradient(180deg,#1A2338,#0B1120);box-shadow:inset 0 -3px 0 rgba(143,193,255,.5),0 0 40px rgba(63,149,246,.35);z-index:8}
+.slot:after{content:"";position:absolute;left:40px;right:40px;top:20px;height:5px;border-radius:3px;background:#05070D}
+#rwrap{position:absolute;left:130px;width:820px;top:772px;height:748px;overflow:hidden;z-index:6}
+#rc{position:absolute;left:0;right:0;top:0;background:#FBFAF6;color:#111827;padding:34px 48px 44px;box-shadow:0 40px 60px -20px rgba(0,0,0,.7);transform-origin:50% 0}
+#rc:after{content:"";position:absolute;left:0;right:0;bottom:-18px;height:18px;background:linear-gradient(-45deg,transparent 12px,#FBFAF6 0),linear-gradient(45deg,transparent 12px,#FBFAF6 0);background-size:24px 18px;background-position:left bottom}
+.rh{display:flex;justify-content:space-between;align-items:center;border-bottom:3px dashed #C9CDD6;padding-bottom:18px;margin-bottom:10px}
+.rh .lg{display:flex;align-items:center;gap:10px;direction:ltr}.rh .lg img{height:50px}.rh .lg b{font:800 28px/1 Heebo;letter-spacing:.14em;color:#0B1324}
+.rh small{font:600 26px/1.3 Heebo;color:#4B5563;text-align:left}
+.rt{font:800 36px/1.2 Heebo;color:#0B1324;margin:6px 0 8px}
+.it{display:flex;align-items:center;gap:16px;font:700 42px/1 Heebo;padding:12px 0;color:#111827}
+.it i{width:44px;height:44px;border-radius:50%;background:#2563EB;display:grid;place-items:center;flex:none}.it i svg{width:26px;height:26px}
+.it span{flex:1;border-bottom:2px dotted #D1D5DB;padding-bottom:6px}
+.tot{border-top:3px dashed #C9CDD6;margin-top:12px;padding-top:12px}
+.tl{display:flex;justify-content:space-between;align-items:center;font:700 40px/1 Heebo;padding:9px 0;color:#374151}
+.tl b{direction:ltr;font-weight:800}
+.tl.x b{position:relative;color:#6B7280}.tl.x b:after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:4px;background:#2563EB;transform-origin:100% 50%;transform:scaleX(var(--s,0))}
+.tl.d{color:#1D4FD8}
+.tl.pay{font:900 48px/1 Heebo;color:#0B1324;padding-top:14px}.tl.pay b{font:900 96px/1 Heebo;color:#1D4FD8}
+.free{margin-top:16px;background:#EAF2FF;border-radius:16px;padding:18px 22px;font:800 38px/1 Heebo;color:#1D4FD8;display:flex;justify-content:space-between}
+.free b{direction:ltr}
+#stamp{position:absolute;z-index:7;left:0;top:0;width:320px;height:320px;margin:-160px 0 0 -160px;border-radius:50%;border:7px solid #2563EB;color:#2563EB;display:grid;place-items:center;text-align:center;font:900 54px/1.05 Heebo;mix-blend-mode:multiply;border-width:9px}
+#stamp:before{content:"";position:absolute;inset:10px;border-radius:50%;border:3px solid #2563EB}
+#stamp small{display:block;font:800 19px/1.2 Heebo;margin-top:10px;letter-spacing:.08em}
+/* end */
+#end{position:absolute;inset:0;z-index:20;display:none}
+#e1{position:absolute;right:90px;left:90px;top:800px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);border-radius:40px;padding:42px 46px;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 .l{display:flex;align-items:center;gap:16px;font:700 40px/1.2 Heebo}#e1 .l svg{width:58px;height:58px;color:#fff;flex:none}#e1 .l b{font-weight:900}
+#e1 .tel{display:block;font:900 118px/1 Heebo;direction:ltr;text-align:right;margin-top:24px;color:#fff}
+#e3{position:absolute;right:90px;top:1190px;display:flex;gap:16px}
+#e3 span{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.2);font:800 34px/1 Heebo;padding:18px 26px;border-radius:99px;white-space:nowrap}
+#e3 span i{width:34px;height:34px;border-radius:50%;background:#2563EB;display:grid;place-items:center;box-shadow:0 0 14px rgba(63,149,246,.7)}#e3 span i svg{width:20px;height:20px}
+#e4{position:absolute;right:90px;top:1310px;font:600 30px/1.35 Heebo;color:rgba(255,255,255,.8)}
+</style></head><body>
+<div class="stage" id="stage">
+<div class="cone"></div>
+{{LOGO_D}}
+<div class="fict">למילואימניקים ולבני/בנות הזוג</div>
+<div id="main">
+<div class="chip">סקיצה ראשונה בחינם</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">סטודיו לפילאטיס או יוגה, ואתם במילואים?</span></span><span class="ln"><span>אתר ב־<em>2,600 ₪.</em></span></span></div>
+ <div class="H" id="h2" style="font-size:86px"><span class="ln"><span class="lt">&nbsp;</span></span><span class="ln"><span>מה מקבלים ב־<em>2,600 ₪?</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">למילואימניקים ולבני/בנות הזוג:</span></span><span class="ln"><span><em>300 ₪</em> הנחה.</span></span></div>
+</div>
+<div class="cp" id="cp">{{WA}}<span>שלחו <b>״מילואים״</b> ל־<span class="tel">058-7336636</span></span></div>
+<div class="slot"></div>
+<div id="rwrap"><div id="rc">
+ <div class="rh"><div class="lg"><img src="mark-dark.svg" alt=""><b>LEVIN</b></div><small>15.12.26<br>אתר לסטודיו</small></div>
+ <div class="rt">אתר לסטודיו פילאטיס ויוגה</div>
+ <div class="it" id="i1"><i>{{CKB}}</i><span>עיצוב אישי, לא תבנית</span></div>
+ <div class="it" id="i2"><i>{{CKB}}</i><span>מערכת שעות ברורה</span></div>
+ <div class="it" id="i3"><i>{{CKB}}</i><span>שיעור ניסיון בוואטסאפ</span></div>
+ <div class="it" id="i4"><i>{{CKB}}</i><span>מותאם לטלפון</span></div>
+ <div class="it" id="i5"><i>{{CKB}}</i><span>נגישות לפי התקן</span></div>
+ <div class="it" id="i6"><i>{{CKB}}</i><span>5 סבבי תיקונים</span></div>
+ <div class="tot" id="t0">
+  <div class="tl x" id="t1"><span>מחיר קבוע</span><b>2,900 ₪</b></div>
+  <div class="tl d" id="t2"><span>הנחת מילואים</span><b>‎−300 ₪</b></div>
+  <div class="tl pay" id="t3"><span>לתשלום</span><b>2,600 ₪</b></div>
+  <div class="free" id="t4"><span>סקיצה ראשונה</span><b>0 ₪</b></div>
+ </div>
+</div></div>
+<div id="stamp"><div>תודה<br>שאתם שם<small>LEVIN WEB DESIGN</small></div></div>
+</div>
+<div id="end">
+ <div class="hl"><div class="H" id="eh"><span class="ln"><span class="lt">מילואימניקים ובני/בנות הזוג:</span></span><span class="ln"><span>אתר ב־<em>2,600 ₪.</em></span></span></div></div>
+ <div id="e1"><div class="l">{{WA}}<span>שלחו <b>״מילואים״</b> + שם הסטודיו</span></div><span class="tel">058-7336636</span></div>
+ <div id="e3"><span><i>{{CKB}}</i>סקיצה ראשונה בחינם</span><span><i>{{CKB}}</i>בלי התחייבות</span></div>
+ <div id="e4">רואים את האתר לפני שמשלמים.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/92, g=b=>b*B; const END=g(16); const T=END+3.2; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// key beats
+const IT=[2,3,4,5,6,7].map(g), TOT=g(8), STR=g(9), DIS=g(10), DROP=g(11), FREE=g(12), STAMP=g(13);
+const els=['i1','i2','i3','i4','i5','i6','t1','t2','t3','t4'], at=[...IT,TOT,DIS,DROP,FREE];
+window.render=function(t){
+ lines('h1',0,TOT-0.14,true,t); lines('h2',TOT,DROP-0.14,false,t); lines('h3',DROP,END-0.2,false,t);
+ // receipt unroll: visible height follows the last printed element (header visible from frame 0)
+ const rc=$('rc'); const rr=rc.getBoundingClientRect();
+ const bottomOf=id=>{const r=$(id).getBoundingClientRect();return r.bottom-rr.top+10};
+ const hdr=$('i1').getBoundingClientRect().top-rr.top;
+ let h=hdr+(bottomOf('i1')-hdr)*(.45+.55*eo(p(t,0,.6)));
+ for(let k=0;k<els.length;k++){const s=at[k]; if(t>=s-.18){const prev=k?bottomOf(els[k-1]):h; const k2=eio(p(t,s-.18,s+.06)); h=prev+(bottomOf(els[k])-prev)*k2}}
+ const full=rc.offsetHeight+18; h=Math.min(h,full);
+ rc.style.clipPath=`inset(0 0 ${Math.max(0,full-h)}px 0)`;
+ // paper moves down as it prints; keep newest line near the slot: shift so visible part ends inside the wrap
+ const maxH=728; const shift=Math.max(0,h-maxH); rc.style.transform=`translateY(${-shift}px)`;
+ // printed rows: checks pop
+ els.forEach((id,k)=>{const s=at[k]; const kk=eb(p(t,s,s+.3)); const i=$(id).querySelector('i'); if(i){i.style.transform=`scale(${t<s?0:kk})`}});
+ $('t1').style.setProperty('--s',eio(p(t,STR,STR+.3)));
+ // drop: pay line pulse
+ const pu=p(t,DROP,DROP+.5); $('t3').style.transform=`scale(${1+.06*Math.sin(pu*Math.PI)})`; $('t3').style.transformOrigin='100% 50%';
+ // stamp slam
+ const sk=p(t,STAMP-.12,STAMP+.08); const st=$('stamp').style; st.opacity=t<STAMP-.12?0:cl(sk*1.6); st.transform=`rotate(-14deg) scale(${t<STAMP?1.7-.7*eio(sk):1})`; {const a=$('i5').getBoundingClientRect(), w=$('rwrap').getBoundingClientRect(), m=$('main').getBoundingClientRect(); const sc=m.width/1080; st.left=((w.left-m.left)/sc+160)+'px'; st.top=((a.top-m.top)/sc+10)+'px';}
+ const sh=t>=STAMP&&t<STAMP+.25?Math.sin((t-STAMP)*90)*6*(1-(t-STAMP)/.25):0; $('rwrap').style.transform=`translate(${sh}px,${sh*.6}px)`;
+ // subtle camera push over time
+ $('main').style.transform=`scale(${1+.03*eio(p(t,0,END))})`; $('main').style.transformOrigin='50% 60%';
+ const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ if(isE){$('eh').querySelectorAll('.ln>span').forEach((s,i)=>s.style.transform=`translateY(${(1-eo(p(t,END+i*.06,END+i*.06+.32)))*110}%)`);
+  ['e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.1*(i+1),END+0.1*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const q=p(t,END+0.5,END+1.0); $('e1').style.transform+=` scale(${1+0.03*Math.sin(q*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
