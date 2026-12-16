@@ -1,0 +1,258 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL52 (16.12) RENOVATION CONTRACTORS, code שיפוץ. Format 4 old→new told as a RENOVATION of the site:
+   NEW composition: LIGHT warm-concrete stage with faint blue blueprint dimension lines, LAPTOP + PHONE together (multi-device),
+   blue/white 'בשיפוץ' tape slaps across the old site, tape-stop, on the drop a PAINT ROLLER rolls down the laptop and paints the new site,
+   then a dolly: laptop recedes, phone comes to centre, before/after gallery scroll, WA tap + incoming quote request.
+   104 bpm: dusty lo-fi → tape stop → BRASS BREAKBEAT (big beat). Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#E9E6E0}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 30% at 80% 10%,rgba(255,255,255,.75),transparent 70%),radial-gradient(60% 35% at 15% 85%,rgba(63,149,246,.14),transparent 70%),linear-gradient(170deg,#F1EFEB,#E6E2DB 60%,#DDD8D0);color:#0B1324}
+.bp{position:absolute;inset:0;pointer-events:none;opacity:.55}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#0B1324}.stage>.logo .wm small{font-size:14px;color:#2563EB}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#3B4658;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#0B1324;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 14px 30px -12px rgba(11,19,36,.5)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:290px}
+.H{position:absolute;top:0;right:0;font:900 92px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap;color:#0B1324}
+.H .lt{font-weight:800;font-size:50px;display:block;margin-bottom:10px;color:#3B4658}
+.H em{font-style:normal;color:#2563EB}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:722px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;border-radius:99px;padding:13px 28px 13px 30px;font:600 32px/1 Heebo;box-shadow:0 14px 34px -14px rgba(37,99,235,.7)}
+.cp svg{width:42px;height:42px;color:#fff}.cp b{font-weight:900}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff!important;display:inline-block}
+/* laptop */
+#lap{position:absolute;left:100px;top:850px;width:880px;z-index:4;transform-origin:50% 100%}
+.lid{width:880px;height:560px;border-radius:30px 30px 8px 8px;background:#161A22;padding:18px;box-shadow:0 0 0 2px #2b3140 inset}
+.lscr{width:844px;height:524px;border-radius:12px;overflow:hidden;position:relative;background:#fff}
+.base{width:1000px;margin-left:-60px;height:30px;border-radius:0 0 40px 40px;background:linear-gradient(#C9CDD6,#9AA0AC);box-shadow:0 40px 60px -20px rgba(11,19,36,.45)}
+.base:before{content:"";display:block;width:160px;height:10px;margin:0 auto;border-radius:0 0 10px 10px;background:#8A909C}
+/* phone */
+#ph{position:absolute;left:66px;top:1010px;width:330px;height:670px;z-index:6;transform-origin:0 0}
+.phone{position:absolute;inset:0;border-radius:52px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:12px;box-shadow:0 50px 70px -26px rgba(11,19,36,.6),0 0 0 2px #2b3550 inset}
+.scr{width:306px;height:646px;border-radius:41px;overflow:hidden;position:relative;background:#fff}
+.notch{position:absolute;top:13px;left:50%;margin-left:-40px;width:80px;height:24px;border-radius:13px;background:#05070d;z-index:30}
+.lay{position:absolute;inset:0;overflow:hidden}
+.sb{position:absolute;top:0;left:0;right:0;height:46px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:10px 26px 0;direction:ltr;font:700 15px/1 Heebo}
+.sb .bat{width:22px;height:11px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+/* OLD site (both devices) */
+.old{background:#fff;font-family:'Times New Roman',Times,serif;color:#000}
+.o-top{background:linear-gradient(#8E9BAE,#5E6C82);color:#fff;text-align:center;border-bottom:3px double #444;font-weight:bold}
+.o-top small{display:block;font-family:Arial;color:#EEF;font-weight:normal}
+.o-links{background:#D6D6D6;font-family:Arial;color:#00E;text-align:center;border-bottom:1px solid #999}
+.o-links u{margin:0 4px}
+.o-mq{background:#FFFFC0;border:1px solid #CC9;color:#A00;font-weight:bold;font-family:Arial;text-align:center}
+.o-h{font-weight:bold;color:#800;text-align:center}
+.o-p{color:#222;text-align:justify}
+.o-th{display:flex;gap:6px;justify-content:center}
+.o-th i{border:2px solid #999;background:linear-gradient(135deg,#B9B2A8,#8C857A 50%,#A9A094);filter:blur(.7px)}
+.o-f{font-family:Arial;color:#00E;text-align:center}
+.o-cnt{margin:0 auto;border:1px solid #777;background:#000;color:#0F0;font-family:'Courier New',monospace;text-align:center;direction:ltr}
+/* desktop old sizes */
+#lold{position:absolute;inset:0}
+#lold .o-top{font-size:30px;padding:12px 0 8px}#lold .o-top small{font-size:14px}
+#lold .o-links{font-size:15px;padding:5px}
+#lold .cols{display:flex;gap:14px;padding:12px 16px}
+#lold .side{width:170px;flex:none;border:1px solid #999;background:#EEE;padding:8px;font:13px/1.7 Arial;color:#00E}
+#lold .main{flex:1}
+#lold .o-mq{font-size:15px;padding:4px;margin-bottom:8px}
+#lold .o-h{font-size:22px;margin:4px 0 6px}
+#lold .o-p{font-size:13px;line-height:1.4}
+#lold .o-th{margin:10px 0}#lold .o-th i{width:96px;height:66px}
+#lold .o-f{font-size:13px;margin-top:6px}
+#lold .o-cnt{width:170px;font-size:13px;margin-top:10px}
+/* phone old sizes */
+#pold .ov{position:absolute;top:46px;left:0;width:306px}
+#pold .sb{background:#E8E8E8;color:#222}
+#pold .o-top{font-size:16px;padding:7px 4px 5px}#pold .o-top small{font-size:9px}
+#pold .o-links{font-size:9.5px;padding:3px}
+#pold .o-body{padding:6px 7px}
+#pold .o-mq{font-size:9.5px;padding:2px;margin:4px 0}
+#pold .o-h{font-size:13px;margin:4px 0}
+#pold .o-p{font-size:9px;line-height:1.35}
+#pold .o-th{margin:6px 0}#pold .o-th i{width:44px;height:32px}
+#pold .o-f{font-size:9.5px;margin-top:4px}
+#pold .o-cnt{width:120px;font-size:9.5px;margin-top:8px}
+/* NEW site palette: ink #1E2124, deep teal #12404A, sand #D9B26F, concrete #F4F2EE */
+.nw{background:#F4F2EE;font-family:Heebo;color:#1E2124}
+.br{display:flex;align-items:center;gap:10px}.br i{border-radius:10px;background:#12404A;display:grid;place-items:center}.br i svg{display:block}
+.br b{font-weight:900;display:block;color:#12404A;letter-spacing:.01em}.br small{font-weight:600;display:block;color:#9A7434}
+.bwa{display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#073B1F;font-weight:800;border-radius:12px;white-space:nowrap}
+/* desktop new */
+#lnew{position:absolute;inset:0;z-index:5}
+#lnew .nav{display:flex;justify-content:space-between;align-items:center;padding:20px 30px}
+#lnew .br i{width:46px;height:46px}#lnew .br b{font-size:28px}#lnew .br small{font-size:13px;margin-top:4px}
+#lnew .menu{display:flex;gap:26px;font:700 16px/1 Heebo;color:#1E2124}
+#lnew .hero{display:flex;gap:26px;padding:4px 30px 0;align-items:stretch}
+#lnew .txt{flex:1;padding-top:16px}
+#lnew .txt h3{margin:0;font:900 44px/1.05 Heebo;color:#1E2124}#lnew .txt h3 em{font-style:normal;color:#12404A}
+#lnew .txt p{margin:14px 0 0;font:500 17px/1.5 Heebo;color:#4A5058}
+#lnew .bwa{margin-top:20px;font-size:17px;padding:15px 22px;width:270px}#lnew .bwa svg{width:22px;height:22px}
+#lnew .tg{display:flex;gap:8px;margin-top:16px}#lnew .tg span{font:700 13px/1 Heebo;background:#E7DCC6;color:#5E4720;padding:8px 11px;border-radius:99px}
+#lnew .pic{width:380px;height:330px;border-radius:22px;overflow:hidden;flex:none;position:relative}
+#lnew .pic svg{width:100%;height:100%;display:block}
+#lnew .strip{display:flex;gap:12px;padding:20px 30px 0}#lnew .strip div{flex:1;background:#fff;border-radius:14px;padding:14px;font:800 15px/1.2 Heebo;color:#12404A}
+#lnew .strip small{display:block;font:500 12.5px/1.3 Heebo;color:#666;margin-top:4px}
+/* phone new */
+#pnew{z-index:5}
+#pnew .sb{background:#F4F2EE;color:#1E2124}
+#pnew .nv{position:absolute;top:0;left:0;width:306px}
+#pnew .nav{padding:54px 16px 10px;display:flex;justify-content:space-between;align-items:center}
+#pnew .br i{width:36px;height:36px}#pnew .br b{font-size:22px}#pnew .br small{font-size:10.5px;margin-top:3px}
+.bg{width:20px;height:13px;border-top:2.5px solid #12404A;border-bottom:2.5px solid #12404A;position:relative}.bg:after{content:"";position:absolute;top:3px;left:0;right:0;border-top:2.5px solid #12404A}
+#pnew .hp{margin:0 10px;height:170px;border-radius:18px;overflow:hidden}#pnew .hp svg{width:100%;height:100%;display:block}
+#pnew h4{margin:0;padding:14px 16px 0;font:900 25px/1.08 Heebo}#pnew h4 em{font-style:normal;color:#12404A}
+#pnew .sec{padding:20px 16px 8px;font:900 19px/1 Heebo;display:flex;justify-content:space-between;align-items:baseline}#pnew .sec small{font:600 11px/1 Heebo;color:#9A7434}
+#pnew .ba{margin:0 10px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#pnew .ba figure{margin:0;height:128px;border-radius:12px;overflow:hidden;position:relative}#pnew .ba svg{width:100%;height:100%;display:block}
+#pnew .ba figcaption{position:absolute;right:7px;top:7px;font:800 11px/1 Heebo;padding:5px 8px;border-radius:99px;background:rgba(255,255,255,.92);color:#1E2124}
+#pnew .ba figure.a figcaption{background:#12404A;color:#fff}
+#pnew .cap{grid-column:1/3;font:700 12.5px/1 Heebo;color:#4A5058;padding:6px 2px 0}
+#pnew .lst{padding:6px 16px 0;display:flex;flex-direction:column;gap:7px}#pnew .lst div{background:#fff;border-radius:12px;padding:11px 12px;font:700 14px/1 Heebo;display:flex;gap:9px;align-items:center}
+#pnew .lst i{width:22px;height:22px;border-radius:50%;background:#12404A;flex:none}
+#pnew .fwa{position:absolute;left:12px;right:12px;bottom:14px;z-index:22;font-size:15px;padding:14px;box-shadow:0 10px 22px -8px rgba(7,59,31,.6)}#pnew .fwa svg{width:20px;height:20px}
+/* tape + roller */
+.tape{position:absolute;z-index:8;height:84px;width:1400px;left:-160px;display:flex;align-items:center;gap:40px;white-space:nowrap;overflow:hidden;font:900 40px/1 Heebo;color:#0B1324;background:repeating-linear-gradient(135deg,#FFFFFF 0 46px,#DDE9FB 46px 92px);border-top:5px solid #2563EB;border-bottom:5px solid #2563EB;box-shadow:0 18px 30px -14px rgba(11,19,36,.5);padding:0 30px}
+.tape span{display:inline-flex;align-items:center;gap:18px}.tape span:after{content:"";width:16px;height:16px;background:#2563EB;border-radius:50%}
+#roll{position:absolute;z-index:7;left:0;width:844px;height:0;pointer-events:none}
+#roll .cyl{position:absolute;left:-10px;right:-10px;top:-40px;height:56px;border-radius:28px;background:linear-gradient(#5FA2F8,#2563EB 55%,#1A47B8);box-shadow:0 10px 24px rgba(11,19,36,.45),inset 0 4px 0 rgba(255,255,255,.35)}
+#roll .cyl:after{content:"";position:absolute;inset:8px 20px;border-radius:20px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.18) 0 6px,transparent 6px 14px)}
+#roll .arm{position:absolute;left:50%;top:-14px;width:10px;height:150px;background:#9AA0AC;border-radius:5px;transform:translateX(-50%) rotate(14deg);transform-origin:50% 0}
+#roll .hd{position:absolute;left:50%;top:126px;width:34px;height:130px;margin-left:-4px;border-radius:14px;background:#0B1324;transform:rotate(14deg);transform-origin:50% -120px}
+#tap{position:absolute;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(37,99,235,.35);border:3px solid #fff;box-shadow:0 0 0 3px rgba(37,99,235,.6);z-index:40}
+#rip{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;border:3px solid #2563EB;z-index:40}
+#bub{position:absolute;right:70px;top:1180px;width:560px;z-index:12;background:#fff;color:#0B1324;border-radius:34px 34px 8px 34px;padding:26px 30px 20px;box-shadow:0 30px 60px -20px rgba(11,19,36,.45);border:1.5px solid #E1E5EC}
+#bub .who{display:flex;align-items:center;gap:12px;font:800 23px/1 Heebo;color:#128C4A;margin-bottom:12px}#bub .who svg{width:30px;height:30px;color:#25D366}
+#bub p{margin:0;font:600 32px/1.3 Heebo}#bub small{display:block;text-align:left;font:600 20px/1 Heebo;color:#6B7687;margin-top:10px;direction:ltr}
+.tag{position:absolute;z-index:9;font:900 38px/1 Heebo;padding:14px 26px;border-radius:99px;background:#0B1324;color:#fff;box-shadow:0 14px 30px -12px rgba(11,19,36,.5)}
+/* end card */
+#end{position:absolute;inset:0;z-index:20;display:none}
+#end .H{font-size:94px}
+#e1{position:absolute;right:90px;left:90px;top:840px;background:#0B1324;color:#fff;border-radius:40px;padding:42px 46px;box-shadow:0 40px 80px -30px rgba(11,19,36,.55)}
+#e1 .l{display:flex;align-items:center;gap:16px;font:700 40px/1.2 Heebo}#e1 .l svg{width:58px;height:58px;color:#25D366;flex:none}#e1 .l b{font-weight:900;color:#6FA8FF}
+#e1 .tel{display:block;font:900 118px/1 Heebo;direction:ltr;text-align:right;margin-top:24px;color:#fff;letter-spacing:-.01em}
+#e3{position:absolute;right:90px;top:1230px;display:flex;gap:16px}
+#e3 span{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1.5px solid #D5DAE3;font:800 34px/1 Heebo;padding:18px 26px;border-radius:99px;white-space:nowrap;color:#0B1324}
+#e3 span i{width:34px;height:34px;border-radius:50%;background:#2563EB;display:grid;place-items:center}#e3 span i svg{width:20px;height:20px}
+#e4{position:absolute;right:90px;top:1350px;font:600 30px/1.3 Heebo;color:#3B4658}
+</style></head><body>
+<div class="stage" id="stage">
+<svg class="bp" viewBox="0 0 1080 1920"><g stroke="#2563EB" stroke-width="1.4" fill="none" opacity=".35">
+ <path d="M60 790H1020M60 780v20M1020 780v20"/><path d="M40 830V1560M30 830h20M30 1560h20"/>
+ <rect x="700" y="1600" width="300" height="200" stroke-dasharray="6 8"/><path d="M700 1830h300M700 1820v20M1000 1820v20"/>
+ <circle cx="160" cy="250" r="60" stroke-dasharray="4 6"/><path d="M100 250h120M160 190v120"/>
+</g></svg>
+{{LOGO_L}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">סקיצה ראשונה בחינם</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">קבלני שיפוצים:</span></span><span class="ln"><span>שיפצתם מטבחים.</span></span><span class="ln"><span><em>והאתר?</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">עכשיו תורו של</span></span><span class="ln"><span><em>האתר שלכם.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">לקוח רואה מטבח ששיפצתם</span></span><span class="ln"><span><em>ומבקש הצעת מחיר.</em></span></span></div>
+</div>
+<div class="cp" id="cp">{{WA}}<span>שלחו <b>״שיפוץ״</b> ל־<span class="tel">058-7336636</span></span></div>
+
+<div id="lap"><div class="lid"><div class="lscr" id="lscr">
+ <div class="old" id="lold">
+  <div class="o-top">*** סרגל שיפוצים ובנייה ***<small>ברוכים הבאים לאתר הבית שלנו!!! עבודות שיפוץ כלליות</small></div>
+  <div class="o-links"><u>דף הבית</u>|<u>אודות</u>|<u>עבודות</u>|<u>מחירון</u>|<u>מאמרים</u>|<u>צור קשר</u></div>
+  <div class="cols"><div class="side">» דף הבית<br>» שיפוץ מטבחים<br>» שיפוץ אמבטיות<br>» ריצוף וחיפוי<br>» גבס וצבע<br>» גלריה<br>» צור קשר</div>
+  <div class="main"><div class="o-mq">~~ שיפוצים ברמה הגבוהה ביותר במחירים הוגנים ~~</div><div class="o-h">ברוכים הבאים</div>
+   <div class="o-p">אנו עוסקים בכל סוגי השיפוצים לדירות ולבתים פרטיים: שיפוץ מטבחים, שיפוץ חדרי אמבטיה, ריצוף, חיפוי, עבודות גבס, צבע ואינסטלציה. אנו מקפידים על עבודה נקייה ומסודרת ועל עמידה בלוחות זמנים. לפרטים נוספים ניתן למלא את טופס צור קשר באתר ונחזור אליכם בהקדם האפשרי.</div>
+   <div class="o-th"><i></i><i></i><i></i><i></i></div>
+   <div class="o-f"><u>לחצו כאן לטופס צור קשר</u> | <u>להורדת מחירון (PDF)</u></div>
+   <div class="o-cnt">VISITORS: 000871</div></div></div>
+ </div>
+ <div class="nw" id="lnew">
+  <div class="nav"><div class="br"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D9B26F" stroke-width="2.4" stroke-linecap="round"><path d="M3 18L18 3l3 3L6 21H3z"/><path d="M14 7l3 3M10 11l2 2M7 14l2 2"/></svg></i><div><b>סרגל</b><small>שיפוצים · פתח תקווה</small></div></div>
+   <div class="menu"><span>עבודות</span><span>שירותים</span><span>איך עובדים</span><span>צור קשר</span></div></div>
+  <div class="hero"><div class="pic">%%KIT_NEW%%</div>
+   <div class="txt"><h3>שיפוץ שמתחיל<br>בתוכנית <em>ונגמר<br>בזמן.</em></h3><p>מטבחים, אמבטיות ודירות שלמות. רואים עבודות אמיתיות ומקבלים הצעת מחיר מסודרת.</p>
+    <div class="bwa">{{WA}}<span>הצעת מחיר בוואטסאפ</span></div><div class="tg"><span>מטבחים</span><span>אמבטיות</span><span>דירות שלמות</span></div></div></div>
+  <div class="strip"><div>ביקור ומדידה<small>בבית שלכם</small></div><div>הצעת מחיר כתובה<small>מפורטת לפי סעיפים</small></div><div>לוח זמנים<small>מסוכם מראש</small></div></div>
+ </div>
+ <div id="roll"><div class="arm"></div><div class="hd"></div><div class="cyl"></div></div>
+</div></div><div class="base"></div></div>
+
+<div id="ph"><div class="phone"><div class="scr" id="scr"><div class="notch"></div>
+ <div class="lay old" id="pold"><div class="sb"><span>19:42</span><span class="bat"></span></div><div class="ov">
+  <div class="o-top">*** סרגל שיפוצים ***<small>ברוכים הבאים לאתר הבית שלנו!!!</small></div>
+  <div class="o-links"><u>דף הבית</u>|<u>אודות</u>|<u>עבודות</u>|<u>צור קשר</u></div>
+  <div class="o-body"><div class="o-mq">~~ שיפוצים ברמה הגבוהה ביותר ~~</div><div class="o-h">ברוכים הבאים</div>
+   <div class="o-p">אנו עוסקים בכל סוגי השיפוצים לדירות ולבתים פרטיים: שיפוץ מטבחים, שיפוץ חדרי אמבטיה, ריצוף, חיפוי, עבודות גבס, צבע ואינסטלציה. לפרטים נוספים ניתן למלא את טופס צור קשר באתר ונחזור אליכם בהקדם.</div>
+   <div class="o-th"><i></i><i></i><i></i><i></i></div><div class="o-f"><u>לחצו כאן לטופס צור קשר</u></div>
+   <div class="o-p" style="margin-top:6px">אנו עובדים באזור המרכז. שעות פעילות: א-ה. כל הזכויות שמורות © 2009</div>
+   <div class="o-cnt">VISITORS: 000871</div></div></div></div>
+ <div class="lay nw" id="pnew"><div class="sb"><span>19:42</span><span class="bat"></span></div>
+  <div class="nv" id="nv">
+   <div class="nav"><div class="br"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9B26F" stroke-width="2.4" stroke-linecap="round"><path d="M3 18L18 3l3 3L6 21H3z"/><path d="M14 7l3 3M10 11l2 2M7 14l2 2"/></svg></i><div><b>סרגל</b><small>שיפוצים · פתח תקווה</small></div></div><span class="bg"></span></div>
+   <div class="hp">%%KIT_NEW%%</div>
+   <h4>שיפוץ שמתחיל בתוכנית<br><em>ונגמר בזמן.</em></h4>
+   <div class="sec">לפני ואחרי<small>מטבח · פתח תקווה</small></div>
+   <div class="ba"><figure>%%KIT_OLD%%<figcaption>לפני</figcaption></figure><figure class="a">%%KIT_NEW%%<figcaption>אחרי</figcaption></figure><div class="cap">כאן ייכנסו התמונות של העבודות שלכם</div></div>
+   <div class="sec">איך עובדים</div>
+   <div class="lst"><div><i></i>ביקור ומדידה בבית</div><div><i></i>הצעת מחיר כתובה</div><div><i></i>לוח זמנים מסוכם</div></div>
+  </div>
+  <div class="bwa fwa" id="wa">{{WA}}<span>הצעת מחיר בוואטסאפ</span></div>
+ </div>
+ <div id="tap"></div><div id="rip"></div>
+</div></div></div>
+
+<div class="tape" id="tp1"><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span></div>
+<div class="tape" id="tp2"><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span><span>בשיפוץ</span></div>
+
+<div id="bub"><div class="who">{{WA}}<span>הודעה חדשה מלקוח</span></div><p>היי, ראיתי את המטבח בפתח תקווה. אפשר הצעת מחיר לשיפוץ אמבטיה?</p><small>19:43</small></div>
+</div>
+
+<div id="end">
+ <div class="hl"><div class="H" id="eh"><span class="ln"><span class="lt">קבלני שיפוצים:</span></span><span class="ln"><span>תראו סקיצה של האתר</span></span><span class="ln"><span><em>לפני</em> שאתם משלמים.</span></span></div></div>
+ <div id="e1"><div class="l">{{WA}}<span>שלחו <b>״שיפוץ״</b> בוואטסאפ</span></div><span class="tel">058-7336636</span></div>
+ <div id="e3"><span><i>{{CKB}}</i>סקיצה ראשונה בחינם</span><span><i>{{CKB}}</i>מחיר קבוע: 2,900 ₪</span></div>
+ <div id="e4">שולחים מילה אחת ← מקבלים סקיצה של האתר שלכם</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/104, g=b=>b*B; const END=g(20); const T=END+3.2; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const TP1=g(1), TP2=g(2), DROP=g(7), RE=g(9), DOL=g(10), S1=g(11.5), S2=g(13), TAP=g(15), BUB=g(15.5);
+window.render=function(t){
+ lines('h1',0,DROP-0.14,true,t); lines('h2',DROP,TAP-0.14,false,t); lines('h3',TAP,END-0.2,false,t);
+ // tapes slap on beats 3 and 4, tear off on the drop
+ [['tp1',TP1,-7,1020,1],['tp2',TP2,6,1250,-1]].forEach(([id,s,rot,top,d])=>{const k=eb(p(t,s,s+.22)); const off=eio(p(t,DROP,DROP+.35)); const st=$(id).style;
+  st.top=top+'px'; st.opacity=t<s?0:1; st.transform=`translateX(${(1-k)*900*d+off*-1400*d}px) rotate(${rot+(1-k)*4*d}deg) scale(${1.15-.15*k})`});
+ //=t<g(3)?0:cl(eb(p(t,g(3),g(3)+.3))*1.4)*(1-eio(p(t,DROP-.2,DROP+.1))); //=`scale(${.8+.2*eb(p(t,g(3),g(3)+.3))})`;
+ // devices: subtle rise at frame 0; shake on each tape slap
+ const rise=eo(p(t,0,.45)); const sh=(s)=>{const q=p(t,s,s+.25);return q>0&&q<1?Math.sin(q*Math.PI*6)*(1-q)*6:0};
+ const dol=eio(p(t,DOL,DOL+.55));
+ const zin=1-eo(p(t,0,.6)); $('lap').style.transform=`translateY(${(1-rise)*40+sh(TP1)+sh(TP2)}px) translateX(${dol*120}px) scale(${(1-.18*dol)*(1+.14*zin)})`; $('lap').style.opacity=1-.75*dol; $('lap').style.filter=`blur(${dol*4}px)`;
+ const pz=1+dol*.25;
+ $('ph').style.transform=`translate(${dol*(540-165*1.25-66)}px,${(1-rise)*60-dol*(1010-806)}px) scale(${pz})`;
+ // roller paints the laptop from the top (DROP → RE)
+ const r=eio(p(t,DROP,RE)); const H=524; const y=r*(H+60)-20;
+ $('lnew').style.clipPath=`inset(0 0 ${t<DROP?100:Math.max(0,100-(y/H)*100)}% 0)`; $('lnew').style.visibility=t<DROP?'hidden':'visible';
+ $('roll').style.top=y+'px'; $('roll').style.opacity=t<DROP-.1||t>RE+.2?0:1;
+ // phone flips to new on the drop (paint from top too, slightly delayed)
+ const r2=eio(p(t,DROP+.15,DROP+.15+B*1.5)); $('pnew').style.clipPath=`inset(0 0 ${t<DROP?100:100-r2*100}% 0)`; $('pnew').style.visibility=t<DROP?'hidden':'visible';
+ // phone scroll
+ const s1=eio(p(t,S1,S1+.6))*175, s2=0; $('nv').style.transform=`translateY(${-(s1+s2)}px)`;
+ // tap
+ const wr=$('wa').getBoundingClientRect(), o=$('scr').getBoundingClientRect(); const sc=o.width/306;
+ const cx=(wr.left+wr.width*.4-o.left)/sc, cy=(wr.top+wr.height/2-o.top)/sc;
+ $('tap').style.left=cx+'px'; $('tap').style.top=cy+'px'; $('rip').style.left=cx+'px'; $('rip').style.top=cy+'px';
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*10})`;
+ $('wa').style.transform=`scale(${1-0.06*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const bb=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=t<BUB?0:cl(bb*1.5); $('bub').style.transform=`translateY(${(1-bb)*50}px) scale(${.9+.1*bb})`;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ if(isE){$('eh').querySelectorAll('.ln>span').forEach((s,i)=>s.style.transform=`translateY(${(1-eo(p(t,END+i*.06,END+i*.06+.32)))*110}%)`);
+  ['e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.1*(i+1),END+0.1*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.5,END+1.0); $('e1').style.transform+=` scale(${1+0.03*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
