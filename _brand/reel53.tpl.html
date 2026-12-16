@@ -1,0 +1,172 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL53 (16.12) DENTAL CLINICS × RESERVISTS, code מילואים. Format 11 'wrong belief': "לא צריך אתר של 10,000 ₪".
+   NEW composition: GIANT TYPOGRAPHY first (a huge price that is struck and ROLLS DOWN digit by digit 10,000 → 2,900 → 2,600),
+   then the price shrinks into a badge and a phone rises with a dental concept, 3 'what you get' chips pop on the beat, WA tap + bubble.
+   Deep navy with a big blue glow + horizontal scan lines (no grid floor). 110 bpm cinematic pizzicato → orchestral pop. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#060B17}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(55% 32% at 50% 52%,rgba(37,99,235,.42),transparent 70%),radial-gradient(40% 20% at 85% 8%,rgba(63,149,246,.25),transparent 70%),#060B17;color:#fff}
+.stage:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.028) 0 2px,transparent 2px 12px);pointer-events:none}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#fff}.stage>.logo .wm small{font-size:14px;color:#6FA8FF}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.75);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.7);color:#E6F0FF;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:260px}
+.H{position:absolute;top:0;right:0;font:900 92px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:50px;display:block;margin-bottom:10px;color:#BFD6FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.55)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:1400px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;border-radius:99px;padding:14px 28px 14px 30px;font:600 33px/1 Heebo;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.cp svg{width:42px;height:42px;color:#fff}.cp b{font-weight:900}.cp .tel{font:900 41px/1 Heebo;direction:ltr;color:#fff!important;display:inline-block}
+/* giant price */
+#pr{position:absolute;left:0;right:0;top:890px;height:420px;z-index:6;transform-origin:50% 50%}
+.num{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center;align-items:flex-start;direction:ltr;font:900 250px/1 Heebo;letter-spacing:-.04em;color:#fff;filter:drop-shadow(0 0 40px rgba(63,149,246,.55))}
+.num .cur{font-size:120px;margin:34px 0 0 22px;color:#BFD6FF}
+.dg{display:inline-block;height:250px;overflow:hidden;position:relative}
+.dg>span{display:block}
+.dg>span>i{display:block;height:250px;font-style:normal}
+.com{display:inline-block}
+#strike{position:absolute;left:170px;right:170px;top:122px;height:18px;border-radius:9px;background:#3F95F6;box-shadow:0 0 24px #3F95F6;transform-origin:100% 50%;z-index:7}
+.cap{position:absolute;left:0;right:0;top:290px;text-align:center;font:800 54px/1 Heebo;color:#BFD6FF}
+.cap b{color:#fff;font-weight:900}
+/* badge (price shrinks into it) */
+#bd{position:absolute;right:90px;top:760px;z-index:9;background:rgba(9,15,30,.85);border:1.5px solid rgba(63,149,246,.6);border-radius:30px;padding:22px 30px;box-shadow:0 0 50px rgba(63,149,246,.35)}
+#bd small{display:block;font:700 28px/1 Heebo;color:#BFD6FF}#bd b{display:block;font:900 86px/1 Heebo;margin-top:10px;direction:rtl}#bd s{font:600 30px/1 Heebo;color:rgba(255,255,255,.55);display:block;margin-top:8px}
+/* phone */
+#ph{position:absolute;left:60px;top:720px;width:420px;height:860px;z-index:5;transform-origin:0 0}
+.phone{position:absolute;inset:0;border-radius:60px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:13px;box-shadow:0 60px 80px -30px rgba(0,0,0,.8),0 0 70px rgba(63,149,246,.3),0 0 0 2px #2b3550 inset}
+.scr{width:394px;height:834px;border-radius:48px;overflow:hidden;position:relative;background:#FBFAF8}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:30}
+.sb{position:absolute;top:0;left:0;right:0;height:52px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 16px/1 Heebo;background:#FBFAF8;color:#1F3B2F}
+.sb .bat{width:24px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+.nv{position:absolute;top:0;left:0;width:394px;font-family:Heebo;color:#1F3B2F}
+.nav{padding:62px 20px 10px;display:flex;justify-content:space-between;align-items:center}
+.br{display:flex;align-items:center;gap:10px}.br i{width:42px;height:42px;border-radius:50%;background:#1F3B2F;display:grid;place-items:center}
+.br b{font:900 27px/1 Heebo;display:block}.br small{font:600 12px/1 Heebo;display:block;margin-top:4px;color:#B5674A}
+.bg{width:22px;height:14px;border-top:2.5px solid #1F3B2F;border-bottom:2.5px solid #1F3B2F;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #1F3B2F}
+.hp{margin:0 12px;height:200px;border-radius:22px;overflow:hidden}.hp svg{width:100%;height:100%;display:block}
+.nv h4{margin:0;padding:16px 20px 0;font:900 30px/1.08 Heebo}.nv h4 em{font-style:normal;color:#B5674A}
+.nv p{margin:8px 0 0;padding:0 20px;font:500 15.5px/1.45 Heebo;color:#4D5B53}
+.hrs{margin:14px 20px 0;background:#fff;border-radius:16px;padding:13px 14px;display:flex;justify-content:space-between;align-items:center;font:700 15px/1 Heebo}
+.hrs span{display:inline-flex;align-items:center;gap:8px}.hrs span:before{content:"";width:9px;height:9px;border-radius:50%;background:#2FA36B}
+.hrs u{text-decoration:none;direction:ltr;color:#4D5B53}
+.sv{padding:16px 20px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.sv div{background:#F3E6DD;border-radius:14px;padding:13px 12px;font:800 15px/1.2 Heebo;color:#1F3B2F}.sv small{display:block;font:500 12px/1.3 Heebo;color:#6B5A50;margin-top:4px}
+.fwa{position:absolute;left:14px;right:14px;bottom:16px;z-index:22;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 22px -8px rgba(7,59,31,.6)}.fwa svg{width:22px;height:22px}
+/* chips */
+.gc{position:absolute;right:90px;z-index:8;display:inline-flex;align-items:center;gap:14px;background:rgba(9,15,30,.85);border:1.5px solid rgba(255,255,255,.2);font:800 36px/1 Heebo;padding:18px 26px;border-radius:99px;white-space:nowrap}
+.gc i{width:38px;height:38px;border-radius:50%;background:#2563EB;display:grid;place-items:center;box-shadow:0 0 16px rgba(63,149,246,.7)}.gc i svg{width:22px;height:22px}
+#tap{position:absolute;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgba(255,255,255,.45);border:3px solid #fff;z-index:40}
+#rip{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;border:3px solid #fff;z-index:40}
+#bub{position:absolute;right:60px;top:1150px;width:540px;z-index:12;background:#fff;color:#0B1324;border-radius:34px 34px 8px 34px;padding:24px 28px 18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+#bub .who{display:flex;align-items:center;gap:12px;font:800 23px/1 Heebo;color:#128C4A;margin-bottom:12px}#bub .who svg{width:30px;height:30px;color:#25D366}
+#bub p{margin:0;font:600 31px/1.3 Heebo}#bub small{display:block;text-align:left;font:600 20px/1 Heebo;color:#6B7687;margin-top:10px;direction:ltr}
+/* end */
+#end{position:absolute;inset:0;z-index:20;display:none}
+#end .H{font-size:96px}
+#e1{position:absolute;right:90px;left:90px;top:860px;background:#fff;color:#0B1324;border-radius:40px;padding:42px 46px;box-shadow:0 0 80px rgba(63,149,246,.35)}
+#e1 .l{display:flex;align-items:center;gap:16px;font:700 40px/1.2 Heebo}#e1 .l svg{width:58px;height:58px;color:#25D366;flex:none}#e1 .l b{font-weight:900;color:#2563EB}
+#e1 .tel{display:block;color:#0B1324!important;font:900 118px/1 Heebo;direction:ltr;text-align:right;margin-top:24px;letter-spacing:-.01em}
+#e3{position:absolute;right:90px;top:1250px;display:flex;gap:16px}
+#e3 span{display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.6);font:800 34px/1 Heebo;padding:18px 26px;border-radius:99px;white-space:nowrap}
+#e3 span i{width:34px;height:34px;border-radius:50%;background:#2563EB;display:grid;place-items:center}#e3 span i svg{width:20px;height:20px}
+#e4{position:absolute;right:90px;top:1370px;font:600 30px/1.35 Heebo;color:rgba(255,255,255,.85)}
+</style></head><body>
+<div class="stage" id="stage">
+{{LOGO_W}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">במילואים? אתר ב־2,600 ₪</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">מרפאות שיניים:</span></span><span class="ln"><span>לא צריך אתר</span></span><span class="ln"><span>של <em>10,000 ₪.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">מחיר קבוע לאתר מלא.</span></span><span class="ln"><span>ובמילואים?</span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">וגם בן/בת הזוג:</span></span><span class="ln"><span>אתר ב־<em>2,600 ₪.</em></span></span></div>
+ <div class="H" id="h4"><span class="ln"><span class="lt">המרפאה סגורה. האתר לא.</span></span><span class="ln"><span>בקשת תור <em>ב־21:15.</em></span></span></div>
+</div>
+<div id="pr"><div class="num" id="num"><span class="dg" id="d0"><span></span></span><span class="dg" id="d1"><span></span></span><span class="com">,</span><span class="dg" id="d2"><span></span></span><span class="dg" id="d3"><span></span></span><span class="dg" id="d4"><span></span></span><span class="cur">₪</span></div>
+ <div id="strike"></div><div class="cap" id="cap">מחיר קבוע · <b>אתר מלא</b></div></div>
+<div id="bd"><small>במילואים</small><b>2,600 ₪</b><s style="text-decoration:none">במקום <span style="text-decoration:line-through">2,900 ₪</span></s></div>
+<div class="gc" id="g1" style="top:1010px"><i>{{CKB}}</i>עיצוב אישי</div>
+<div class="gc" id="g2" style="top:1110px"><i>{{CKB}}</i>תור בוואטסאפ</div>
+<div class="gc" id="g3" style="top:1210px"><i>{{CKB}}</i>נגישות לפי התקן</div>
+<div id="ph"><div class="phone"><div class="scr" id="scr"><div class="notch"></div><div class="sb"><span>21:15</span><span class="bat"></span></div>
+ <div class="nv" id="nv">
+  <div class="nav"><div class="br"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F3E6DD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-2 0-3.5 1.6-3.5 4 0 3 1.5 4.5 2 7 .5 2.5.8 7 2.5 7s1.6-4 2.2-5.5c.3-.8 1.3-.8 1.6 0 .6 1.5.5 5.5 2.2 5.5s2-4.5 2.5-7c.5-2.5 2-4 2-7 0-2.4-1.5-4-3.5-4-1.6 0-2.6 1-4 1s-2.4-1-4-1z"/></svg></i><div><b>פנינה</b><small>מרפאת שיניים · רמת גן</small></div></div><span class="bg"></span></div>
+  <div class="hp"><svg viewBox="0 0 370 200" preserveAspectRatio="xMidYMid slice"><rect width="370" height="200" fill="#1F3B2F"/><circle cx="300" cy="40" r="90" fill="#2A4A3C"/><circle cx="60" cy="190" r="70" fill="#F2B28C" opacity=".85"/>
+   <g transform="translate(150 40)"><rect x="0" y="40" width="170" height="80" rx="40" fill="#FBFAF8"/><rect x="40" y="0" width="90" height="60" rx="12" fill="#F3E6DD"/><path d="M60 30h50M85 10v40" stroke="#1F3B2F" stroke-width="7" stroke-linecap="round"/><circle cx="30" cy="80" r="14" fill="#1F3B2F"/></g>
+   <path d="M40 60c10-14 30-14 40 0 6 9 4 22-1 34-3 8-5 26-11 26s-5-12-8-18c-3 6-2 18-8 18s-8-18-11-26c-5-12-7-25-1-34z" fill="#FBFAF8" transform="translate(10 0)"/></svg></div>
+  <h4>בדיקה, צילום ושיננית,<br><em>בלי לחכות על הקו.</em></h4>
+  <p>מרפאה משפחתית ברמת גן. שולחים בקשה בוואטסאפ ומקבלים אישור בבוקר.</p>
+  <div class="hrs"><span>שעות קבלה</span><u>08:00–19:00</u></div>
+  <div class="sv"><div>בדיקה וצילום<small>תור ראשון</small></div><div>שיננית<small>ניקוי אבנית</small></div><div>ילדים<small>מגיל 3</small></div><div>הלבנה<small>בתיאום מראש</small></div></div>
+ </div>
+ <div class="fwa" id="wa">{{WA}}<span>קביעת תור בוואטסאפ</span></div>
+ <div id="tap"></div><div id="rip"></div>
+</div></div></div>
+<div class="cp" id="cp">{{WA}}<span>שלחו <b>״מילואים״</b> ל־<span class="tel">058-7336636</span></span></div>
+<div id="bub"><div class="who">{{WA}}<span>הודעה חדשה ממטופלת</span></div><p>היי, אפשר לקבוע בדיקה ושיננית לשבוע הבא?</p><small>21:15</small></div>
+</div>
+<div id="end">
+ <div class="hl"><div class="H" id="eh"><span class="ln"><span class="lt">רופאות ורופאי שיניים במילואים:</span></span><span class="ln"><span>אתר מלא</span></span><span class="ln"><span>ב־<em>2,600 ₪.</em></span></span></div></div>
+ <div id="e1"><div class="l">{{WA}}<span>שלחו <b>״מילואים״</b> בוואטסאפ</span></div><span class="tel">058-7336636</span></div>
+ <div id="e3"><span><i>{{CKB}}</i>סקיצה ראשונה בחינם</span><span><i>{{CKB}}</i>בלי התחייבות</span></div>
+ <div id="e4">2,600 ₪ במקום 2,900 ₪, גם לבני/בנות הזוג. תודה שאתם שם.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/110, g=b=>b*B; const END=g(20); const T=END+3.2; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// digits: 5 slots. states: 10,000 -> 02,900 (leading slot hidden) -> 02,600
+const ST=[[1,0,0,0,0],[0,2,9,0,0],[0,2,6,0,0]];
+// each slot is a vertical strip of digits; we roll from value a to b (downwards: higher digits scroll up out)
+const strips=[0,1,2,3,4].map(k=>{const sp=$('d'+k).firstElementChild; let h=''; for(let d=0;d<=9;d++)h+=`<i>${d}</i>`; sp.innerHTML=h; return sp});
+const STK=g(1), R1=g(2), R1E=g(4.5), CAPT=g(5), Q=g(6), DROP=g(8), MOV=g(10), C1=g(11), C2=g(12), C3=g(13), TAP=g(15), BUB=g(15.5);
+function setDigits(t){
+ // roll 1: 10,000 -> 2,900 during R1..R1E, staggered per slot; roll 2: 2,900 -> 2,600 on DROP
+ for(let k=0;k<5;k++){
+  const a=ST[0][k], b=ST[1][k], c=ST[2][k];
+  const k1=eio(p(t,R1+k*.12,R1E-.4+k*.1)); let v=a+(b-a)*k1;
+  if(t>=DROP){v=c;}
+  strips[k].style.transform=`translateY(${-v*250}px)`;
+ }
+ // leading '1' slot collapses as it reaches 0
+ const lead=eio(p(t,R1,R1+.5)); $('d0').style.width=((1-lead)*140)+'px'; $('d0').style.opacity=1-lead;
+}
+window.render=function(t){
+ lines('h1',0,Q-0.14,true,t); lines('h2',Q,DROP-0.14,false,t); lines('h3',DROP,MOV-0.14,false,t); lines('h4',MOV,END-0.2,false,t);
+ setDigits(t);
+ // strike: on beat 1 across 10,000; disappears as digits roll; again on 2,900 at beat 7.5, gone at drop
+ const s1=0; const s2=t<DROP?eo(p(t,g(7),g(7)+.25)):0;
+ $('strike').style.transform=`scaleX(${Math.max(s1,s2)})`; $('strike').style.opacity=Math.max(s1,s2)>0?1:0;
+ $('cap').style.opacity=t<CAPT?0:eo(p(t,CAPT,CAPT+.3))*(1-eio(p(t,g(7),g(7)+.2)));
+ // price zoom: punch on drop, then shrink + fly to badge at MOV
+ const pun=Math.sin(p(t,DROP,DROP+.3)*Math.PI)*.08; const mv=eio(p(t,MOV,MOV+.5));
+ const z0=1+.04*Math.sin(t*2.2)*(1-mv);
+ $('pr').style.transform=`translate(${mv*260}px,${-mv*150}px) scale(${(1+pun)*z0*(1-.7*mv)})`; $('pr').style.opacity=1-p(t,MOV+.25,MOV+.45);
+ $('num').style.color=t>=DROP?'#6FB0FF':'#fff';
+ {const k=eio(p(t,MOV,MOV+.5)); $('cp').style.transformOrigin='100% 50%'; $('cp').style.transform=`scale(${1-.17*k})`;}
+ const bdk=eb(p(t,MOV+.3,MOV+.6)); $('bd').style.opacity=t<MOV+.3?0:cl(bdk*1.4); $('bd').style.transform=`scale(${.7+.3*bdk})`;
+ // phone rises
+ const pk=eo(p(t,MOV,MOV+.6)); $('ph').style.transform=`translateY(${(1-pk)*1400}px) rotate(${(1-pk)*-6}deg) scale(.9)`; $('ph').style.visibility=t<MOV?'hidden':'visible';
+ [['g1',C1],['g2',C2],['g3',C3]].forEach(([id,s])=>{const k=eb(p(t,s,s+.3)); const st=$(id).style; st.opacity=t<s?0:cl(k*1.4)*(1-eio(p(t,TAP-.3,TAP))); st.transform=`translateX(${(1-k)*-80}px)`});
+ const sc=eio(p(t,g(13.5),g(14.3)))*130; $('nv').style.transform=`translateY(${-sc}px)`;
+ const wr=$('wa').getBoundingClientRect(), o=$('scr').getBoundingClientRect();
+ const cx=wr.left+wr.width*.42-o.left, cy=wr.top+wr.height/2-o.top;
+ $('tap').style.left=cx+'px'; $('tap').style.top=cy+'px'; $('rip').style.left=cx+'px'; $('rip').style.top=cy+'px';
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('wa').style.transform=`scale(${1-0.06*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const bb=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=t<BUB?0:cl(bb*1.5); $('bub').style.transform=`translateY(${(1-bb)*50}px) scale(${.9+.1*bb})`;
+ const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ if(isE){$('eh').querySelectorAll('.ln>span').forEach((s,i)=>s.style.transform=`translateY(${(1-eo(p(t,END+i*.06,END+i*.06+.32)))*110}%)`);
+  ['e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.1*(i+1),END+0.1*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.5,END+1.0); $('e1').style.transform+=` scale(${1+0.03*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
