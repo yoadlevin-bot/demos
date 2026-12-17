@@ -1,0 +1,149 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL54 (17.12) INSURANCE AGENTS × YEAR-END 1,000 ₪, code 'מבצע'. Format 2 build, NEW composition: EXPLODED ISOMETRIC PHONE —
+   the site arrives as 4 floating glass layers (colors, headline, services, WhatsApp) stacked above an empty phone, one per beat;
+   on the drop the stack collapses into the phone and it swings flat to face the camera; WA tap + client bubble. LIGHT paper stage with a
+   fine blue grid. 96 bpm reggaeton-pop (dembow). Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#EEF3FA}
+.stage{position:absolute;inset:0;overflow:hidden;color:#0B1324;background:radial-gradient(50% 30% at 45% 62%,rgba(63,149,246,.22),transparent 70%),linear-gradient(rgba(37,99,235,.07) 1.5px,transparent 1.5px) 0 0/60px 60px,linear-gradient(90deg,rgba(37,99,235,.07) 1.5px,transparent 1.5px) 0 0/60px 60px,#F4F7FC}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#0B1324}.stage>.logo .wm small{font-size:14px;color:#2563EB}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#4A5568;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#fff;border:1.5px solid rgba(37,99,235,.45);color:#0B1324;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 10px 30px -12px rgba(37,99,235,.4)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#2563EB;box-shadow:0 0 10px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 96px/1.02 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:50px;display:block;margin-bottom:10px;color:#2B3A55}
+.H em{font-style:normal;color:#2563EB}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:1450px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;border-radius:99px;padding:14px 28px 14px 30px;font:600 33px/1 Heebo;box-shadow:0 14px 40px -10px rgba(37,99,235,.6)}
+.cp svg{width:42px;height:42px;color:#fff}.cp b{font-weight:900}.cp .tel{font:900 41px/1 Heebo;direction:ltr;color:#fff!important;display:inline-block}
+/* iso rig */
+#iso{position:absolute;left:0;top:0;width:1080px;height:1920px;perspective:2600px;perspective-origin:45% 55%;z-index:5}
+#rig{position:absolute;left:250px;top:770px;width:420px;height:860px;transform-style:preserve-3d;transform-origin:50% 50%}
+.phone{position:absolute;inset:0;border-radius:60px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);box-shadow:0 0 0 2px #2b3550 inset}
+.phone .scr0{position:absolute;left:13px;top:13px;width:394px;height:834px;border-radius:48px;background:#E9EDF3;overflow:hidden}
+.phone .scr0 i{position:absolute;left:24px;right:24px;height:16px;border-radius:8px;background:#D5DBE5}
+.shadow{position:absolute;left:-40px;right:-40px;top:-30px;bottom:-30px;border-radius:80px;background:rgba(11,19,36,.28);filter:blur(30px);transform:translateZ(-40px)}
+.lay{position:absolute;left:13px;top:13px;width:394px;height:834px;border-radius:48px;overflow:hidden;transform-origin:50% 50%}
+.lay .glass{position:absolute;inset:0;border-radius:48px;border:2px solid rgba(37,99,235,.55);background:rgba(255,255,255,.08);box-shadow:0 0 30px rgba(63,149,246,.35)}
+.lay .in{position:absolute;left:0;top:0;width:394px}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:30}
+/* concept: צל – סוכנות ביטוח, נתניה */
+.l1{background:#FFF7F0}
+.hp{position:absolute;left:12px;right:12px;top:118px;height:250px;border-radius:24px;overflow:hidden}.hp svg{width:100%;height:100%;display:block}
+.nav{position:absolute;left:0;right:0;top:52px;padding:0 20px;height:56px;display:flex;justify-content:space-between;align-items:center;font-family:Heebo;color:#1D2433}
+.br{display:flex;align-items:center;gap:10px}.br i{width:42px;height:42px;border-radius:12px;background:#1D2433;display:grid;place-items:center}
+.br b{font:900 27px/1 Heebo;display:block}.br small{font:600 12px/1 Heebo;display:block;margin-top:4px;color:#E5603F}
+.bg{width:22px;height:14px;border-top:2.5px solid #1D2433;border-bottom:2.5px solid #1D2433;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #1D2433}
+.h4{position:absolute;right:20px;left:20px;top:386px;font:900 27px/1.12 Heebo;color:#1D2433}.h4 em{font-style:normal;color:#E5603F}
+.p4{position:absolute;right:20px;left:20px;top:462px;font:500 15.5px/1.45 Heebo;color:#5A6273}
+.sv{position:absolute;left:20px;right:20px;top:540px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.sv div{background:#fff;border-radius:16px;padding:14px 8px 12px;text-align:center;font:800 15px/1.2 Heebo;color:#1D2433;box-shadow:0 8px 18px -12px rgba(29,36,51,.5)}
+.sv svg{width:34px;height:34px;display:block;margin:0 auto 8px}
+.sv2{top:650px;grid-template-columns:1fr}
+.sv2 div{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;text-align:right;font-size:15px}.sv2 div small{font:600 13px/1 Heebo;color:#E5603F}
+.fwa{position:absolute;left:14px;right:14px;bottom:18px;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 18px/1 Heebo;padding:17px;border-radius:14px;box-shadow:0 10px 22px -8px rgba(7,59,31,.6)}.fwa svg{width:22px;height:22px}
+/* layer labels */
+.lb{position:absolute;right:36px;z-index:8;display:inline-flex;align-items:center;gap:14px;background:#fff;border:1.5px solid rgba(37,99,235,.35);font:800 34px/1 Heebo;padding:16px 24px;border-radius:99px;white-space:nowrap;box-shadow:0 12px 30px -14px rgba(11,19,36,.35)}
+.lb i{width:42px;height:42px;border-radius:50%;background:#2563EB;color:#fff;display:grid;place-items:center;font:900 22px/1 Heebo;font-style:normal}
+#tap{position:absolute;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:rgba(255,255,255,.5);border:3px solid #fff;box-shadow:0 0 0 2px rgba(11,19,36,.25);z-index:40}
+#rip{position:absolute;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;border:3px solid #fff;z-index:40}
+#bub{position:absolute;right:50px;top:1210px;width:470px;z-index:12;background:#fff;color:#0B1324;border-radius:34px 34px 34px 8px;padding:22px 26px 16px;box-shadow:0 30px 60px -20px rgba(11,19,36,.45);border:1.5px solid rgba(37,99,235,.15)}
+#bub .who{display:flex;align-items:center;gap:12px;font:800 22px/1 Heebo;color:#128C4A;margin-bottom:10px}#bub .who svg{width:28px;height:28px;color:#25D366}
+#bub p{margin:0;font:600 30px/1.3 Heebo}#bub small{display:block;text-align:left;font:600 20px/1 Heebo;color:#6B7687;margin-top:8px;direction:ltr}
+/* end */
+#end{position:absolute;inset:0;z-index:20;display:none}
+#e1{position:absolute;right:90px;left:90px;top:800px;background:#0B1324;color:#fff;border-radius:40px;padding:42px 46px;box-shadow:0 40px 80px -30px rgba(37,99,235,.7)}
+#e1 .l{display:flex;align-items:center;gap:16px;font:700 40px/1.2 Heebo}#e1 .l svg{width:58px;height:58px;color:#25D366;flex:none}#e1 .l b{font-weight:900;color:#6FB0FF}
+#e1 .tel{display:block;color:#fff!important;font:900 118px/1 Heebo;direction:ltr;text-align:right;margin-top:24px;letter-spacing:-.01em}
+#e3{position:absolute;right:90px;top:1190px;display:flex;gap:16px}
+#e3 span{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1.5px solid rgba(37,99,235,.45);font:800 34px/1 Heebo;padding:18px 26px;border-radius:99px;white-space:nowrap}
+#e3 span i{width:34px;height:34px;border-radius:50%;background:#2563EB;display:grid;place-items:center}#e3 span i svg{width:20px;height:20px}
+#e4{position:absolute;right:90px;top:1300px;font:700 42px/1.35 Heebo;color:#0B1324}#e4 b{color:#2563EB;font-weight:900}#e4 s{text-decoration-color:#2563EB;text-decoration-thickness:3px}
+</style></head><body>
+<div class="stage" id="stage">
+{{LOGO_L}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">במקום <s style="text-decoration-thickness:3px;text-decoration-color:#2563EB">2,900 ₪</s> · עד 31.12</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">סוכני ביטוח:</span></span><span class="ln"><span>אתר מלא</span></span><span class="ln"><span>ב־<em>1,000 ₪.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">בונים שכבה אחרי שכבה.</span></span><span class="ln"><span>סקיצה ראשונה</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">ככה משלמים:</span></span><span class="ln"><span>מקדמה <em>300 ₪.</em></span></span><span class="ln"><span style="font-size:62px">השאר כשאתם מרוצים.</span></span></div>
+ <div class="H" id="h4"><span class="ln"><span class="lt">לקוח צריך הצעה לרכב?</span></span><span class="ln"><span>כותב לכם</span></span><span class="ln"><span><em>בוואטסאפ.</em></span></span></div>
+</div>
+<div class="lb" id="b1" style="top:1150px"><i>1</i>צבעים ותמונה</div>
+<div class="lb" id="b2" style="top:1040px"><i>2</i>כותרת ולוגו</div>
+<div class="lb" id="b3" style="top:930px"><i>3</i>השירותים שלכם</div>
+<div class="lb" id="b4" style="top:820px"><i>4</i>כפתור וואטסאפ</div>
+<div id="iso"><div id="rig">
+ <div class="shadow" id="shd"></div>
+ <div class="phone" id="phone"><div class="scr0" id="scr0"><i style="top:130px;height:220px;border-radius:22px"></i><i style="top:390px;width:70%"></i><i style="top:420px;width:50%"></i><i style="top:550px;height:100px;border-radius:16px"></i><i style="top:770px;height:50px;border-radius:14px"></i></div></div>
+ <div class="lay l1" id="L1"><div class="in" id="i1"><div class="hp"><svg viewBox="0 0 370 250" preserveAspectRatio="xMidYMid slice"><rect width="370" height="250" fill="#1D2433"/><circle cx="300" cy="60" r="110" fill="#2A3346"/><circle cx="70" cy="230" r="80" fill="#FF8A66" opacity=".9"/>
+   <g transform="translate(120 40)"><path d="M60 10C25 10 0 40 0 70h120C120 40 95 10 60 10z" fill="#FFF7F0"/><path d="M0 70c10-10 20-10 30 0 10-10 20-10 30 0 10-10 20-10 30 0 10-10 20-10 30 0" fill="#FFF7F0" stroke="#FFF7F0" stroke-width="2"/><path d="M60 70v70c0 12-18 12-18 0" stroke="#FFF7F0" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+   <g transform="translate(250 150)" fill="#FF8A66"><rect x="0" y="22" width="90" height="34" rx="12"/><path d="M14 22l14-18h34l14 18z"/><circle cx="20" cy="58" r="11" fill="#1D2433"/><circle cx="70" cy="58" r="11" fill="#1D2433"/></g></svg></div></div><div class="glass" id="g1"></div></div>
+ <div class="lay" id="L2"><div class="in" id="i2"><div class="nav"><div class="br"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FF8A66" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0118 0zM12 12v7a2 2 0 01-4 0"/></svg></i><div><b>צל</b><small>סוכנות ביטוח · נתניה</small></div></div><span class="bg"></span></div>
+  <div class="h4">ביטוח לרכב, לדירה ולעסק.<br><em>בלי לחכות על הקו.</em></div><div class="p4">משווים לכם הצעות ומסבירים בגובה העיניים. שולחים הודעה, חוזרים אליכם עם הצעה.</div></div><div class="glass" id="g2"></div></div>
+ <div class="lay" id="L3"><div class="in" id="i3"><div class="sv">
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="#E5603F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15l2-6h14l2 6v3H3zM7 18v2M17 18v2"/><circle cx="7.5" cy="15" r="1"/><circle cx="16.5" cy="15" r="1"/></svg>רכב</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="#E5603F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9H3zM10 20v-5h4v5"/></svg>דירה</div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="#E5603F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V8h16v12zM9 8V5h6v3M4 13h16"/></svg>עסק</div></div>
+   <div class="sv sv2"><div>השוואת הצעות<small>בלי עלות</small></div></div></div><div class="glass" id="g3"></div></div>
+ <div class="lay" id="L4"><div class="fwa" id="wa">{{WA}}<span>הצעת מחיר בוואטסאפ</span></div><div class="notch"></div><div id="sbm" style="position:absolute;left:0;right:0;top:0;height:54px;background:#FFF7F0;z-index:29"></div><div class="glass" id="g4"></div><div id="tap"></div><div id="rip"></div></div>
+</div></div>
+<div class="cp" id="cp">{{WA}}<span>שלחו <b>״מבצע״</b> ל־<span class="tel">058-7336636</span></span></div>
+<div id="bub"><div class="who">{{WA}}<span>הודעה חדשה מלקוח</span></div><p>היי, אפשר הצעה לביטוח רכב ודירה?</p><small>20:42</small></div>
+</div>
+<div id="end">
+ <div class="hl"><div class="H" id="eh"><span class="ln"><span class="lt">סוכני ביטוח, עד 31.12:</span></span><span class="ln"><span>אתר מלא</span></span><span class="ln"><span>ב־<em>1,000 ₪.</em></span></span></div></div>
+ <div id="e1"><div class="l">{{WA}}<span>שלחו <b>״מבצע״</b> בוואטסאפ</span></div><span class="tel">058-7336636</span></div>
+ <div id="e3"><span><i>{{CKB}}</i>סקיצה ראשונה בחינם</span><span><i>{{CKB}}</i>בלי מנוי חודשי</span></div>
+ <div id="e4">במקום <s>2,900 ₪</s>. מקדמה <b>300 ₪</b>,<br>השאר כשהאתר באוויר ואתם מרוצים.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/96, g=b=>b*B; const END=g(16); const T=END+3.2; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const LAY=[g(1),g(2),g(3),g(4)], H2=g(4), DROP=g(7), H4=g(10), SCR=g(10), TAP=g(13), BUB=g(13.5);
+window.render=function(t){
+ lines('h1',0,H2-0.14,true,t); lines('h2',H2,DROP-0.14,false,t); lines('h3',DROP,H4-0.14,false,t); lines('h4',H4,END-0.2,false,t);
+ // explode factor: 1 until the drop, collapses over half a beat
+ const c=eio(p(t,DROP-.05,DROP+.45)); const e=1-c;
+ const fl=.012*Math.sin(t*2.4)*e; // gentle float
+ const sp=eo(p(t,0,.6)); const rx=52*e, rz=(-32-28*(1-sp))*e, sc=(.7+.08*sp)*e+.84*c;
+ const tx=(1-c)*-20, ty=(1-c)*90;
+ $('rig').style.transform=`translate(${tx+ c*-40}px,${ty+ c*-100}px) scale(${sc*(1+fl)}) rotateX(${rx}deg) rotateZ(${rz}deg)`;
+ // punch on the drop
+ const pun=Math.sin(p(t,DROP+.35,DROP+.65)*Math.PI)*.035; $('iso').style.transform=`scale(${1+pun})`;
+ $('iso').style.transformOrigin='45% 60%';
+ $('shd').style.opacity=.4+.6*e;
+ const gap=105;
+ ['L1','L2','L3','L4'].forEach((id,k)=>{const s=LAY[k]; const a=eo(p(t,s-.05,s+.35)); const z=(k+1)*gap*e + (1-a)*420; const el=$(id).style;
+  el.transform=`translateZ(${z}px)`; el.opacity=t<s-.05?0:cl(a*1.6);
+  $('g'+(k+1)).style.opacity=e*(.4+.6*(1-p(t,s+.3,s+.9)*.5));});
+ $('sbm').style.opacity=c;
+ // labels
+ ['b1','b2','b3','b4'].forEach((id,k)=>{const s=LAY[k]; const a=eb(p(t,s,s+.3)); const st=$(id).style; st.opacity=t<s?0:cl(a*1.4)*(1-eio(p(t,DROP-.3,DROP))); st.transform=`translateX(${(1-a)*-60}px)`});
+ // scroll after the drop
+ const sy=eio(p(t,SCR,SCR+1.0))*90; ['i1','i2','i3'].forEach(id=>$(id).style.transform=`translateY(${-sy}px)`);
+ // tap
+ const wr=$('wa'); const cx=wr.offsetLeft+wr.offsetWidth*.42, cy=wr.offsetTop+wr.offsetHeight/2;
+ $('tap').style.left=cx+'px'; $('tap').style.top=cy+'px'; $('rip').style.left=cx+'px'; $('rip').style.top=cy+'px';
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('wa').style.transform=`scale(${1-0.06*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const bb=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=t<BUB?0:cl(bb*1.5); $('bub').style.transform=`translateY(${(1-bb)*50}px) scale(${.9+.1*bb})`;
+ const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ if(isE){$('eh').querySelectorAll('.ln>span').forEach((s,i)=>s.style.transform=`translateY(${(1-eo(p(t,END+i*.06,END+i*.06+.32)))*110}%)`);
+  ['e1','e3','e4'].forEach((id,i)=>{const k=eo(p(t,END+0.1*(i+1),END+0.1*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.5,END+1.0); $('e1').style.transform+=` scale(${1+0.03*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
