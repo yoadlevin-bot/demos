@@ -84,6 +84,75 @@ def reel54(video='../out/reel54_raw.mp4', out='../out/REEL-2026-12-17.mp4'):
     return mux(video, finish(M, out + '.wav', fx), out)
 
 
+def reel55(video='../out/reel55_raw.mp4', out='../out/REEL2-2026-12-17.mp4'):
+    """Home-inspection engineers & appraisers, satisfying scroll through a site. CITY POP 112 bpm, E major (Emaj9 C#m9 Amaj9 B11).
+    0-4: Rhodes + slap bass + shaker (hero, slow push in). Each scroll STOP (beats 4, 8, 11, 15) lands with a small fill + whoosh:
+    4 = full drums (kick, snare 2&4, 16th hats) + muted funk guitar; 8 = synth-brass hook (GM 62); 11 = string pad.
+    Report ticks (12, 12.5, 13, 13.5) = 4 rising glockenspiel notes. Snare drag into the TAP (18) = brass stab + clap;
+    bubble 18.5 = vibes; half-beat cut 21.5, END 22 = Emaj9 hit + crash, lighter groove under the number."""
+    B = 60 / 112; g = lambda b: b * B; END = 22; TAP = 18; secs = g(END) + 3.2; M = Mix(secs); NB = int(secs / B) + 1
+    prog = [(40, [56, 59, 63, 66]), (37, [56, 59, 63, 64]), (45, [56, 61, 64, 68]), (47, [57, 61, 64, 66])]
+    ch = lambda b: prog[int(b // 4) % 4]
+    cut = lambda b: (21.5 <= b < 22) or (TAP - .5 <= b < TAP)
+    G = Mix(secs)
+    rh = []
+    for b0 in range(0, NB):
+        if cut(b0): continue
+        for o in ((0, 1.5) if b0 % 2 == 0 else (1,)):
+            b = b0 + o
+            if b >= NB or cut(b) or (b0 % 2 == 1 and o == 1): continue
+        if b0 % 2 == 0:
+            rh += [(g(b0) + j * .015, m, .9 * B, 74) for j, m in enumerate(ch(b0)[1])]
+            rh += [(g(b0 + 1.5) + j * .015, m, .4 * B, 66) for j, m in enumerate(ch(b0)[1])]
+    G.bus['rh'] = sf_part(rh, secs, 0, 4, gain=-2, rev=35)
+    bs = []
+    for b0 in range(0, NB):
+        for o, iv in ((0, 0), (.75, 12), (1.5, 0) if b0 % 2 else (.5, 7)):
+            b = b0 + o
+            if cut(b) or b >= NB: continue
+            bs.append((g(b), ch(b)[0] + iv, .3 * B, 100 if b < END else 80))
+    G.bus['bass'] = sf_part(bs, secs, 0, 36, gain=-1, rev=8)
+    for i in range(0, NB * 4):
+        b = i / 4
+        if cut(b): continue
+        if b < 4:
+            if i % 2 == 0: G.add('perc', g(b) + (.02 if i % 4 else 0), hat(), .05, .3)
+            continue
+        G.add('dr', g(b) + (.012 if i % 2 else 0), hat(open_=(i % 8 == 6)), (.06 if i % 2 else .045) * (.7 if b >= END else 1), .3)
+        if i % 4 == 0:
+            bb = int(b)
+            if bb % 2 == 0: G.add('dr', g(b), kick(.4, 52), .9 if b < END else .6); M.kicks.append(g(b))
+            else: G.add('dr', g(b), snare(), .45 if b < END else .3, .05); G.add('dr', g(b), clap(), .15)
+        if i % 8 == 5 and b >= 4: G.add('dr', g(b), kick(.35, 52), .5); M.kicks.append(g(b))
+    # fills into each stop
+    for st in (4, 8, 11, 15):
+        for k in range(4): G.add('dr', g(st - .5 + k * .125), snare(), .1 + k * .05, -.2 + k * .1)
+        G.add('dr', g(st), crash(), .06, .2 if st % 2 else -.2)
+    gt = []
+    for i in range(16, NB * 4):
+        b = i / 4
+        if cut(b) or b >= END + 2: continue
+        if i % 4 in (1, 3): gt.append((g(b), ch(b)[1][2] + 12 * (i % 8 == 3), .12, 84))
+    G.bus['gtr'] = sf_part(gt, secs, 0, 28, gain=-2, rev=20)
+    hook = [(8, 71), (8.5, 73), (9, 75), (9.75, 78), (10.5, 75), (15, 76), (15.5, 75), (16, 73), (16.5, 71), (17, 73)]
+    br = [(g(b), m, .45 * B, 100) for b, m in hook] + [(g(TAP), m, .5 * B, 115) for m in (64, 68, 71, 75)] + [(g(END), m, 2.2 * B, 105) for m in (52, 64, 68, 71, 75, 78)]
+    G.bus['brass'] = sf_part(br, secs, 0, 62, gain=-2, rev=40)
+    G.bus['str'] = sf_part([(g(b0), m, 4 * B, 58) for b0 in range(11, int(END), 4) for m in ch(b0)[1]], secs, 0, 48, gain=-2, rev=60)
+    gl = [(g(b), m, .6, 100) for b, m in ((12, 76), (12.5, 80), (13, 83), (13.5, 88))] + [(g(18.5), 83, .8, 96), (g(18.5) + .09, 88, .9, 94)]
+    G.bus['glk'] = sf_part(gl, secs, 0, 9, gain=-2, rev=50)
+    for k in range(6): G.add('dr', g(16.5 + k * .2), snare(), .08 + k * .04, -.2 + k * .06)
+    G.add('dr', g(TAP), clap(), .45); G.add('dr', g(END), crash(), .08, -.2)
+    for k, f in (('rh', 1.0), ('bass', 2.8), ('perc', 1.5), ('dr', .85), ('gtr', 2.4), ('brass', 3.6), ('str', 1.0), ('glk', 1.4)):
+        G.bus[k] = G.bus[k] * f
+    dump(G, g(9), g(14))
+    sc = M.sidechain(.3)
+    for k in ('rh', 'str', 'gtr'): G.bus[k] = G.bus[k] * (0.7 + 0.3 * sc)
+    for k, v in G.bus.items(): M.bus[k] = v
+    fx = [(0.0, 'whoosh', .1, 0, {'d': .3})] + [(g(st) - .3, 'whoosh', .12, (-.3 if st % 2 else .3), {'d': .35}) for st in (4, 8, 11, 15)] + \
+         [(g(TAP) - .03, 'tap', .6, 0), (g(TAP), 'haptic', .18, 0), (g(18.5), 'send', .26, .3), (g(END), 'impact', .24, 0), (g(END) + .45, 'digits', .2, 0)]
+    return mux(video, finish(M, out + '.wav', fx), out)
+
+
 if __name__ == '__main__':
     w = sys.argv[1] if len(sys.argv) > 1 else 'all'
     if w in ('54', 'all'): print(reel54())
