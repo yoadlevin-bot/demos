@@ -1,0 +1,75 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(46% 30% at 22% 70%,rgba(63,149,246,.30),transparent 70%),radial-gradient(50% 28% at 100% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:9}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6);color:#E6F0FF;font:700 32px/1 Heebo;padding:15px 28px;border-radius:99px}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.h1{position:absolute;top:166px;right:90px;left:70px;font:900 98px/1.02 Heebo;letter-spacing:-.03em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+/* phone */
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:58px 58px 0 0;height:520px;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+#ph{position:absolute;left:70px;top:546px;height:510px;width:390px;height:520px;z-index:7;filter:drop-shadow(0 46px 56px rgba(0,0,0,.7)) drop-shadow(0 0 60px rgba(63,149,246,.28))}
+.phone{width:390px;height:800px;border-radius:58px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:364px;height:774px;border-radius:46px;overflow:hidden;position:relative;background:#FAF8F3}
+.notch{position:absolute;top:17px;left:50%;margin-left:-48px;width:96px;height:28px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:56px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 32px 0;direction:ltr;font:700 17px/1 Heebo;color:#3B1E22;background:#FAF8F3}
+.sb .bat{width:26px;height:12px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:364px;color:#2A1A1C}
+.c-nav{padding:64px 20px 8px;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:42px;height:42px;border-radius:50%;background:#5A1F2B;display:grid;place-items:center}.c-brand i svg{width:24px;height:24px}
+.c-brand b{font:900 27px/1 Heebo;display:block;color:#5A1F2B}.c-brand small{font:600 12px/1 Heebo;color:#8A6A3A;display:block;margin-top:5px}
+.bg{width:22px;height:14px;border-top:2.5px solid #5A1F2B;border-bottom:2.5px solid #5A1F2B;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #fff}
+.hero{margin:6px 14px 0;height:140px;border-radius:20px;overflow:hidden;position:relative}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-h{font:900 28px/1.1 Heebo;padding:15px 20px 4px;color:#2A1A1C}.c-h em{font-style:normal;color:#5A1F2B}
+.c-wa{margin:12px 20px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:15px;border-radius:14px;box-shadow:0 0 0 4px rgba(143,193,255,.9),0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+.tags{display:flex;gap:7px;padding:13px 20px 0}.tags span{font:700 13px/1 Heebo;background:#F1E6D6;color:#5A1F2B;padding:8px 10px;border-radius:99px;white-space:nowrap}
+.band{position:absolute;left:60px;right:60px;top:1078px;height:126px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:8;display:flex;align-items:center;justify-content:space-between;padding:0 36px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 33px/1.2 Heebo;white-space:nowrap}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}.band .l1 small{font:600 28px/1.3 Heebo;color:#DCEBFF}
+.band .tel{font:900 56px/1 Heebo;direction:ltr;white-space:nowrap;color:#fff}
+.fict{left:auto;right:470px;position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+
+.h1{top:168px}
+.h1 .was{font-weight:300;color:rgba(230,240,255,.72)}
+.h1 s{font-weight:300;color:rgba(230,240,255,.72);text-decoration-thickness:5px;text-decoration-color:#3F95F6}
+.cal{position:absolute;right:60px;top:530px;width:560px;border-radius:34px;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.16);box-shadow:0 30px 60px -24px rgba(0,0,0,.7);z-index:2;padding:24px 24px 26px}
+.cal .m{display:flex;justify-content:space-between;align-items:center;font:900 38px/1 Heebo;margin:4px 6px 18px}
+.cal .m small{font:700 24px/1 Heebo;color:#9CC3FF}
+.cal .hd,.cal .g{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}
+.cal .hd span{font:700 20px/1 Heebo;color:rgba(230,240,255,.6);text-align:center;padding-bottom:6px}
+.cal .g i{height:46px;border-radius:13px;background:rgba(255,255,255,.06);display:flex;flex-direction:column;align-items:center;justify-content:center;font-style:normal;position:relative}
+.cal .g i.e{background:none}
+.cal .g i b{font:800 24px/1 Heebo;color:#E6F0FF}
+.cal .g i.p{background:rgba(255,255,255,.025)}.cal .g i.p b{color:rgba(230,240,255,.32);font-weight:600}
+.cal .g i.t{background:rgba(63,149,246,.22);border:2px solid rgba(111,168,255,.8)}
+.cal .g i.x{background:#2563EB;box-shadow:0 0 0 6px rgba(63,149,246,.18),0 0 34px rgba(63,149,246,.75)}
+.cal .g i.x b{color:#fff;font-weight:900}
+.cal .g i em{position:absolute;bottom:-30px;white-space:nowrap;font:800 18px/1 Heebo;font-style:normal;color:#CFE1FF}
+.cal .g i.x em{color:#fff;background:#2563EB;padding:6px 10px;border-radius:99px;bottom:-34px}
+.terms{position:absolute;right:70px;top:948px;width:540px;z-index:5;font:700 34px/1.3 Heebo;color:rgba(230,240,255,.86)}
+.terms b{color:#fff;font-weight:800}
+
+</style></head><body>
+<section class="slide grain on-dark">
+{{LOGO_D}}
+<div class="eb">מבצע סוף שנה · עד 31.12</div>
+<div class="h1">רואי חשבון:<br>אתר מלא ב־&#8202;<em>1,000 ₪</em><br><span class="was">במקום <s>2,900 ₪</s></span></div>
+<div class="cal"><div class="m"><span>דצמבר 2026</span><small>עוד 14 ימים</small></div><div class="hd"><span>א</span><span>ב</span><span>ג</span><span>ד</span><span>ה</span><span>ו</span><span>ש</span></div><div class="g"><i class="e"></i><i class="e"></i><i class="p"><b>1</b></i><i class="p"><b>2</b></i><i class="p"><b>3</b></i><i class="p"><b>4</b></i><i class="p"><b>5</b></i><i class="p"><b>6</b></i><i class="p"><b>7</b></i><i class="p"><b>8</b></i><i class="p"><b>9</b></i><i class="p"><b>10</b></i><i class="p"><b>11</b></i><i class="p"><b>12</b></i><i class="p"><b>13</b></i><i class="p"><b>14</b></i><i class="p"><b>15</b></i><i class="p"><b>16</b></i><i class="t"><b>17</b></i><i class=""><b>18</b></i><i class=""><b>19</b></i><i class=""><b>20</b></i><i class=""><b>21</b></i><i class=""><b>22</b></i><i class=""><b>23</b></i><i class=""><b>24</b></i><i class=""><b>25</b></i><i class=""><b>26</b></i><i class=""><b>27</b></i><i class=""><b>28</b></i><i class=""><b>29</b></i><i class=""><b>30</b></i><i class="x"><b>31</b><em>עד כאן</em></i></div></div>
+<div class="terms">מקדמה <b>300 ₪</b> בלבד. את השאר<br>משלמים <b>רק כשאתם מרוצים</b>.</div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr" style="background:#FAFAF7"><div class="notch"></div><div class="sb" style="background:#1E2A5A;color:#fff"><span>12:30</span><span class="bat"></span></div>
+<div class="view" style="color:#1E2A5A">
+ <div style="background:#1E2A5A;color:#fff;padding-bottom:16px">
+  <div class="c-nav"><div class="c-brand"><i style="background:#D6A93C;border-radius:10px"><svg viewBox="0 0 24 24" fill="none" stroke="#1E2A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/></svg></i><div><b style="color:#fff">מאזן</b><small style="color:#E9D9AE">רואי חשבון · כפר סבא</small></div></div><span class="bg" style="border-color:#fff"></span></div>
+  <div class="hero" style="height:120px;background:#1E2A5A"><svg viewBox="0 0 336 120" preserveAspectRatio="xMidYMid slice"><rect width="336" height="120" fill="#24326A"/><g transform="translate(28,18)"><rect x="0" y="54" width="30" height="46" rx="6" fill="#2E3D78"/><rect x="42" y="38" width="30" height="62" rx="6" fill="#36478A"/><rect x="84" y="24" width="30" height="76" rx="6" fill="#3B4D96"/><rect x="126" y="12" width="30" height="88" rx="6" fill="#D6A93C"/><rect x="168" y="0" width="30" height="100" rx="6" fill="#E4BD5E"/></g><g transform="translate(244,20)"><rect width="70" height="84" rx="8" fill="#FAFAF7"/><path d="M12 18h46M12 30h38M12 42h44M12 54h30" stroke="#C9CDE0" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="68" r="9" fill="#D6A93C"/></g></svg></div>
+  <div class="c-h" style="color:#fff">הדוחות שלכם,<br><em style="color:#E4BD5E">בידיים שקטות.</em></div>
+ </div>
+ <div class="tags"><span style="background:#EEF0F7;color:#1E2A5A">דוח שנתי</span><span style="background:#EEF0F7;color:#1E2A5A">החזרי מס</span><span style="background:#EEF0F7;color:#1E2A5A">עצמאים</span></div>
+ <div class="c-wa">{{WA}}<span>שאלה לרו״ח בוואטסאפ</span></div>
+</div>
+</div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>"דצמבר"</b> + שם המשרד<br><small>סקיצה בחינם · בלי מנוי חודשי</small></span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section>
+</body></html>
