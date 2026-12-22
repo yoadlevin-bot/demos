@@ -81,6 +81,89 @@ def reel56(video='../out/reel56_raw.mp4', out='../out/REEL-2026-12-22.mp4'):
     return mux(video, finish(M, out + '.wav', fx), out)
 
 
+def conga(f=200, d=.22, slap=False):
+    t = T(d); fr = f * (1 + .35 * np.exp(-t * 60))
+    y = np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-t * (22 if slap else 12))
+    if slap: y += bpf(rng.standard_normal(len(t)), 1500, 6000) * np.exp(-t * 70) * .6
+    return y * .7
+
+
+def cowbell():
+    d = .25; t = T(d); y = (np.sign(np.sin(2 * np.pi * 562 * t)) + np.sign(np.sin(2 * np.pi * 845 * t))) * .5
+    return bpf(y, 500, 3000) * np.exp(-t * 18) * .35
+
+
+def reel57(video='../out/reel57_raw.mp4', out='../out/REEL2-2026-12-22.mp4'):
+    """Mortgage advisors A/B. SALSA-POP 104 bpm, A minor (Am | Dm | G | C). Beats 0-6: piano MONTUNO (GM 0) + clave 2-3 + guiro-like shaker,
+    no bass. A on beat 2 = trumpets (GM 56) rising figure; B on 4 = trombone (GM 57) falling answer. Half-beat breath 5.5.
+    DROP on 6 (both phones + 'A או B'): conga tumbao, cowbell on the beat, baby bass anticipated tumbao (GM 33), soft kick, horns together;
+    timbale roll 9-10; TAP 10 = horn-section stab; bubble 10.5 = vibes; half-beat cut 14.5; END 15 = horn chord + crash, lighter groove."""
+    B = 60 / 104; g = lambda b: b * B; END = 15; DROP = 6; secs = g(END) + 3.45; M = Mix(secs); NB = int(secs / B) + 1
+    cut = lambda b: (14.5 <= b < 15) or (5.5 <= b < 6) or (9.75 <= b < 10)
+    prog = [(45, [57, 60, 64]), (38, [57, 62, 65]), (43, [55, 59, 62]), (36, [55, 60, 64])]
+    ch = lambda b: prog[int(b // 2) % 4]
+    # montuno: syncopated broken octaves/chords on the 8ths (2-bar = 4 beats here, simplified per 2 beats)
+    pat = [0, .5, 1, 1.5]
+    mt = []
+    for i in range(NB * 2):
+        b = i / 2
+        if cut(b) or b > END + 2.5 or (END < b < END + .5): continue
+        notes = ch(b)[1]; k = i % 4
+        sel = [notes[0] + 12, notes[2] + 12] if k in (0, 3) else [notes[1] + 12, notes[0] + 24]
+        for j, m in enumerate(sel): mt.append((g(b) + j * .004, m, .3 * B, 92 if b >= DROP else 82))
+    M.bus['piano'] = sf_part(mt, secs, 0, 0, gain=-2, rev=25)
+    clave = [0, .75, 1.5, 2.5, 3]  # 4-beat cell
+    for bar in range(0, NB, 4):
+        for o in (1, 2, 2.75, 3.5, 4.5):  # 2-3 son clave over 2 cells
+            b = bar + o - 1
+            if not cut(b): M.add('perc', g(b), rim(), .2, .35)
+    for i in range(NB * 4):
+        b = i / 4
+        if cut(b): continue
+        M.add('perc', g(b), hat(), .035 if i % 2 else .05, -.4)
+    # after the drop
+    for i in range(DROP, NB):
+        b = float(i)
+        if cut(b): continue
+        lite = b >= END
+        M.add('drums', g(b), kick(.3, 58), .45 if lite else .6); M.kicks.append(g(b))
+        M.add('perc', g(b), cowbell(), .5 if not lite else .3, .25)
+    for i in range(DROP * 2, NB * 2):
+        b = i / 2
+        if cut(b): continue
+        k = i % 4  # tumbao: slap on 2, open tones on 4&
+        if k == 1: M.add('perc', g(b), conga(320, slap=True), .55, -.3)
+        if k == 3: M.add('perc', g(b), conga(196), .6, -.2)
+        if k == 2: M.add('perc', g(b), conga(250), .35, -.25)
+    bs = []
+    for bar in range(DROP, NB, 2):
+        r = ch(bar)[0]; nr = ch(bar + 2)[0]
+        for o, m in ((0, r), (1.5, r + 7)):
+            b = bar + o
+            if not cut(b): bs.append((g(b), m, 1.2 * B, 104 if b < END else 84))
+    M.bus['bass'] = sf_part(bs, secs, 0, 33, gain=-1, rev=10)
+    for k in range(8): M.add('perc', g(9 + k * .125), conga(420 - k * 20, .12, slap=True), .15 + k * .04, .1 * (-1) ** k)
+    tp = [(g(2) + k * .5 * B, m, .45 * B, 100) for k, m in enumerate([69, 72, 76, 81])]
+    tp += [(g(DROP) + k * .5 * B, m, .45 * B, 96) for k, m in enumerate([69, 72, 76, 81])]
+    for b0 in (10, END):
+        for m in ch(b0)[1]: tp.append((g(b0), m + 12, (.3 if b0 == 10 else 1.5) * B, 104))
+    tp += [(g(12 + k * .5), m, .4 * B, 88) for k, m in enumerate([81, 79, 76, 79, 81, 84])]
+    M.bus['tpt'] = sf_part(tp, secs, 0, 56, gain=-2, rev=40)
+    tb = [(g(4) + k * .5 * B, m, .5 * B, 100) for k, m in enumerate([64, 60, 57, 52])]
+    tb += [(g(DROP + 2) + k * .5 * B, m, .5 * B, 96) for k, m in enumerate([64, 60, 57, 52])]
+    tb += [(g(END), m, 1.5 * B, 96) for m in (45, 52)]
+    M.bus['tbn'] = sf_part(tb, secs, 0, 57, gain=-2, rev=40)
+    bl = [(g(10.5), 81, .8, 100), (g(10.5) + .1, 84, .8, 96)]
+    M.bus['bell'] = sf_part(bl, secs, 0, 11, gain=-3, rev=50)
+    M.add('drums', g(END), crash(), .06, .2); M.add('drums', g(DROP), crash(), .05, -.2)
+    M.bus['piano'] *= 1.4; M.bus['perc'] *= 1.6; M.bus['drums'] *= .7; M.bus['tpt'] *= 1.2; M.bus['tbn'] *= 1.1; M.bus['bass'] *= 1.0; M.bus['bell'] *= .8
+    sc = M.sidechain(.2); M.bus['bass'] = M.bus['bass'] * (0.8 + 0.2 * sc)
+    fx = [(0.0, 'whoosh', .1, 0, {'d': .3}), (g(2), 'pop', .14, .4), (g(4), 'pop', .14, -.4), (g(DROP), 'whoosh', .16, 0, {'up': True, 'd': .4}),
+          (g(8), 'scroll', .1, 0), (g(10) - .03, 'tap', .6, .3), (g(10), 'haptic', .18, .3), (g(10.5), 'send', .32, -.2),
+          (g(END), 'impact', .22, 0), (g(END) + .45, 'digits', .2, 0)]
+    return mux(video, finish(M, out + '.wav', fx), out)
+
+
 def busdump(fn):
     import music3
     orig = music3.finish
@@ -93,3 +176,4 @@ def busdump(fn):
 if __name__ == '__main__':
     w = sys.argv[1] if len(sys.argv) > 1 else 'all'
     if w in ('56', 'all'): print(busdump(reel56))
+    if w in ('57', 'all'): print(busdump(reel57))
