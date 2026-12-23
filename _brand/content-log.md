@@ -81,3 +81,4 @@ Do not repeat a topic, profession or concept site from the previous 2 weeks.
 | 2026-12-23 | PUBLISHED video STORY (reel58 vets) 13:00 via Windsor | video id 30149022791371796, post id 4510642342510944; post (realtors) scheduled 12:30 (1372907525912897_122118284229524445) | | |
 | 2026-12-23 | PUBLISHED REEL (vets magnifier, reel58) 15:00 via Windsor | post id 1372907525912897_122118336921524445 (video 1196144509998565) | | |
 | 2026-12-23 | PUBLISHED photo STORY (tip 'שעות הפתיחה למעלה', code סטורי) 19:00 via Windsor | photo id 122118386583524445, post id 1152867810866088 | | |
+| 2026-12-23 | PUBLISHED REEL2 (cosmeticians IG≠site, reel59) 20:30 via Windsor | post id 1372907525912897_122118398211524445 (video 1050806863985508). Verified via get_data: all 3 items of 23.12 exist (post 12:30, reel 15:00, reel2 20:30) + 2 stories | | |
