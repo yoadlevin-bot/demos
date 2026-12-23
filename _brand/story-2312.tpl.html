@@ -1,0 +1,29 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* STORY 23.12 'tip' type, LIGHT tip slide (#F6F7F9 + soft grid), open-now pill as the visual, dark CTA card. Safe zones: nothing in top 250 / bottom 340. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(60% 30% at 50% 50%,rgba(63,149,246,.14),transparent 70%),#F6F7F9;color:#0B1324}
+.slide:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(37,99,235,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(37,99,235,.07) 1.5px,transparent 1.5px);background-size:72px 72px}
+.slide>.logo{top:300px;right:90px;bottom:auto}.slide>.logo .wm b{color:#0B1324}
+.eb{position:absolute;top:420px;right:90px;display:inline-flex;align-items:center;gap:14px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.eb:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.h{position:absolute;top:540px;right:90px;left:70px;font:900 136px/1.0 Heebo;letter-spacing:-.03em}
+.h em{font-style:normal;color:#2563EB}
+.h small{display:block;font:300 66px/1.2 Heebo;color:#3C4A63;margin-top:16px;letter-spacing:-.01em}
+.pill{position:absolute;top:930px;right:90px;display:inline-flex;align-items:center;gap:20px;background:#0B1324;color:#fff;border-radius:26px;padding:26px 34px;font:900 52px/1 Heebo;box-shadow:0 30px 60px -24px rgba(11,19,36,.5)}
+.pill:before{content:"";width:24px;height:24px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 9px rgba(61,220,132,.25)}
+.pill small{font:600 38px/1 Heebo;color:#C5CEE0}
+.t{position:absolute;top:1080px;right:90px;left:90px;font:600 44px/1.35 Heebo;color:#3C4A63}.t b{font-weight:900;color:#0B1324}
+.cta{position:absolute;top:1250px;right:70px;left:70px;padding:34px 40px;border-radius:36px;background:#0B1324;color:#fff;box-shadow:0 30px 60px -24px rgba(11,19,36,.5)}
+.cta .a{display:flex;align-items:center;gap:16px;font:700 44px/1.2 Heebo}.cta .a svg{width:58px;height:58px;flex:none;color:#25D366}.cta .a b{color:#8FC1FF}
+.cta .n{font:900 116px/1 Heebo;direction:ltr;text-align:center;margin-top:18px}
+.f{position:absolute;top:1520px;right:90px;font:700 32px/1 Heebo;color:#2563EB}
+</style></head><body>
+<section class="slide grain">
+{{LOGO_L}}
+<div class="eb">טיפ של שורה אחת</div>
+<div class="h">שעות הפתיחה<br><em>למעלה.</em><small>לא בתחתית העמוד.</small></div>
+<div class="pill">פתוח עכשיו <small>· עד <span dir="ltr">20:00</span></small></div>
+<div class="t">מי שמחפש אתכם בערב רוצה לדעת<br>אם אתם פתוחים, <b>בלי לגלול</b>.</div>
+<div class="cta"><div class="a">{{WA}}<span>שלחו <b>״סטורי״</b> + שם העסק</span></div><div class="n">058-7336636</div></div>
+<div class="f">סקיצה ראשונה בחינם · עד 31.12: אתר מלא ב־1,000 ₪</div>
+</section></body></html>

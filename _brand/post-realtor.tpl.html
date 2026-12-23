@@ -1,0 +1,78 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST 23.12 REALTORS, year-end. NEW 'hanging property sign' layout: a white realtor-style sign hangs from a bracket on two chains (offer + price), phone LEFT with the שער concept, CTA band. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(46% 30% at 22% 70%,rgba(63,149,246,.30),transparent 70%),radial-gradient(50% 28% at 100% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+.slide:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.06) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.06) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%,#000 80%,transparent)}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:9}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6);color:#E6F0FF;font:700 32px/1 Heebo;padding:15px 28px;border-radius:99px}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.h1{position:absolute;top:150px;right:90px;left:70px;font:900 96px/1.02 Heebo;letter-spacing:-.03em}
+.h1 .lt{display:block;font-weight:800;font-size:60px;color:#9CC3FF;margin-bottom:8px;letter-spacing:-.01em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+/* sign */
+.arm{position:absolute;right:0;top:560px;width:596px;height:16px;border-radius:0 0 0 8px;background:linear-gradient(#cfd8e8,#7f8aa3);box-shadow:0 8px 18px rgba(0,0,0,.5);z-index:3}
+.arm:after{content:"";position:absolute;left:-14px;top:-6px;width:28px;height:28px;border-radius:50%;background:#AEB9CE}
+.chain{position:absolute;top:576px;width:6px;height:46px;z-index:2;background:repeating-linear-gradient(180deg,#B9C3D6 0 9px,transparent 9px 12px);border-radius:3px}
+.sign{position:absolute;right:70px;top:620px;width:540px;height:356px;border-radius:26px;background:#fff;color:#0B1324;z-index:8;overflow:hidden;box-shadow:0 40px 70px -26px rgba(0,0,0,.8),0 0 0 8px rgba(255,255,255,.06)}
+.sign .top{background:#2563EB;color:#fff;font:800 34px/1 Heebo;padding:20px 32px;display:flex;justify-content:space-between;align-items:center}
+.sign .top small{font:700 25px/1 Heebo;color:#DCEBFF}
+.sign .bd{padding:22px 32px 0}
+.sign .k{font:700 34px/1.1 Heebo;color:#3C4A63}
+.sign .pr{font:900 118px/1 Heebo;letter-spacing:-.03em;color:#0B1324;margin-top:6px;white-space:nowrap}
+.sign .pr span{color:#2563EB}
+.sign .was{font:600 34px/1 Heebo;color:#5B6880;margin-top:10px}
+.sign .was s{text-decoration-thickness:4px;text-decoration-color:#2563EB}
+.terms{position:absolute;right:76px;top:994px;width:540px;z-index:5;font:700 31px/1.3 Heebo;color:rgba(230,240,255,.86)}
+.terms b{color:#fff;font-weight:800}
+/* phone */
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:58px 58px 0 0;height:520px;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+#ph{position:absolute;left:66px;top:546px;width:390px;height:520px;z-index:7;filter:drop-shadow(0 46px 56px rgba(0,0,0,.7)) drop-shadow(0 0 60px rgba(63,149,246,.28))}
+.phone{width:390px;height:800px;border-radius:58px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:364px;height:774px;border-radius:46px;overflow:hidden;position:relative;background:#F6F1E9}
+.notch{position:absolute;top:17px;left:50%;margin-left:-48px;width:96px;height:28px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:56px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 32px 0;direction:ltr;font:700 17px/1 Heebo;color:#1F2430;background:#F6F1E9}
+.sb .bat{width:26px;height:12px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:364px;color:#1F2430;font-family:Heebo}
+.c-nav{padding:64px 20px 8px;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:42px;height:42px;border-radius:12px;background:#1F2430;display:grid;place-items:center}.c-brand i svg{width:24px;height:24px}
+.c-brand b{font:900 27px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#B5543A;display:block;margin-top:5px}
+.bg{width:22px;height:14px;border-top:2.5px solid #1F2430;border-bottom:2.5px solid #1F2430;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #1F2430}
+.hero{margin:6px 14px 0;height:132px;border-radius:20px;overflow:hidden;position:relative}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-h{font:900 28px/1.1 Heebo;padding:14px 20px 2px}.c-h em{font-style:normal;color:#B5543A}
+.tags{display:flex;gap:7px;padding:11px 20px 0}.tags span{font:700 13px/1 Heebo;background:#EDE4D6;color:#1F2430;padding:8px 11px;border-radius:99px;white-space:nowrap}.tags span.on{background:#1F2430;color:#fff}
+.lc{margin:12px 14px 0;border-radius:16px;background:#fff;border:1px solid #E7DECF;display:flex;gap:12px;align-items:center;padding:9px;box-shadow:0 8px 20px -12px rgba(31,36,48,.4)}
+.lc svg{width:88px;height:64px;border-radius:10px;flex:none}
+.lc b{font:800 16px/1.15 Heebo;display:block}.lc small{font:500 12.5px/1.2 Heebo;color:#6B6458;display:block;margin-top:3px}
+.c-wa{margin:12px 20px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 17px/1 Heebo;padding:15px;border-radius:14px;box-shadow:0 0 0 4px rgba(143,193,255,.9),0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+.band{position:absolute;left:60px;right:60px;top:1092px;height:116px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:8;display:flex;align-items:center;justify-content:space-between;padding:0 36px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 33px/1.2 Heebo;white-space:nowrap}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}.band .l1 small{font:600 28px/1.3 Heebo;color:#DCEBFF}
+.band .tel{font:900 56px/1 Heebo;direction:ltr;white-space:nowrap;color:#fff}
+.fict{position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.72);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+</style></head><body>
+<section class="slide grain on-dark">
+{{LOGO_D}}
+<div class="h1"><span class="lt">מתווכי נדל״ן:</span>המודעה ביד2 יורדת.<br><em>האתר נשאר.</em></div>
+<div class="arm"></div><i class="chain" style="right:140px"></i><i class="chain" style="right:534px"></i>
+<div class="sign"><div class="top"><span>מבצע סוף שנה</span><small>עד 31.12</small></div>
+ <div class="bd"><div class="k">אתר מלא למשרד תיווך</div><div class="pr" style="direction:ltr;text-align:right"><small style="font-size:66px;margin-right:14px">₪</small><span>1,000</span></div><div class="was">במקום <s>2,900 ₪</s></div></div></div>
+<div class="terms">מקדמה <b>300 ₪</b>. את השאר משלמים<br><b>כשהאתר באוויר ואתם מרוצים</b>.</div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>12:30</span><span class="bat"></span></div>
+<div class="view">
+ <div class="c-nav"><div class="c-brand"><i><svg viewBox="0 0 24 24" fill="none" stroke="#E9A07F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-7h6v7"/></svg></i><div><b>שער</b><small>תיווך נדל״ן · מודיעין</small></div></div><span class="bg"></span></div>
+ <div class="hero"><svg viewBox="0 0 336 132" preserveAspectRatio="xMidYMid slice"><rect width="336" height="132" fill="#E9DCC8"/><circle cx="270" cy="34" r="20" fill="#F3C9A8"/>
+  <rect x="38" y="40" width="86" height="92" fill="#1F2430"/><rect x="132" y="18" width="96" height="114" fill="#B5543A"/><rect x="236" y="56" width="70" height="76" fill="#3A4050"/>
+  <g fill="#F6F1E9" opacity=".9"><rect x="50" y="52" width="18" height="14"/><rect x="94" y="52" width="18" height="14"/><rect x="50" y="78" width="18" height="14"/><rect x="94" y="78" width="18" height="14"/><rect x="50" y="104" width="18" height="14"/><rect x="94" y="104" width="18" height="14"/></g>
+  <g fill="#F6F1E9"><rect x="146" y="30" width="68" height="6"/><rect x="146" y="58" width="68" height="6"/><rect x="146" y="86" width="68" height="6"/></g>
+  <g fill="#F3C9A8" opacity=".85"><rect x="150" y="38" width="22" height="16"/><rect x="188" y="38" width="22" height="16"/><rect x="150" y="66" width="22" height="16"/><rect x="188" y="66" width="22" height="16"/><rect x="150" y="94" width="22" height="16"/><rect x="188" y="94" width="22" height="16"/></g>
+  <g fill="#E9DCC8" opacity=".7"><rect x="248" y="68" width="14" height="12"/><rect x="280" y="68" width="14" height="12"/><rect x="248" y="92" width="14" height="12"/><rect x="280" y="92" width="14" height="12"/></g></svg></div>
+ <div class="c-h">דירות במודיעין,<br><em>צפייה בלחיצה.</em></div>
+ <div class="tags"><span class="on">למכירה</span><span>להשכרה</span><span>הערכת שווי</span></div>
+ <div class="c-wa">{{WA}}<span>תיאום צפייה בוואטסאפ</span></div>
+</div>
+</div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<span>שלחו <b>״שלט״</b> + שם המשרד<br><small>סקיצה בחינם · בלי מנוי חודשי</small></span></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section>
+</body></html>

@@ -1,0 +1,189 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL58 (23.12) VETS, format 8 'הטעות שעולה לקוחות'. Composition: SOLID BLUE stage + faint grid, one centred phone, a MAGNIFIER LENS (close-up on a detail) hunts through a long, old-fashioned clinic site, finds the opening hours buried in the footer; DROP = the fix (open-now pill on top + WA button), the lens jumps to the pill, camera push-in; WA tap + bubble; blue end card. 122 bpm piano house. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#1F56D8}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(70% 40% at 50% 62%,rgba(255,255,255,.16),transparent 70%),linear-gradient(170deg,#2A66F0,#1C4FCF 60%,#173FA8);color:#fff}
+.stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.08) 1.5px,transparent 1.5px);background-size:72px 72px}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px;color:#DCEBFF}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#DCEBFF;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#fff}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#fff;color:#1C4FCF;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 14px 30px -12px rgba(11,19,36,.5)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#2563EB}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 84px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap;color:#fff}
+.H .lt{font-weight:800;font-size:54px;display:block;margin-bottom:10px;color:#CFE3FF}
+.H em{font-style:normal;color:#0B1324}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:752px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 18px 40px -16px rgba(11,19,36,.6)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900;color:#2563EB}.cp .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324}
+/* phone */
+.ph{position:absolute;width:400px;height:820px;top:880px;left:340px;transform-origin:50% 30%}
+.phone{position:absolute;inset:0;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:0 60px 90px -30px rgba(8,20,60,.75),0 0 0 2px #3a4566 inset}
+.scr{width:374px;height:794px;border-radius:48px;overflow:hidden;position:relative;background:#F2F7F4}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#F2F7F4;color:#18352E}
+.sb .bat{width:25px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:374px;color:#18352E;font-family:Heebo}
+/* OLD (the mistake) */
+#ov{background:#fff;color:#333}
+.o-nav{padding:64px 20px 10px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd}
+.o-nav b{font:700 20px/1 Arial;color:#18352E}.o-nav small{display:block;font:12px Arial;color:#888;margin-top:4px}
+.o-hero{height:210px;margin:0;background:linear-gradient(135deg,#c9d3cf,#e8ecea);display:grid;place-items:center;color:#9aa6a1;font:14px Arial}
+.o-h{font:bold 22px/1.25 Arial;padding:18px 18px 6px;color:#18352E}
+.o-p{padding:6px 18px;font:13px/1.55 Arial;color:#666}
+.o-more{margin:6px 18px 0;font:13px Arial;color:#2a6;text-decoration:underline}
+.o-ft{margin:22px 18px 0;padding:12px 0 40px;border-top:1px solid #ddd;font:10.5px/1.6 Arial;color:#999}
+#hrs{color:#999}
+/* NEW (the fix) */
+#nv{background:#F2F7F4;clip-path:inset(0 0 0 100%);height:794px}
+.n-nav{padding:62px 18px 8px;display:flex;justify-content:space-between;align-items:center}
+.br{display:flex;align-items:center;gap:10px}.br i{width:42px;height:42px;border-radius:50%;background:#18352E;display:grid;place-items:center}.br i svg{width:26px;height:26px}
+.br b{font:900 26px/1 Heebo;display:block}.br small{font:600 12px/1 Heebo;color:#B7791F;display:block;margin-top:5px}
+.bg{width:22px;height:14px;border-top:2.5px solid #18352E;border-bottom:2.5px solid #18352E;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #18352E}
+#open{margin:6px 16px 0;display:flex;align-items:center;justify-content:space-between;background:#18352E;color:#fff;border-radius:14px;padding:12px 16px;font:800 17px/1 Heebo}
+#open .d{display:inline-flex;align-items:center;gap:9px}#open .d:before{content:"";width:11px;height:11px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.25)}
+#open small{font:600 14px/1 Heebo;color:#C8DCD5;direction:rtl}
+.n-hero{margin:10px 16px 0;height:170px;border-radius:22px;overflow:hidden;position:relative;background:#DCEBE4}
+.n-hero svg{position:absolute;inset:0;width:100%;height:100%}
+.n-h{font:900 30px/1.08 Heebo;padding:14px 20px 0}.n-h em{font-style:normal;color:#B7791F}
+.n-ch{display:flex;gap:8px;padding:12px 18px 0}.n-ch span{font:700 14px/1 Heebo;padding:9px 12px;border-radius:99px;background:#E1ECE6;color:#18352E;white-space:nowrap}
+#mwa{position:absolute;left:14px;right:14px;bottom:18px;z-index:18;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#06301A;font:800 18px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9);opacity:0}#mwa svg{width:22px;height:22px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0}
+/* lens */
+#lens{position:absolute;width:330px;height:330px;margin:-165px;border-radius:50%;z-index:26;opacity:0;pointer-events:none}
+#lens .gl{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:#fff;border:12px solid #fff;box-shadow:0 0 0 3px rgba(11,19,36,.25),0 30px 60px -18px rgba(8,20,60,.8),inset 0 0 30px rgba(0,0,0,.12)}
+#lens .h{position:absolute;width:34px;height:150px;border-radius:17px;background:linear-gradient(90deg,#0B1324,#2a3350,#0B1324);left:270px;top:262px;transform:rotate(-45deg);transform-origin:50% 0}
+#lens .z{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;transition:none}
+#z1{font:bold 25px/1.4 Arial;color:#7d8481;white-space:nowrap}#z1>div{background:rgba(255,230,80,.45);padding:6px 10px}
+#z2{flex-direction:column;gap:10px}
+#z2 .pp{display:inline-flex;align-items:center;gap:12px;background:#18352E;color:#fff;border-radius:18px;padding:16px 20px;font:900 31px/1 Heebo;white-space:nowrap}
+#z2 .pp:before{content:"";width:18px;height:18px;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 6px rgba(61,220,132,.3)}
+#z2 small{font:700 24px/1 Heebo;color:#18352E}
+.ring{position:absolute;border:6px solid #fff;border-radius:50%;box-shadow:0 0 0 6px rgba(255,255,255,.2);opacity:0;z-index:24}
+.mk{position:absolute;z-index:27;display:flex;align-items:center;gap:14px;background:#0B1324;border-radius:20px;padding:15px 22px;font:800 34px/1 Heebo;color:#fff;opacity:0;box-shadow:0 18px 36px -16px rgba(8,20,60,.7);white-space:nowrap}
+.mk i{width:46px;height:46px;border-radius:50%;background:#fff;color:#0B1324;display:grid;place-items:center;font:900 30px/1 Heebo;font-style:normal}
+#bub{position:absolute;right:60px;width:340px;top:1040px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 27px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(11,19,36,.5);opacity:0;z-index:28}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#667}
+/* end */
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(255,255,255,.14),transparent 70%),linear-gradient(170deg,#2A66F0,#1C4FCF 60%,#173FA8)}
+#end:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.08) 1.5px,transparent 1.5px);background-size:72px 72px}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}#end .logo .wm small{color:#DCEBFF}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#fff;color:#1C4FCF;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em;color:#fff}
+.e-h em{font-style:normal;color:#0B1324}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#E6F0FF}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 30px 70px -18px rgba(8,20,60,.7)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 50px/1.36 Heebo;color:#E6F0FF}#e3 b{color:#fff;font-weight:900}#e3 s{color:#BcD2F5}
+#e4{position:absolute;top:1210px;right:90px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.4);color:#fff}
+#e5{position:absolute;top:1310px;right:90px;font:700 40px/1.2 Heebo;color:#E6F0FF}
+#prog{position:absolute;left:0;top:0;height:6px;background:#fff;z-index:40}
+</style></head><body>
+<div class="stage">
+<div class="ph" id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:06</span><span class="bat"></span></div>
+ <div class="view" id="ov">
+  <div class="o-nav"><div><b>מרפאה וטרינרית פרווה</b><small>הוד השרון</small></div><span class="bg"></span></div>
+  <div class="o-hero"><svg width="70" height="70" viewBox="0 0 24 24" fill="#b5c0bb"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><circle cx="6.2" cy="10" r="2"/><circle cx="17.8" cy="10" r="2"/><circle cx="9.4" cy="6.4" r="2"/><circle cx="14.6" cy="6.4" r="2"/></svg></div>
+  <div class="o-h">ברוכים הבאים לאתר של המרפאה הווטרינרית פרווה</div>
+  <div class="o-p">המרפאה שלנו מעניקה שירותים וטרינריים מגוונים לכלבים ולחתולים. אנו מאמינים ביחס אישי לכל חיה ולכל משפחה, ומזמינים אתכם להכיר את הצוות ואת השירותים שלנו.</div>
+  <div class="o-p">במרפאה מבוצעים חיסונים, בדיקות תקופתיות, טיפולי שיניים, ניתוחים ועוד. לפרטים נוספים על השירותים ניתן לפנות למרפאה.</div>
+  <div class="o-more">קראו עוד &gt;&gt;</div>
+  <div class="o-p">הצוות שלנו מורכב מאנשי מקצוע מסורים שאוהבים חיות. אנו מקפידים על סטנדרטים גבוהים של טיפול, ניקיון ושירות.</div>
+  <div class="o-p">מאמרים: איך לשמור על שיני הכלב · חיסונים לגורים · חתול שלא אוכל · מתי להגיע לבדיקה</div>
+  <div class="o-p">המרפאה ממוקמת במרכז העיר, קרוב לתחבורה ציבורית. חניה ברחובות הסמוכים.</div>
+  <div class="o-ft"><span id="hrs">שעות קבלה: א׳–ה׳ 9:00–22:00 · ו׳ 9:00–13:00</span><br>טלפון: בדף צור קשר · כל הזכויות שמורות</div>
+ </div>
+ <div class="view" id="nv">
+  <div class="n-nav"><div class="br"><i><svg viewBox="0 0 24 24" fill="#F2C46B"><ellipse cx="12" cy="15.5" rx="4.6" ry="3.8"/><circle cx="6.2" cy="10" r="2"/><circle cx="17.8" cy="10" r="2"/><circle cx="9.4" cy="6.4" r="2"/><circle cx="14.6" cy="6.4" r="2"/></svg></i><div><b>פרווה</b><small>מרפאה וטרינרית · הוד השרון</small></div></div><span class="bg"></span></div>
+  <div id="open"><span class="d">פתוח עכשיו</span><small>עד <span dir="ltr">22:00</span></small></div>
+  <div class="n-hero"><svg viewBox="0 0 342 170" preserveAspectRatio="xMidYMid slice"><rect width="342" height="170" fill="#DCEBE4"/><circle cx="262" cy="56" r="44" fill="#F2C46B" opacity=".55"/><rect x="0" y="146" width="342" height="24" fill="#C6DDD2"/>
+   <g fill="#18352E"><ellipse cx="128" cy="118" rx="46" ry="30"/><circle cx="168" cy="82" r="24"/><ellipse cx="184" cy="62" rx="8" ry="16" transform="rotate(25 184 62)"/><ellipse cx="152" cy="62" rx="8" ry="16" transform="rotate(-25 152 62)"/><rect x="96" y="130" width="12" height="24" rx="6"/><rect x="146" y="130" width="12" height="24" rx="6"/><path d="M84 110 Q66 96 72 82" stroke="#18352E" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+   <circle cx="176" cy="80" r="3" fill="#fff"/><circle cx="160" cy="80" r="3" fill="#fff"/><ellipse cx="168" cy="92" rx="5" ry="3.5" fill="#F2C46B"/>
+   <g fill="#B7791F"><path d="M238 154 Q226 120 246 104 Q240 90 246 84 L254 96 L266 96 L272 84 Q278 92 272 104 Q290 122 278 154Z"/><path d="M276 146 Q300 146 296 120" stroke="#B7791F" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+   <circle cx="253" cy="106" r="2.5" fill="#fff"/><circle cx="265" cy="106" r="2.5" fill="#fff"/></svg></div>
+  <div class="n-h" style="font-size:27px">כלב צולע?<br>חתול לא אוכל?<br><em>תור עוד היום.</em></div>
+  <div class="n-ch"><span>בדיקה כללית</span><span>חיסונים</span><span>שיניים</span></div>
+ </div>
+ <div id="mwa">{{WA}}<span>לקביעת תור בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+</div></div></div>
+<div class="ring" id="r1"></div>
+<div id="lens"><div class="gl"><div class="z" id="z1"><div>שעות קבלה:<br>א׳–ה׳ <span dir="ltr">9:00–22:00</span><br>ו׳ <span dir="ltr">9:00–13:00</span></div></div><div class="z" id="z2"><span class="pp">פתוח עכשיו</span><small>עד <span dir="ltr">22:00</span> · תור בוואטסאפ</small></div></div><i class="h"></i></div>
+<div class="mk" id="k1" style="top:1500px;left:40px"><i>1</i>אין וואטסאפ</div>
+<div class="mk" id="k2" style="top:1220px;right:40px"><i>2</i>השעות? בתחתית.</div>
+<div id="bub">היי, הכלבה שלנו צולעת מהבוקר. אפשר להגיע היום?<small>21:07 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_W}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">עד 31.12: אתר מלא ב־1,000 ₪</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">מרפאות וטרינריות:</span></span><span class="ln"><span>״פתוחים עכשיו?״</span></span><span class="ln"><span><em>השעות קבורות למטה.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">התיקון:</span></span><span class="ln"><span>פתוח עכשיו, למעלה.</span></span><span class="ln"><span><em>תור בוואטסאפ.</em></span></span></div>
+ <div class="H" id="h3" style="font-size:78px"><span class="ln"><span class="lt">מבצע סוף שנה, עד 31.12:</span></span><span class="ln"><span>אתר מלא <em>ב־1,000 ₪</em></span></span><span class="ln"><span>במקום 2,900 ₪.</span></span></div>
+</div>
+<div class="cp">{{WA}}<span>שלחו <b>״כפה״</b> ל־<span class="tel">058-7336636</span></span></div>
+</div>
+<div id="end">
+ {{LOGO_W}}
+ <div class="e-chip">מבצע סוף שנה · עד 31.12</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״כפה״</em></span></span></div>
+ <div id="e0">+ שם המרפאה בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא למרפאה: <b>1,000 ₪</b><br>במקום <s>2,900 ₪</s>. מקדמה 300 ₪,<br>השאר כשהאתר באוויר ואתם מרוצים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>מותאם לטלפון</span><span>נגיש לפי התקן</span></div>
+ <div id="e5">5 סבבי תיקונים · בלי מנוי חודשי</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/122, g=b=>b*B; const END=g(18); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const K1=g(1.5), LENS=g(2.5), FOUND=g(4), DROP=g(6), TAP=g(12), BUB=g(12.5);
+let FY=0;
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(5.25),true,t); lines('h2',DROP+.1,g(12.75),false,t); lines('h3',g(13),END-0.3,false,t);
+ // old site scrolls down to the footer while the lens hunts
+ if(!FY){FY=$('hrs').offsetTop;}
+ const sc=-(FY-560)*eio(p(t,0.15,FOUND));
+ $('ov').style.transform=`translateY(${sc}px)`;
+ // fix: wipe in the new site on the drop
+ const w=eio(p(t,DROP,DROP+.32)); $('nv').style.clipPath=`inset(0 0 0 ${100-100*w}%)`;
+ $('mwa').style.opacity=cl(p(t,DROP+.2,DROP+.45)); $('mwa').style.transform=`translateY(${(1-eb(p(t,DROP+.2,DROP+.5)))*60}px)`;
+ // camera: slow push from frame 0, push-in on the drop, pull back before the tap
+ const push=1.04-.04*eo(p(t,0,g(2))) + .16*eio(p(t,DROP,DROP+.4))*(1-eio(p(t,g(10),g(11.25))));
+ $('ph').style.transform=`scale(${push})`;
+ $('ph').style.top=(880+40*eio(p(t,DROP,DROP+.4))*(1-eio(p(t,g(10),g(11.25)))))+'px';
+ 
+ // ring 1 on the empty bottom: no WA
+ const a1=eb(p(t,K1,K1+.3)), gone=p(t,g(5.5),DROP);
+ const r=$('r1'); r.style.left='360px'; r.style.top='1560px'; r.style.width='360px'; r.style.height='120px'; r.style.opacity=cl(a1*1.4)*(1-gone); r.style.transform=`scale(${.7+.3*a1})`;
+ $('k1').style.opacity=cl(a1*1.4)*(1-gone); $('k1').style.transform=`translateY(${(1-a1)*24}px)`;
+ // lens: enters, hunts, lands on the footer hours (FOUND), then on the drop jumps to the open pill
+ const li=eo(p(t,LENS,LENS+.35)), lj=eio(p(t,DROP,DROP+.35)), lo=p(t,g(9.5),g(10.25));
+ const hu=p(t,LENS,FOUND); let lx=760-200*eio(hu)+60*Math.sin(hu*Math.PI*2), ly=1150+300*eio(hu);
+ if(t>=DROP){lx=lx+(560-lx)*lj; ly=ly+(1040-ly)*lj;}
+ const L=$('lens'); L.style.left=lx+'px'; L.style.top=ly+'px'; L.style.opacity=li*(1-lo); L.style.transform=`scale(${(.6+.4*li)*(1+.08*Math.sin(p(t,FOUND,FOUND+.3)*Math.PI))})`;
+ $('z1').style.opacity=1-cl(lj*2); $('z2').style.opacity=cl(lj*2-1); $('z1').style.transform=`scale(${.75+.25*eo(p(t,FOUND-.3,FOUND))})`;
+ $('hrs').style.background=t>FOUND?'rgba(255,230,80,.5)':'none';
+ const a2=eb(p(t,FOUND,FOUND+.3)); $('k2').style.opacity=cl(a2*1.4)*(1-gone); $('k2').style.transform=`translateY(${(1-a2)*24}px)`;
+ // tap + bubble
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('mwa').style.transform+=` scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const b1=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=cl(b1*1.5); $('bub').style.transform=`translateY(${(1-b1)*30}px) scale(${.92+.08*b1})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
