@@ -1,0 +1,223 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><link rel="stylesheet" href="node_modules/@fontsource/david-libre/700.css">
+<style>
+/* REEL60 (24.12) FAMILY PHOTOGRAPHERS, format 4 old→new. Composition: GIANT TYPOGRAPHY + one phone. Deep navy stage, the year '20/12' in huge outlined numerals on the right,
+   phone on the left with a 2012 black 'flash-style' site; 2 numbered callouts; tape-stop; DROP = camera-SHUTTER iris opens on the new site while the year rolls 12→27;
+   gallery scroll, push-in, WA tap + client bubble; dark end card. 118 bpm lo-fi → nu-disco. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#060B17}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(55% 35% at 70% 62%,rgba(63,149,246,.20),transparent 70%),radial-gradient(40% 25% at 20% 75%,rgba(37,99,235,.18),transparent 70%),#060B17;color:#fff}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#fff}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#9FB3D1;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.55);color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 88px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap;color:#fff}
+.H .lt{font-weight:800;font-size:54px;display:block;margin-bottom:10px;color:#AFC4E4}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 30px rgba(63,149,246,.55)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:760px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900;color:#2563EB}.cp .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324}
+/* giant year */
+.yr{position:absolute;right:40px;width:520px;z-index:1;direction:ltr;display:flex;justify-content:flex-end}
+.yr .d{position:relative;width:250px;height:400px;overflow:hidden}
+.yr .d>div{position:absolute;left:0;top:0;width:250px}
+.yr .d span{display:block;height:400px;font:900 420px/400px Heebo;text-align:center;color:transparent;-webkit-text-stroke:4px rgba(63,149,246,.75);letter-spacing:-.04em}
+.yr .d span.f{color:rgba(63,149,246,.16)}
+#y1{top:880px}#y2{top:1250px}
+.yl{display:none;position:absolute;right:96px;top:1660px;font:700 30px/1 Heebo;color:#7F97BC;z-index:2;letter-spacing:.02em}
+/* phone */
+.ph{position:absolute;width:400px;height:820px;top:900px;left:110px;transform-origin:50% 40%;z-index:5}
+.phone{position:absolute;inset:0;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:0 70px 110px -30px rgba(0,0,0,.9),0 0 0 2px #3a4566 inset,0 0 90px -20px rgba(63,149,246,.55)}
+.scr{width:374px;height:794px;border-radius:48px;overflow:hidden;position:relative;background:#000}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#000;color:#ddd}
+.sb .bat{width:25px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:374px;font-family:Heebo}
+/* OLD 2012 */
+#ov{background:#000;color:#aaa}
+.o-top{padding:66px 16px 8px;text-align:center}
+.o-top b{font:italic 26px/1 'Times New Roman',serif;color:#d8c9a0;letter-spacing:.04em}
+.o-top small{display:block;font:11px Arial;color:#777;margin-top:6px}
+.o-nav{display:flex;justify-content:center;gap:8px;font:11px Arial;color:#6a8;padding:6px 0 10px;border-bottom:1px solid #333}
+.o-slide{margin:10px 26px 0;height:200px;background:#222 url(assets/gen/ph-hero.jpg) center/cover;position:relative;filter:saturate(.5) contrast(.9);border:3px solid #444}
+.o-slide i{position:absolute;top:84px;font:bold 22px Arial;color:#fff;background:rgba(0,0,0,.6);padding:4px 8px;font-style:normal}
+.o-slide .l{left:0}.o-slide .r{right:0}
+.o-cap{text-align:center;font:10px Arial;color:#777;margin-top:5px}
+#thumbs{display:grid;grid-template-columns:repeat(6,40px);gap:5px;justify-content:center;margin:12px 0 0}
+#thumbs span{height:30px;background:#333 center/cover;border:1px solid #555;filter:saturate(.4)}
+.o-h{font:bold 15px Arial;color:#d8c9a0;padding:14px 18px 4px}
+.o-p{padding:3px 18px;font:11px/1.5 Arial;color:#888}
+#form{margin:8px 18px 0;padding:8px;border:1px solid #444;font:10px Arial;color:#888}
+#form div{height:14px;background:#1a1a1a;border:1px solid #444;margin:4px 0}
+#form u{display:inline-block;margin-top:3px;padding:3px 10px;background:#444;color:#ccc;text-decoration:none}
+.o-ft{margin:12px 0 0;padding:10px 0 60px;text-align:center;font:10px Arial;color:#555}
+.o-mus{position:absolute;top:66px;left:12px;font:10px Arial;color:#6a8}
+/* NEW */
+#nv{background:#F4EDE3;color:#10283A;height:794px;clip-path:circle(0px at 50% 45%)}
+#nvi{position:absolute;top:0;left:0;width:374px}
+.n-nav{position:absolute;top:54px;left:0;right:0;z-index:3;padding:10px 18px;display:flex;justify-content:space-between;align-items:center;color:#fff}
+.br{display:flex;align-items:center;gap:10px}.br i{width:40px;height:40px;border-radius:50%;background:#F4EDE3;display:grid;place-items:center}.br i svg{width:26px;height:26px}
+.br b{font:900 25px/1 'David Libre',Heebo;display:block}.br small{font:600 12px/1 Heebo;color:#FCE7D2;display:block;margin-top:4px}
+.bg{width:22px;height:14px;border-top:2.5px solid #fff;border-bottom:2.5px solid #fff;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #fff}
+.n-hero{height:470px;position:relative;overflow:hidden;background:#0F2A3D}
+.n-hero .im{position:absolute;inset:-20px;background:url(assets/gen/ph-sea.jpg) center 60%/cover}
+.n-hero svg.fam{position:absolute;left:0;right:0;bottom:62px;width:374px;height:150px}
+.n-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,40,58,.55),transparent 30%,transparent 55%,rgba(16,40,58,.75))}
+.n-h{position:absolute;right:20px;left:20px;bottom:22px;z-index:2;color:#fff;font:700 31px/1.12 'David Libre',Heebo}
+.n-h em{font-style:normal;color:#FFD2A8}
+.n-ch{display:flex;gap:7px;padding:14px 16px 0;flex-wrap:nowrap}.n-ch span{font:700 13.5px/1 Heebo;padding:9px 11px;border-radius:99px;background:#E8DCCB;color:#10283A;white-space:nowrap}
+.n-t{font:800 20px/1 Heebo;padding:18px 18px 10px;display:flex;justify-content:space-between}.n-t small{font:600 13px/1 Heebo;color:#2C7A7B}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 14px}
+.gal div{border-radius:14px;background:#ccc center/cover;height:150px}
+.gal .w{grid-column:span 2;height:180px}
+.n-q{margin:16px 14px 0;padding:16px;border-radius:16px;background:#10283A;color:#F4EDE3;font:600 15px/1.45 Heebo}.n-q b{color:#FFD2A8}
+#mwa{position:absolute;left:14px;right:14px;bottom:18px;z-index:18;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#06301A;font:800 18px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9);opacity:0}#mwa svg{width:22px;height:22px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0}
+/* shutter + flash */
+#shut{position:absolute;inset:0;z-index:21;pointer-events:none;opacity:0}
+#flash{position:absolute;inset:0;z-index:22;background:#fff;opacity:0}
+.ring{position:absolute;border:6px solid #3F95F6;border-radius:18px;box-shadow:0 0 24px rgba(63,149,246,.8);opacity:0;z-index:24}
+.mk{position:absolute;z-index:27;display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:15px 22px;font:800 34px/1 Heebo;color:#0B1324;opacity:0;box-shadow:0 18px 36px -16px rgba(0,0,0,.7);white-space:nowrap}
+.mk i{width:46px;height:46px;border-radius:50%;background:#2563EB;color:#fff;display:grid;place-items:center;font:900 30px/1 Heebo;font-style:normal}
+#bub{position:absolute;right:190px;width:380px;top:1080px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 28px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(0,0,0,.6);opacity:0;z-index:28}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#667}
+/* end */
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.22),transparent 70%),#060B17}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}#end .logo .wm b{color:#fff}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.55);color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em;color:#fff}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 30px rgba(63,149,246,.55)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C9D6EA}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 30px 70px -18px rgba(0,0,0,.7),0 0 80px -20px rgba(63,149,246,.6)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 50px/1.36 Heebo;color:#C9D6EA}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7F97BC}
+#e4{position:absolute;top:1210px;right:90px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.5);color:#fff}
+#e5{position:absolute;top:1310px;right:90px;font:700 40px/1.2 Heebo;color:#C9D6EA}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+</style></head><body>
+<div class="stage">
+<div class="yr" id="y1"><div class="d"><div><span>2</span></div></div><div class="d"><div><span>0</span></div></div></div>
+<div class="yr" id="y2"><div class="d"><div id="dA"><span>1</span><span>4</span><span>8</span><span class="f">2</span></div></div><div class="d"><div id="dB"><span>2</span><span>5</span><span>9</span><span class="f">7</span></div></div></div>
+<div class="yl" id="yl">האתר נתקע ב־2012.</div>
+<div class="ph" id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb" id="sb"><span>21:40</span><span class="bat"></span></div>
+ <div class="view" id="ov">
+  <div class="o-mus">♫ מוזיקה: ON</div>
+  <div class="o-top"><b>Or Yam Photography</b><small>צילום משפחות · נתניה</small></div>
+  <div class="o-nav"><span>ראשי</span>|<span>גלריה</span>|<span>אודות</span>|<span>צור קשר</span></div>
+  <div class="o-slide"><i class="r">◀</i><i class="l">▶</i></div>
+  <div class="o-cap">תמונה 3 מתוך 48 · לחצו להגדלה</div>
+  <div id="thumbs"><span style="background-image:url(assets/gen/ph-sea.jpg)"></span><span style="background-image:url(assets/gen/ph-night.jpg)"></span><span style="background-image:url(assets/gen/ph-hero.jpg)"></span><span style="background-image:url(assets/gen/ph-sea.jpg)"></span><span style="background-image:url(assets/gen/ph-night.jpg)"></span><span style="background-image:url(assets/gen/ph-hero.jpg)"></span><span style="background-image:url(assets/gen/ph-night.jpg)"></span><span style="background-image:url(assets/gen/ph-hero.jpg)"></span><span style="background-image:url(assets/gen/ph-sea.jpg)"></span><span style="background-image:url(assets/gen/ph-hero.jpg)"></span><span style="background-image:url(assets/gen/ph-sea.jpg)"></span><span style="background-image:url(assets/gen/ph-night.jpg)"></span></div>
+  <div class="o-h">ברוכים הבאים לאתר הצילום שלי</div>
+  <div class="o-p">אני מצלמת משפחות, הריון וילדים. לצפייה בגלריה המלאה יש להתקין Flash Player. לפרטים ומחירים יש למלא את הטופס ואחזור אליכם.</div>
+  <div id="form">שם:<div></div>טלפון:<div></div><u>שלח</u></div>
+  <div class="o-ft">© 2012 כל הזכויות שמורות · עודכן לאחרונה: 2012</div>
+ </div>
+ <div class="view" id="nv"><div id="nvi">
+  <div class="n-nav"><div class="br"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="11" r="4.5" fill="#E08A52"/><path d="M3 16c3-2 6-2 9 0s6 2 9 0" stroke="#2C7A7B" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></i><div><b>אור ים</b><small>צילום משפחות · נתניה</small></div></div><span class="bg"></span></div>
+  <div class="n-hero"><div class="im" id="him"></div>
+   <svg class="fam" viewBox="0 0 374 150"><g fill="#0E2232" opacity=".88"><circle cx="150" cy="38" r="13"/><path d="M134 54 Q150 46 166 54 L170 112 L130 112Z"/><rect x="136" y="110" width="10" height="34" rx="5"/><rect x="154" y="110" width="10" height="34" rx="5"/>
+    <circle cx="214" cy="44" r="12"/><path d="M199 60 Q214 52 229 60 L236 116 L192 116Z"/><rect x="202" y="114" width="9" height="30" rx="4.5"/><rect x="218" y="114" width="9" height="30" rx="4.5"/>
+    <circle cx="184" cy="80" r="9"/><path d="M174 92 Q184 86 194 92 L196 126 L172 126Z"/><rect x="176" y="124" width="7" height="20" rx="3.5"/><rect x="186" y="124" width="7" height="20" rx="3.5"/>
+    <path d="M166 70 L176 96" stroke="#0E2232" stroke-width="6" stroke-linecap="round"/><path d="M200 74 L192 96" stroke="#0E2232" stroke-width="6" stroke-linecap="round"/></g></svg>
+   <div class="n-h">הרגעים שלכם,<br><em>באור של שקיעה.</em></div></div>
+  <div class="n-ch"><span>צילומי משפחה</span><span>הריון וניובורן</span><span>בר/בת מצווה</span></div>
+  <div class="n-t">מהגלריה <small>צילומים לדוגמה</small></div>
+  <div class="gal"><div class="w" style="background-image:url(assets/gen/ph-hero.jpg)"></div><div style="background-image:url(assets/gen/ph-night.jpg)"></div><div style="background-image:url(assets/gen/ph-sea.jpg);background-position:30% 50%"></div></div>
+  <div class="n-q">איך זה עובד: <b>בודקים תאריך בוואטסאפ</b>, בוחרים חוף או בית, ומקבלים גלריה דיגיטלית.</div>
+ </div></div>
+ <svg id="shut" viewBox="0 0 374 794" preserveAspectRatio="none"><g id="blades" fill="#0B1324" stroke="#1E2A44" stroke-width="2"></g></svg>
+ <div id="flash"></div>
+ <div id="mwa">{{WA}}<span>בדיקת תאריך פנוי בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+</div></div></div>
+<div class="ring" id="r1"></div><div class="ring" id="r2"></div>
+<div class="mk" id="k1" style="top:1060px;right:190px"><i>1</i>תמונות בגודל בול</div>
+<div class="mk" id="k2" style="top:1440px;right:190px"><i>2</i>טופס. בלי וואטסאפ.</div>
+<div id="bub">היי! אפשר לקבוע צילומי משפחה בחוף, בשישי בבוקר?<small>21:41 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">עד 31.12: אתר מלא ב־1,000 ₪</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">צלמי משפחה:</span></span><span class="ln"><span>הצילומים מ־2026.</span></span><span class="ln"><span><em>האתר מ־2012.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">אותו עסק, אתר חדש:</span></span><span class="ln"><span>תמונות במסך מלא.</span></span><span class="ln"><span><em>תאריך פנוי בוואטסאפ.</em></span></span></div>
+ <div class="H" id="h3" style="font-size:80px"><span class="ln"><span class="lt">מבצע סוף שנה, עד 31.12:</span></span><span class="ln"><span>אתר מלא <em>ב־1,000 ₪</em></span></span><span class="ln"><span>במקום 2,900 ₪.</span></span></div>
+</div>
+<div class="cp">{{WA}}<span>שלחו <b>״פריים״</b> ל־<span class="tel">058-7336636</span></span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">מבצע סוף שנה · עד 31.12</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״פריים״</em></span></span></div>
+ <div id="e0">+ שם העסק בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא לצלמים: <b>1,000 ₪</b><br>במקום <s>2,900 ₪</s>. מקדמה 300 ₪,<br>השאר כשהאתר באוויר ואתם מרוצים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>מותאם לטלפון</span><span>נגיש לפי התקן</span></div>
+ <div id="e5">5 סבבי תיקונים · בלי מנוי חודשי</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/118, g=b=>b*B; const END=g(18); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const K1=g(1.5), K2=g(3), STOP=g(5.5), DROP=g(6), PUSH=g(10), TAP=g(12), BUB=g(12.5);
+// shutter blades (6) drawn around the screen centre
+const N=6, cx=187, cy=360, R=900; let bl='';
+for(let i=0;i<N;i++)bl+=`<path id="b${i}" d=""/>`; $('blades').innerHTML=bl;
+function blades(open){ // open 0 = closed, 1 = fully open
+ const r=open*560;
+ for(let i=0;i<N;i++){const a=i*2*Math.PI/N+open*.9, a2=a+2*Math.PI/N;
+  const p1=[cx+r*Math.cos(a),cy+r*Math.sin(a)], p2=[cx+R*Math.cos(a),cy+R*Math.sin(a)], p3=[cx+R*Math.cos(a2+.35),cy+R*Math.sin(a2+.35)], p4=[cx+r*Math.cos(a2),cy+r*Math.sin(a2)];
+  $('b'+i).setAttribute('d',`M${p1} L${p2} L${p3} L${p4}Z`);}}
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%'; document.querySelector('#main .chip').style.opacity=1-p(t,g(12.6),g(13));
+ lines('h1',0,g(5.25),true,t); lines('h2',DROP+.12,g(12.75),false,t); lines('h3',g(13),END-0.3,false,t);
+ // old site: slow lo-fi drift, slows to a stop with the tape
+ const os=-120*eio(p(t,0,STOP)); $('ov').style.transform=`translateY(${os}px)`;
+ // shutter: closes over the old site on the stop, opens on the drop onto the new site
+ const close=eio(p(t,STOP,DROP)), open=eo(p(t,DROP,DROP+.42));
+ const sh=$('shut'); sh.style.opacity=t>=STOP&&t<DROP+.45?1:0; blades(t<DROP?1-close:open);
+ $('nv').style.clipPath=t<DROP?'circle(0px at 50% 45%)':`circle(${open*560}px at 50% 45%)`;
+ $('flash').style.opacity=t>=DROP?.85*(1-p(t,DROP,DROP+.18)):0;
+ $('sb').style.background=t>=DROP?'#10283A':'#000'; $('sb').style.color=t>=DROP?'#fff':'#ddd';
+ // new site: hero Ken Burns, then gallery scroll on beats 8 & 9, back to WA
+ $('him').style.transform=`scale(${1.12-.08*p(t,DROP,g(10))})`;
+ const ns=-250*eio(p(t,g(8),g(8.6)))-130*eio(p(t,g(9),g(9.6)));
+ $('nvi').style.transform=`translateY(${ns}px)`;
+ $('mwa').style.opacity=cl(p(t,g(7),g(7)+.08)); $('mwa').style.transform=`translateY(${(1-eb(p(t,g(7),g(7.4))))*60}px)`;
+ // year: 12 → 27 roll on the drop (digit A first, B 0.06 s later)
+ const rA=eio(p(t,DROP-.05,DROP+.5)), rB=eio(p(t,DROP+.01,DROP+.62));
+ $('dA').style.transform=`translateY(${-1200*rA}px)`; $('dB').style.transform=`translateY(${-1200*rB}px)`;
+ const wob=t>STOP&&t<DROP?Math.sin((t-STOP)*40)*6*(1-close):0; $('y2').style.transform=`translateX(${wob}px)`;
+ $('yl').textContent=t>=DROP?'ככה נכנסים ל־2027.':'האתר נתקע ב־2012.';
+ $('yl').style.color=t>=DROP?'#CFE3FF':'#7F97BC';
+ // camera: slow push from frame 0, push-in before the tap, release on the bubble
+ const s=1.0+.035*eo(p(t,0,STOP))+.14*eio(p(t,PUSH,g(11.25)))*(1-eio(p(t,g(13),g(14))));
+ const dx=150*eio(p(t,PUSH,g(11.25)))*(1-eio(p(t,g(13),g(14))));
+ $('ph').style.transform=`translateX(${dx}px) scale(${s})`;
+ // callouts
+ const gone=p(t,g(5.25),STOP);
+ const a1=eb(p(t,K1,K1+.3)); const r1=$('r1'); r1.style.left='128px';r1.style.top='1160px';r1.style.width='364px';r1.style.height='84px';
+ r1.style.opacity=cl(a1*1.4)*(1-gone); r1.style.transform=`scale(${.8+.2*a1})`; $('k1').style.opacity=cl(a1*1.4)*(1-gone); $('k1').style.transform=`translateY(${(1-a1)*24}px)`;
+ const a2=eb(p(t,K2,K2+.3)); const r2=$('r2'); r2.style.left='136px';r2.style.top='1330px';r2.style.width='348px';r2.style.height='96px';
+ r2.style.opacity=cl(a2*1.4)*(1-gone); r2.style.transform=`scale(${.8+.2*a2})`; $('k2').style.opacity=cl(a2*1.4)*(1-gone); $('k2').style.transform=`translateY(${(1-a2)*24}px)`;
+ // tap + bubble
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('mwa').style.transform+=` scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const b1=eb(p(t,BUB,BUB+.34)); $('bub').style.opacity=cl(b1*1.5); $('bub').style.transform=`translateY(${(1-b1)*30}px) scale(${.92+.08*b1})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>

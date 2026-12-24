@@ -1,0 +1,183 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL61 (24.12) PERSONAL TRAINERS, format 7 'מה מקבלים'. Composition: SPLIT SCREEN on a LIGHT sky stage with a soft dot matrix (no grid):
+   right = glass checklist card that ticks one row per 2 beats, left = phone where each ticked item lands in the site; DROP = price stamp
+   1,000 ₪ slams over the card; scroll + WA tap + client bubble; light end card. 140 bpm trap, one instrument per tick. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#EEF3FB}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 35% at 70% 55%,rgba(63,149,246,.20),transparent 70%),linear-gradient(175deg,#F7FAFF,#E6EEFA);color:#0B1324}
+.stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(37,99,235,.16) 2px,transparent 2.5px);background-size:48px 48px}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#0B1324}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#4A5873;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px;box-shadow:0 14px 30px -12px rgba(37,99,235,.6)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#fff}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 90px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap;color:#0B1324}
+.H .lt{font-weight:800;font-size:54px;display:block;margin-bottom:10px;color:#3C4A63}
+.H em{font-style:normal;color:#2563EB}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:760px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#0B1324;color:#fff;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 18px 40px -16px rgba(11,19,36,.5)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900;color:#8FC1FF}.cp .tel{font:900 42px/1 Heebo;direction:ltr}
+/* checklist card */
+#card{position:absolute;right:70px;width:470px;top:880px;height:650px;border-radius:36px;background:rgba(255,255,255,.82);border:1.5px solid rgba(37,99,235,.18);box-shadow:0 40px 80px -30px rgba(11,40,100,.35);z-index:4;padding:26px 30px;box-sizing:border-box}
+#card h4{margin:0 0 10px;font:800 30px/1 Heebo;color:#2563EB;display:flex;justify-content:space-between}#card h4 small{font:700 26px/1 Heebo;color:#7A879E}
+.row{display:flex;align-items:center;gap:20px;height:104px;border-bottom:1.5px dashed rgba(11,19,36,.12);font:800 37px/1.1 Heebo;color:#9AA6BB}
+.row:last-child{border:0}
+.row .bx{flex:none;width:58px;height:58px;border-radius:16px;border:3px solid #C5D0E2;display:grid;place-items:center;background:#fff}
+.row .bx svg{width:38px;height:38px}
+.row .bx path{stroke-dasharray:30;stroke-dashoffset:30}
+.row.on{color:#0B1324}.row.on .bx{background:#2563EB;border-color:#2563EB;box-shadow:0 8px 20px -6px rgba(37,99,235,.7)}
+/* stamp */
+#stamp{position:absolute;right:90px;top:1040px;z-index:12;width:460px;box-sizing:border-box;padding:30px 26px;border-radius:30px;background:#0B1324;color:#fff;text-align:center;box-shadow:0 40px 80px -24px rgba(11,19,36,.6),0 0 0 6px rgba(37,99,235,.35);opacity:0}
+#stamp .k{font:700 30px/1 Heebo;color:#8FC1FF}
+#stamp .v{white-space:nowrap;font:900 118px/1 Heebo;margin:14px 0 8px;letter-spacing:-.03em}
+#stamp .v small{font-size:64px}
+#stamp .o{white-space:nowrap;font:600 32px/1.2 Heebo;color:#C5CEE0}#stamp .o s{color:#8D9AB3}
+#stamp .d{margin-top:16px;font:800 30px/1.2 Heebo;color:#fff;background:#2563EB;border-radius:16px;padding:14px}
+/* phone */
+.ph{position:absolute;width:400px;height:820px;top:880px;left:80px;transform-origin:50% 40%;z-index:5}
+.phone{position:absolute;inset:0;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:0 60px 90px -30px rgba(11,40,100,.55),0 0 0 2px #3a4566 inset}
+.scr{width:374px;height:794px;border-radius:48px;overflow:hidden;position:relative;background:#F5F4EF}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#16181D;color:#fff}
+.sb .bat{width:25px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+#site{position:absolute;top:54px;left:0;width:374px;font-family:Heebo;color:#16181D}
+.sk{background:#E3E1DA;border-radius:12px}
+.n-nav{padding:10px 18px;display:flex;justify-content:space-between;align-items:center;background:#16181D;color:#fff}
+.br{display:flex;align-items:center;gap:10px}.br i{width:40px;height:40px;border-radius:12px;background:#F5B83D;display:grid;place-items:center}.br i svg{width:26px;height:26px}
+.br b{font:900 25px/1 Heebo;display:block}.br small{font:600 12px/1 Heebo;color:#F5B83D;display:block;margin-top:4px}
+.bg{width:22px;height:14px;border-top:2.5px solid #fff;border-bottom:2.5px solid #fff;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #fff}
+.hero{position:relative;height:300px;background:#16181D;color:#fff;overflow:hidden}
+.hero svg{position:absolute;left:0;bottom:0;width:374px;height:300px}
+.hero h5{position:absolute;right:20px;top:26px;margin:0;font:900 31px/1.05 Heebo;letter-spacing:-.01em}.hero h5 em{font-style:normal;color:#F5B83D}
+.hero p{position:absolute;right:20px;top:136px;margin:0;font:500 15px/1.4 Heebo;color:#C9CBD2;width:190px}
+.chs{display:flex;gap:7px;padding:14px 16px 0}.chs span{font:700 14px/1 Heebo;padding:9px 12px;border-radius:99px;background:#ECE9DF;white-space:nowrap}
+.sch{margin:14px 16px 0;border-radius:18px;background:#fff;box-shadow:0 10px 24px -14px rgba(0,0,0,.25);padding:14px 16px}
+.sch b{font:800 18px/1 Heebo;display:flex;justify-content:space-between}.sch b small{font:700 13px/1 Heebo;color:#9A6A00}
+.sl{display:flex;justify-content:space-between;font:600 15px/1 Heebo;padding:11px 0;border-bottom:1px solid #EEE}.sl:last-child{border:0}.sl span:last-child{direction:ltr;color:#555}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 16px 0}
+.pr div{background:#16181D;color:#fff;border-radius:16px;padding:14px;font:700 14px/1.3 Heebo}.pr div b{display:block;font:900 22px/1.1 Heebo;color:#F5B83D;margin-top:4px}
+#a11y{position:absolute;left:12px;bottom:92px;width:48px;height:48px;border-radius:50%;background:#2563EB;display:grid;place-items:center;z-index:17;box-shadow:0 8px 18px -6px rgba(37,99,235,.8);opacity:0}
+#a11y svg{width:30px;height:30px}
+#mwa{position:absolute;left:14px;right:14px;bottom:18px;z-index:18;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#06301A;font:800 18px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9);opacity:0}#mwa svg{width:22px;height:22px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0}
+.rev{position:absolute;z-index:8;display:flex;align-items:center;gap:10px;background:#FFF7DA;border:1.5px solid #F0D98A;border-radius:14px;padding:12px 16px;font:700 26px/1 Heebo;color:#5A4500;box-shadow:0 14px 28px -14px rgba(0,0,0,.3);opacity:0;white-space:nowrap}
+#bub{position:absolute;right:80px;width:400px;top:1120px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 28px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(11,19,36,.4);opacity:0;z-index:28}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#667}
+/* end */
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.20),transparent 70%),linear-gradient(175deg,#F7FAFF,#E6EEFA)}
+#end:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(37,99,235,.16) 2px,transparent 2.5px);background-size:48px 48px}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}#end .logo .wm b{color:#0B1324}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em;color:#0B1324}
+.e-h em{font-style:normal;color:#2563EB}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#3C4A63}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#0B1324;color:#fff;display:flex;align-items:center;justify-content:space-between;box-shadow:0 30px 70px -18px rgba(11,19,36,.5)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 50px/1.36 Heebo;color:#3C4A63}#e3 b{color:#0B1324;font-weight:900}#e3 s{color:#8D9AB3}
+#e4{position:absolute;top:1210px;right:90px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:#fff;border:1.5px solid rgba(37,99,235,.3);color:#0B1324}
+#e5{position:absolute;top:1310px;right:90px;font:700 40px/1.2 Heebo;color:#2563EB}
+#prog{position:absolute;left:0;top:0;height:6px;background:#2563EB;z-index:40}
+</style></head><body>
+<div class="stage">
+<div class="ph" id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>20:12</span><span class="bat"></span></div>
+ <div id="site">
+  <div class="n-nav" id="s1a"><div class="br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#16181D" stroke-width="2.6" stroke-linecap="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></i><div><b>דופק</b><small>אימון אישי · גבעתיים</small></div></div><span class="bg"></span></div>
+  <div class="hero" id="s1b"><svg viewBox="0 0 374 300"><circle cx="80" cy="180" r="80" fill="#F5B83D" opacity=".18"/><g fill="none" stroke="#F5B83D" stroke-width="7" transform="translate(-6 40) scale(.82)" stroke-linecap="round" stroke-linejoin="round"><circle cx="104" cy="88" r="15" fill="#F5B83D"/><path d="M100 108 L86 168 L118 206 L110 262"/><path d="M86 168 L58 214 L28 222"/><path d="M98 122 L136 142 L160 120"/><path d="M98 122 L66 136 L50 166"/></g><path d="M0 268 H374" stroke="#33363E" stroke-width="2"/></svg>
+   <h5>מתחילים<br>לזוז.<br><em>שיעור ניסיון.</em></h5><p>אימון אישי וקבוצות קטנות בגבעתיים, בסטודיו או בפארק.</p></div>
+  <div class="chs" id="s2"><span>אימון אישי</span><span>קבוצות קטנות</span><span>אונליין</span></div>
+  <div class="sch" id="s3"><b>מערכת השבוע <small>3 מקומות פנויים</small></b><div class="sl"><span>ראשון · קבוצה קטנה</span><span>06:30</span></div><div class="sl"><span>שלישי · אימון אישי</span><span>19:00</span></div><div class="sl"><span>חמישי · פארק</span><span>07:00</span></div></div>
+ </div>
+ <div id="a11y"><svg viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="4.5" r="2.2"/><path d="M5 8.5h14v2h-5v3.2l2.6 6.3-1.9.8L12 14.5l-2.7 6.3-1.9-.8L10 13.7V10.5H5z"/></svg></div>
+ <div id="mwa">{{WA}}<span>לשיעור ניסיון בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+</div></div></div>
+<div id="card"><h4>מה מקבלים <small>5 מתוך 5</small></h4>
+ <div class="row" id="c1"><span class="bx">{{CKB}}</span>עיצוב אישי</div>
+ <div class="row" id="c2"><span class="bx">{{CKB}}</span>מותאם לטלפון</div>
+ <div class="row" id="c3"><span class="bx">{{CKB}}</span>וואטסאפ בכל מסך</div>
+ <div class="row" id="c4"><span class="bx">{{CKB}}</span>נגיש לפי התקן</div>
+ <div class="row" id="c5"><span class="bx">{{CKB}}</span>5 סבבי תיקונים</div>
+</div>
+<div id="stamp"><div class="k">מבצע סוף שנה · עד 31.12</div><div class="v">1,000 <small>₪</small></div><div class="o">אתר מלא, במקום <s>2,900 ₪</s></div><div class="d">מקדמה 300 ₪. השאר כשהאתר באוויר.</div></div>
+
+<div id="bub">היי, ראיתי את האתר. יש מקום בקבוצה של ראשון?<small>20:13 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_L}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">מבצע סוף שנה · נשאר שבוע</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">מאמני ומאמנות כושר:</span></span><span class="ln"><span>מה מקבלים</span></span><span class="ln"><span><em>ב־1,000 ₪?</em></span></span></div>
+ <div class="H" id="h2" style="font-size:78px"><span class="ln"><span class="lt">אתר מלא, עד 31.12:</span></span><span class="ln"><span>1,000 ₪ במקום 2,900 ₪.</span></span><span class="ln"><span><em>מקדמה 300 ₪.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">והמתאמנים?</span></span><span class="ln"><span>רואים, בוחרים,</span></span><span class="ln"><span><em>כותבים לכם.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>שלחו <b>״אימון״</b> ל־<span class="tel">058-7336636</span></span></div>
+</div>
+<div id="end">
+ {{LOGO_L}}
+ <div class="e-chip">מבצע סוף שנה · עד 31.12</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״אימון״</em></span></span></div>
+ <div id="e0">+ שם העסק בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא למאמנים: <b>1,000 ₪</b><br>במקום <s>2,900 ₪</s>. מקדמה 300 ₪,<br>השאר כשהאתר באוויר ואתם מרוצים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>בלי התחייבות</span></div>
+ <div id="e5">רואים סקיצה לפני שמשלמים שקל.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/140, g=b=>b*B; const END=g(24); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const TK=[2,4,6,8,10].map(g), DROP=g(12), SCR=g(14), TAP=g(18), BUB=g(18.5);
+// site parts start as grey skeleton blocks
+const parts=['s1a','s1b','s2','s3'];
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(11.6),true,t); lines('h2',DROP+.1,g(17.6),false,t); lines('h3',g(18),END-0.3,false,t);
+ // ticks
+ TK.forEach((k,i)=>{const r=$('c'+(i+1)); const on=t>=k; r.classList.toggle('on',on);
+  const a=eb(p(t,k,k+.25)); r.querySelector('.bx').style.transform=`scale(${on?.85+.15*a+.12*Math.sin(p(t,k,k+.25)*Math.PI):1})`;
+  r.querySelector('path').style.strokeDashoffset=30*(1-eo(p(t,k,k+.22)));
+  r.style.transform=`translateX(${on?-10*Math.sin(p(t,k,k+.3)*Math.PI):0}px)`;});
+ // 1 design: skeleton -> colour (nav + hero)
+ const d1=eo(p(t,TK[0],TK[0]+.3));
+ ['s1a','s1b'].forEach(id=>{$(id).style.filter=`grayscale(${(1-d1)*.85}) opacity(${.7+.3*d1})`;});
+ // 2 mobile: chips + schedule snap in
+ const d2=eb(p(t,TK[1],TK[1]+.35)); $('s2').style.opacity=.5+.5*cl(d2); $('s2').style.transform=`translateX(${(1-d2)*-60}px)`;
+ $('s3').style.opacity=.5+.5*cl(eb(p(t,TK[1]+.12,TK[1]+.45))); $('s3').style.transform=`translateY(${(1-cl(eb(p(t,TK[1]+.12,TK[1]+.45))))*40}px)`;
+ // 3 WA button
+ const d3=eb(p(t,TK[2],TK[2]+.35)); $('mwa').style.opacity=cl(d3*1.4); $('mwa').style.transform=`translateY(${(1-d3)*60}px)`;
+ // 4 a11y
+ const d4=eb(p(t,TK[3],TK[3]+.35)); $('a11y').style.opacity=cl(d4*1.4); $('a11y').style.transform=`scale(${.4+.6*d4})`;
+ // 5 revisions note
+ // DROP: stamp slams over the card
+ const st=p(t,DROP,DROP+.28); const sc=t<DROP?0:(1.5-.5*eo(st)); $('stamp').style.opacity=t<DROP?0:cl(st*3)*(1-p(t,g(17.5),g(18)));
+ $('stamp').style.transform=`scale(${sc}) rotate(${-4+2*eo(st)}deg)`;
+ $('card').style.transform=`scale(${1-.04*Math.sin(p(t,DROP,DROP+.2)*Math.PI)})`; $('card').style.opacity=1-.55*p(t,DROP,DROP+.2);
+ // site scroll after the drop, back up to the WA button for the tap
+ const ys=-330*eio(p(t,SCR,SCR+.6))+180*eio(p(t,g(16),g(16.6)));
+ $('site').style.transform=`translateY(${ys}px)`;
+ // camera: phone pushes to centre-ish before the tap
+ const pu=eio(p(t,g(16),g(17)))*(1-eio(p(t,g(20),g(21))));
+ $('ph').style.transform=`translateX(${150*pu}px) scale(${1+.12*pu+.02*eo(p(t,0,g(4)))})`;
+ $('card').style.opacity=1-p(t,DROP,DROP+.16);
+ // tap + bubble
+ const tp=p(t,TAP-0.2,TAP+0.2); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.4); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('mwa').style.transform+=` scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const b1=eb(p(t,BUB,BUB+.3)); $('bub').style.opacity=cl(b1*1.5); $('bub').style.transform=`translateY(${(1-b1)*30}px) scale(${.92+.08*b1})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
