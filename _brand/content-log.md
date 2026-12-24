@@ -86,3 +86,4 @@ Do not repeat a topic, profession or concept site from the previous 2 weeks.
 | 2026-12-24 | PUBLISHED video STORY (reel60 photographers) 13:00 via Windsor | video id 1633069048576135, post id 1191245416888440 | | |
 | 2026-12-24 | PUBLISHED REEL (photographers old→new, reel60) 15:00 via Windsor | post id 1372907525912897_122118520137524445 (video 1489528755999450); post (family lawyers) scheduled 12:30 (1372907525912897_122118464691524445) | | |
 | 2026-12-24 | PUBLISHED photo STORY (behind the scenes, code סטורי) 19:00 via Windsor | photo id 122118554019524445, post id 1230910826070493 | | |
+| 2026-12-24 | PUBLISHED REEL2 (personal trainers checklist, reel61) 20:30 via Windsor | post id 1372907525912897_122118564003524445 (video 1936139397373536). Verified via get_data: all 3 items of 24.12 exist (post 12:30, reel 15:01, reel2 20:30) + 2 stories | | |
