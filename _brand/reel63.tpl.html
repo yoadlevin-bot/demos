@@ -1,0 +1,161 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL63 (25.12) SPEECH THERAPISTS, format 5 'POV 23:00'. Composition: FULL-BLEED POV, no device: the whole frame is the parent's phone
+   screen at night. Dark-mode search -> thumb taps the clinic -> the light site loads -> thumb scrolls -> taps WA -> chat, message sent.
+   Headline lives in a floating dark glass card at the top. 92 bpm bedroom-pop, the band enters with each touch. render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#0d1117}
+.scr{position:absolute;inset:0;overflow:hidden;font-family:Heebo}
+.sb{position:absolute;top:0;left:0;right:0;height:78px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:10px 60px 0;direction:ltr;font:700 34px/1 Heebo;color:#fff;background:rgba(13,17,23,.0)}
+.sb .bat{width:50px;height:22px;border:3px solid currentColor;border-radius:7px;display:inline-block;position:relative}.sb .bat:after{content:"";position:absolute;inset:3px;right:22px;background:currentColor;border-radius:2px}
+/* dark search */
+#serp{position:absolute;inset:0;background:#0d1117;color:#E6EDF3;padding-top:870px}
+.sbar{margin:0 50px 26px;height:104px;border-radius:52px;background:#1c2330;display:flex;align-items:center;gap:22px;padding:0 36px;font:600 38px/1 Heebo;color:#E6EDF3}.sbar svg{width:44px;height:44px}
+.res{margin:0 50px 22px;padding:30px 34px;border-radius:30px;background:#161b22;border:1.5px solid #252c37}
+.res .u{width:200px;height:14px;border-radius:7px;background:#2b3a55;margin-bottom:16px}.res h6{margin:0;font:700 38px/1.25 Heebo;color:#8AB4F8}.res p{margin:14px 0 0;height:12px;width:80%;border-radius:6px;background:#2a313c}
+#r1{border-color:#3F95F6;background:#17233a}#r1 h6{color:#fff}#r1 .m{font:500 28px/1.3 Heebo;color:#9AA6B2;margin-top:10px}
+/* site */
+#site{position:absolute;left:0;right:0;top:0;background:#FBF6EE;color:#134E4A;padding-top:830px;padding-bottom:900px;opacity:0}
+.n{display:flex;justify-content:space-between;align-items:center;padding:20px 50px}
+.br{display:flex;align-items:center;gap:20px}.br i{width:86px;height:86px;border-radius:26px;background:#134E4A;display:grid;place-items:center}.br i svg{width:54px;height:54px}
+.br b{font:900 54px/1 Heebo;display:block}.br small{font:600 25px/1 Heebo;color:#5D7C78;display:block;margin-top:8px}
+.bg{width:44px;height:28px;border-top:5px solid #134E4A;border-bottom:5px solid #134E4A;position:relative}.bg:after{content:"";position:absolute;top:6.5px;left:0;right:0;border-top:5px solid #134E4A}
+.hero{margin:10px 40px 0;height:640px;border-radius:44px;background:#134E4A;position:relative;overflow:hidden;color:#FBF6EE}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero h5{position:absolute;right:50px;top:330px;margin:0;font:900 72px/1.05 Heebo}.hero h5 em{font-style:normal;color:#F4C95D}
+.hero p{position:absolute;right:50px;top:500px;margin:0;width:560px;font:500 30px/1.4 Heebo;color:#CFE3DF}
+.tags{display:flex;gap:14px;padding:28px 50px 0;flex-wrap:wrap}.tags span{font:700 30px/1 Heebo;padding:18px 26px;border-radius:99px;background:#EAF1EC;white-space:nowrap}
+.how{margin:30px 40px 0;background:#fff;border-radius:36px;padding:34px 40px;box-shadow:0 20px 40px -26px rgba(0,0,0,.3)}
+.how b{display:block;font:800 40px/1 Heebo;margin-bottom:14px}.how div{display:flex;gap:22px;align-items:center;padding:16px 0;font:600 33px/1.2 Heebo;color:#2E4A47}
+.how i{flex:none;font-style:normal;width:58px;height:58px;border-radius:50%;background:#F4C95D;color:#134E4A;display:grid;place-items:center;font:900 30px/1 Heebo}
+.wa{margin:30px 40px 0;display:flex;align-items:center;justify-content:center;gap:18px;background:#25D366;color:#06301A;font:800 40px/1 Heebo;padding:34px;border-radius:30px;box-shadow:0 18px 40px -14px rgba(37,211,102,.9);position:relative}.wa svg{width:50px;height:50px}
+.hrs{margin:30px 40px 0;border-radius:30px;background:#EAF1EC;padding:30px 40px;font:700 32px/1.4 Heebo;display:flex;justify-content:space-between}.hrs span:last-child{direction:ltr}
+/* chat */
+#chat{position:absolute;inset:0;background:#0B141A;opacity:0}
+#chat .top{position:absolute;top:78px;left:0;right:0;height:130px;background:#1F2C34;display:flex;align-items:center;gap:24px;padding:0 44px;color:#E9EDEF}
+#chat .top i{width:84px;height:84px;border-radius:50%;background:#134E4A;display:grid;place-items:center}#chat .top i svg{width:50px;height:50px}
+#chat .top b{font:800 40px/1 Heebo;display:block}#chat .top small{font:500 26px/1 Heebo;color:#8696A0;display:block;margin-top:8px}
+#msg{position:absolute;right:60px;width:800px;top:980px;background:#005C4B;color:#E9EDEF;border-radius:30px 8px 30px 30px;padding:30px 34px 60px;font:500 40px/1.35 Heebo;opacity:0}
+#msg small{position:absolute;left:24px;bottom:16px;font:500 24px/1 Heebo;color:#9FD6C8;direction:ltr}
+#typ{position:absolute;left:40px;right:40px;bottom:420px;min-height:110px;box-sizing:border-box;border-radius:44px;background:#1F2C34;color:#E9EDEF;font:500 36px/1.35 Heebo;padding:28px 40px;text-align:right}
+/* touch */
+#th{position:absolute;width:120px;height:120px;margin:-60px;border-radius:50%;background:rgba(255,255,255,.35);border:6px solid rgba(255,255,255,.9);box-shadow:0 10px 40px rgba(0,0,0,.35);opacity:0;z-index:25}
+#rip{position:absolute;width:60px;height:60px;margin:-30px;border-radius:50%;border:6px solid #fff;opacity:0;z-index:24}
+/* overlay card */
+#card{position:absolute;top:226px;left:40px;right:40px;height:600px;border-radius:44px;background:#070D1B;border:1.5px solid rgba(63,149,246,.45);box-shadow:0 30px 70px -20px rgba(0,0,0,.7),0 0 60px rgba(63,149,246,.25);z-index:20;color:#fff;overflow:hidden}
+#card .logo{top:34px;right:50px;bottom:auto}#card .logo img{height:58px}#card .logo .wm b{font-size:29px}
+.fict{position:absolute;left:50px;bottom:52px;font:600 25px/1 Heebo;color:rgba(255,255,255,.8);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.hl{position:absolute;right:50px;left:30px;top:130px;height:300px}
+.H{position:absolute;top:0;right:0;font:900 84px/1.05 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:48px;display:block;margin-bottom:10px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 12px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;bottom:34px;right:50px;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:14px 28px;font:600 33px/1 Heebo}
+.cp svg{width:42px;height:42px;color:#25D366}.cp b{font-weight:900;color:#2563EB}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#0B1324}
+.ychip{position:absolute;top:40px;left:40px;font:800 32px/1 Heebo;color:#fff;background:#2563EB;border-radius:99px;padding:14px 24px;box-shadow:0 0 30px rgba(63,149,246,.6)}
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.30),transparent 70%),#060B17;color:#fff}
+#end:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.07) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent 5%,#000 45%,#000 85%,transparent)}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C5D6F2}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:150px;left:90px;font:500 50px/1.36 Heebo;color:#C5D6F2}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7F97BC}
+#e4{position:absolute;top:1210px;right:150px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.6);color:#fff}
+#e5{position:absolute;top:1310px;right:150px;font:700 40px/1.2 Heebo;color:#9CC3FF}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+#dim{position:absolute;inset:0;background:#000;pointer-events:none;z-index:18}
+</style></head><body>
+<div class="scr">
+ <div id="serp">
+  <div class="sbar">{{SEARCH}}<span>קלינאית תקשורת לילדים ביהוד</span></div>
+  <div class="res" id="r1"><div class="u"></div><h6>הברה · קלינאות תקשורת לילדים</h6><div class="m">יהוד · גיל 2–8</div></div>
+  <div class="res"><div class="u"></div><h6>קלינאות תקשורת · מידע כללי</h6><p></p></div>
+  <div class="res"><div class="u"></div><h6>שאלות נפוצות על התפתחות שפה</h6><p></p></div>
+ </div>
+ <div id="site">
+  <div class="n"><div class="br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#F4C95D" stroke-width="2.2" stroke-linecap="round"><path d="M5 15a7 7 0 1 1 4 3l-4 2z"/><path d="M10 10.5h.01M14 10.5h.01" stroke-width="3"/></svg></i><div><b>הברה</b><small>קלינאות תקשורת לילדים · יהוד</small></div></div><span class="bg"></span></div>
+  <div class="hero"><svg viewBox="0 0 1000 640" preserveAspectRatio="xMidYMid slice"><circle cx="170" cy="190" r="150" fill="#F4C95D" opacity=".9"/><g fill="none" stroke="#FBF6EE" stroke-width="10" stroke-linecap="round"><path d="M330 150q40-40 80 0t80 0 80 0"/><path d="M360 230q40-40 80 0t80 0"/></g><circle cx="170" cy="190" r="58" fill="#134E4A"/><circle cx="150" cy="180" r="9" fill="#F4C95D"/><circle cx="192" cy="180" r="9" fill="#F4C95D"/><path d="M146 212q24 18 48 0" fill="none" stroke="#F4C95D" stroke-width="7" stroke-linecap="round"/></svg>
+   <h5>כל מילה<br><em>היא צעד.</em></h5><p>דיבור, הגייה ושפה לילדים בגיל 2–8, בקליניקה ביהוד.</p></div>
+  <div class="tags"><span>דיבור והגייה</span><span>התפתחות שפה</span><span>גמגום</span></div>
+  <div class="how"><b>איך מתחילים</b><div><i>1</i>הודעה בוואטסאפ, מתי שנוח</div><div><i>2</i>שיחה קצרה עם ההורים</div><div><i>3</i>פגישת הערכה ראשונה</div></div>
+  <div class="wa" id="wa">{{WA}}<span>שאלה לקלינאית בוואטסאפ</span></div>
+  <div class="hrs"><span>א׳–ה׳</span><span>08:00–19:00</span></div>
+ </div>
+ <div id="chat"><div class="top"><i><svg viewBox="0 0 24 24" fill="none" stroke="#F4C95D" stroke-width="2.2" stroke-linecap="round"><path d="M5 15a7 7 0 1 1 4 3l-4 2z"/></svg></i><div><b>הברה · קלינאות תקשורת</b><small>חשבון עסקי</small></div></div>
+  <div id="msg">היי, הבן שלי בן 3 ומדבר מעט. אפשר לקבוע פגישת הערכה?<small>23:06 ✓✓</small></div>
+  <div id="typ"></div></div>
+ <div id="dim"></div>
+ <div class="sb"><span id="clk">23:04</span><span class="bat"></span></div>
+ <i id="th"></i><i id="rip"></i>
+</div>
+<div id="card">
+ {{LOGO_D}}<div class="fict">קונספט · עסק בדוי</div>
+ <div class="hl">
+  <div class="H" id="h1"><span class="ln"><span class="lt">קלינאיות וקלינאי תקשורת:</span></span><span class="ln"><span>23:04, הורה דואג</span></span><span class="ln"><span><em>מחפש אתכם בטלפון.</em></span></span></div>
+  <div class="H" id="h2"><span class="ln"><span class="lt">באתר שלכם הוא רואה</span></span><span class="ln"><span>במה אתם מטפלים</span></span><span class="ln"><span><em>ואיך מתחילים.</em></span></span></div>
+  <div class="H" id="h3"><span class="ln"><span class="lt">ובלחיצה אחת:</span></span><span class="ln"><span>הודעה בוואטסאפ.</span></span><span class="ln"><span><em>מחכה לכם בבוקר.</em></span></span></div>
+ </div>
+ <div class="cp">{{WA}}<span>שלחו <b>״דיבור״</b> ל־<span class="tel">058-7336636</span></span></div>
+ <div class="ychip">אתר מלא 1,000 ₪ · עד 31.12</div>
+</div>
+<div id="prog"></div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">מבצע סוף שנה · עד 31.12</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״דיבור״</em></span></span></div>
+ <div id="e0">+ שם הקליניקה בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא לקליניקה: <b>1,000 ₪</b><br>במקום <s>2,900 ₪</s>. מקדמה 300 ₪,<br>השאר כשהאתר באוויר ואתם מרוצים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>בלי התחייבות</span></div>
+ <div id="e5">סקיצה בחינם. מקדמה רק אם אהבתם.</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/92, g=b=>b*B; const END=g(17); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const TAP1=g(2), LOAD=g(3), SC1=g(5), SC2=g(7.5), TAP2=g(10), CHAT=g(10.5), SEND=g(12);
+const MSG='היי, הבן שלי בן 3 ומדבר מעט. אפשר לקבוע פגישת הערכה?';
+function thumb(t,x,y,t0,t1){return t>=t0&&t<=t1}
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(3.6),true,t); lines('h2',g(4),g(10.4),false,t); lines('h3',g(11),END-0.3,false,t);
+ $('clk').textContent=t<CHAT?'23:04':'23:06'; document.querySelector('.sb').style.color=(t>=LOAD+.2&&t<CHAT)?'#134E4A':'#fff';
+ // night: screen dims slightly before the site loads
+ $('dim').style.opacity=.18*(1-p(t,LOAD,LOAD+.4));
+ // serp drifts (already scrolling at frame 0), r1 gets highlighted on tap
+ $('serp').style.transform=`translateY(${-40*eo(p(t,0,g(1.6)))}px)`;
+ $('r1').style.transform=`scale(${1-.03*Math.sin(p(t,TAP1-.1,TAP1+.2)*Math.PI)})`;
+ // site loads: slide up + fade
+ const ld=eo(p(t,LOAD,LOAD+.45)); $('site').style.opacity=t<LOAD?0:cl(ld*1.6); $('serp').style.opacity=t<LOAD+.4?1:0;
+ const y=(1-ld)*120 - 560*eio(p(t,SC1,SC1+g(1.4))) - 440*eio(p(t,SC2,SC2+g(1.4)));
+ $('site').style.transform=`translateY(${y}px)`;
+ // thumb: tap result, two swipes, tap WA, tap send
+ let th=null;
+ const tapAt=(k,x,yy)=>{const q=p(t,k-.25,k+.25); if(q>0&&q<1) th={x,y:yy,o:Math.sin(q*Math.PI),s:1-.25*Math.sin(q*Math.PI)}};
+ const swipe=(k,x,y0,y1)=>{const q=p(t,k-.1,k+g(1.4)); if(q>0&&q<1) th={x,y:y0+(y1-y0)*eio(q),o:Math.sin(q*Math.PI)*.9,s:1}};
+ tapAt(TAP1,540,1110); swipe(SC1,620,1500,980); swipe(SC2,620,1500,1030); tapAt(TAP2,540,1212); tapAt(SEND,100,1445);
+ if(th){$('th').style.opacity=th.o;$('th').style.left=th.x+'px';$('th').style.top=th.y+'px';$('th').style.transform=`scale(${th.s})`}else $('th').style.opacity=0;
+ const rp=[TAP1,TAP2,SEND].map(k=>p(t,k,k+.45)).find(v=>v>0&&v<1); const rk=[[TAP1,540,1110],[TAP2,540,1212],[SEND,100,1445]].find(a=>{const v=p(t,a[0],a[0]+.45);return v>0&&v<1});
+ if(rk){const v=p(t,rk[0],rk[0]+.45);$('rip').style.opacity=1-v;$('rip').style.left=rk[1]+'px';$('rip').style.top=rk[2]+'px';$('rip').style.transform=`scale(${1+v*8})`}else $('rip').style.opacity=0;
+ $('wa').style.transform=`scale(${1-.05*Math.sin(p(t,TAP2-.08,TAP2+.15)*Math.PI)})`;
+ // chat opens, message types itself (pre-filled from the button), then is sent
+ const ch=eo(p(t,CHAT,CHAT+.35)); $('chat').style.opacity=t<CHAT?0:ch; $('chat').style.transform=`translateX(${(1-ch)*-200}px)`;
+ const n=Math.round(MSG.length*p(t,CHAT+.3,SEND-.25)); $('typ').textContent=t<SEND?MSG.slice(0,n):'';
+ const ms=eb(p(t,SEND,SEND+.3)); $('msg').style.opacity=t<SEND?0:cl(ms*1.5); $('msg').style.transform=`translateY(${(1-ms)*60}px) scale(${.94+.06*ms})`;
+ // card breathes on the beat
+ $('card').style.transform=`scale(${1+.006*Math.sin(t/B*Math.PI)**8})`;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('card').style.opacity=isE?0:1;
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>

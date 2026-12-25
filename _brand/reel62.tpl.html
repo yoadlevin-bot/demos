@@ -1,0 +1,167 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL62 (25.12) ACCOUNTANTS, format 1 'גוגל בלי אתר'. Composition: CLOSE-UP on the search results inside a camera window
+   (zoom 1.9 -> 1.0 pull-back while competitors' results drop in), our office's card 'אין אתר' gets a dashed ring; DROP = the card
+   bursts open (circle wipe) into the finished site; scroll, push-in, WA tap + client bubble; dark end card. 112 bpm amapiano. render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#060B17}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(55% 30% at 50% 62%,rgba(63,149,246,.30),transparent 70%),radial-gradient(40% 20% at 90% 10%,rgba(37,99,235,.25),transparent 70%),#060B17;color:#fff}
+.stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.07) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent 5%,#000 45%,#000 85%,transparent)}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.8);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.7);color:#E6F0FF;font:800 34px/1 Heebo;padding:16px 28px;border-radius:99px}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:430px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 92px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:54px;display:block;margin-bottom:10px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:762px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:14px 28px 14px 30px;font:600 34px/1 Heebo;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.cp svg{width:44px;height:44px;color:#25D366}.cp b{font-weight:900;color:#2563EB}.cp .tel{font:900 42px/1 Heebo;direction:ltr;color:#0B1324}
+/* camera window */
+#win{position:absolute;left:0;right:0;top:850px;bottom:0;overflow:hidden;z-index:5}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1070px;transform-origin:540px 40px}
+.ph{position:absolute;width:440px;height:900px;top:40px;left:320px}
+.phone{position:absolute;inset:0;border-radius:64px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:14px;box-shadow:0 60px 100px -30px rgba(0,0,0,.8),0 0 80px rgba(63,149,246,.3),0 0 0 2px #3a4566 inset}
+.scr{width:412px;height:872px;border-radius:52px;overflow:hidden;position:relative;background:#fff}
+.notch{position:absolute;top:17px;left:50%;margin-left:-50px;width:100px;height:29px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:58px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 32px 0;direction:ltr;font:700 18px/1 Heebo;background:#fff;color:#111}
+.sb .bat{width:26px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+/* search results */
+#serp{position:absolute;top:58px;left:0;right:0;bottom:0;font-family:Heebo;color:#202124}
+.sbar{margin:14px 16px 6px;height:58px;border-radius:29px;border:1.5px solid #DADCE0;display:flex;align-items:center;gap:12px;padding:0 18px;font:600 21px/1 Heebo;box-shadow:0 4px 12px -6px rgba(0,0,0,.25)}
+.sbar svg{width:24px;height:24px;flex:none}.car{display:inline-block;width:2px;height:24px;background:#1a73e8;margin-right:2px;vertical-align:middle}
+.tabs{display:flex;gap:20px;padding:8px 22px 10px;font:600 16px/1 Heebo;color:#5f6368;border-bottom:1px solid #EEE}.tabs b{color:#1a73e8;border-bottom:3px solid #1a73e8;padding-bottom:7px}
+.res{margin:12px 14px 0;padding:14px 16px;border-radius:16px;border:1px solid #ECEDEF;display:flex;gap:12px;align-items:flex-start;background:#fff}
+.res .fv{flex:none;width:34px;height:34px;border-radius:50%;background:#E8EAED;display:grid;place-items:center}
+.res .fv i{width:14px;height:14px;border-radius:4px;background:#9AA0A6}
+.res .tx{flex:1}.res .u{width:120px;height:9px;border-radius:5px;background:#D2E3FC;margin:3px 0 8px}
+.res h6{margin:0;font:700 19px/1.25 Heebo;color:#1a0dab}.res p{margin:6px 0 0;width:86%;height:8px;border-radius:4px;background:#E8EAED}
+.res .go{flex:none;align-self:center;font:800 15px/1 Heebo;color:#1a73e8;border:1.5px solid #1a73e8;border-radius:99px;padding:8px 13px}
+#r4{border:2px solid #E8EAED;background:#FAFAFA}
+#r4 h6{color:#202124}.r4m{font:600 15px/1.3 Heebo;color:#5f6368;margin-top:5px}
+#r4 .no{flex:none;align-self:center;font:800 16px/1 Heebo;color:#5f6368;background:#ECEDEF;border-radius:99px;padding:9px 14px;position:relative}
+#ring{position:absolute;inset:-12px -14px;border:4px dashed #3F95F6;border-radius:99px;opacity:0}
+/* the site */
+#site{position:absolute;top:58px;left:0;width:412px;font-family:Heebo;color:#2F3B1F;background:#F3EFE7;clip-path:circle(0px at 330px 640px)}
+.m-nav{padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+.br{display:flex;align-items:center;gap:11px}.br i{width:46px;height:46px;border-radius:13px;background:#2F3B1F;display:grid;place-items:center}.br i svg{width:28px;height:28px}
+.br b{font:900 29px/1 Heebo;display:block}.br small{font:600 13px/1 Heebo;color:#8A6A1A;display:block;margin-top:5px}
+.bg{width:24px;height:15px;border-top:2.6px solid #2F3B1F;border-bottom:2.6px solid #2F3B1F;position:relative}.bg:after{content:"";position:absolute;top:3.6px;left:0;right:0;border-top:2.6px solid #2F3B1F}
+.hero{margin:0 14px;height:250px;border-radius:24px;background:#2F3B1F;position:relative;overflow:hidden;color:#F3EFE7}
+.hero svg{position:absolute;left:0;bottom:0;width:384px;height:250px}
+.hero h5{position:absolute;right:22px;top:26px;margin:0;font:900 33px/1.08 Heebo}.hero h5 em{font-style:normal;color:#E2A72E}
+.hero p{position:absolute;right:22px;top:150px;margin:0;width:190px;font:500 15px/1.4 Heebo;color:#D8D3C4}
+.iwa{margin:14px 16px 0;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#06301A;font:800 19px/1 Heebo;padding:17px;border-radius:15px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9);position:relative}.iwa svg{width:24px;height:24px}
+.sv{margin:14px 16px 0;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.sv div{background:#fff;border-radius:16px;padding:15px 14px;font:800 17px/1.25 Heebo;box-shadow:0 8px 20px -14px rgba(0,0,0,.3)}
+.sv div small{display:block;font:500 13px/1.35 Heebo;color:#6B6A5E;margin-top:5px}.sv svg{width:30px;height:30px;display:block;margin-bottom:8px}
+.hr{margin:14px 16px 0;border-radius:16px;background:#E9E2D3;padding:15px 16px;font:700 16px/1.5 Heebo;display:flex;justify-content:space-between}.hr span:last-child{direction:ltr}
+.stp{margin:14px 16px 0;background:#fff;border-radius:16px;padding:14px 16px;font:600 16px/1 Heebo}.stp b{display:block;font:800 18px/1 Heebo;margin-bottom:6px}.stp div{display:flex;align-items:center;gap:10px;padding:8px 0}.stp i{font-style:normal;width:26px;height:26px;border-radius:50%;background:#E2A72E;color:#2F3B1F;display:grid;place-items:center;font:900 14px/1 Heebo}
+.ft{margin:14px 0 0;background:#2F3B1F;color:#F3EFE7;padding:22px 20px 160px;font:500 14px/1.4 Heebo}.ft b{display:block;font:900 22px/1 Heebo;margin-bottom:6px;color:#E2A72E}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0}
+#bub{position:absolute;right:70px;width:430px;top:1260px;background:#D9FDD3;border-radius:22px 6px 22px 22px;padding:20px 22px 38px;font:600 30px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(0,0,0,.6);opacity:0;z-index:28}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#667}
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.30),transparent 70%),#060B17}
+#end:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.07) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent 5%,#000 45%,#000 85%,transparent)}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C5D6F2}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:150px;left:90px;font:500 50px/1.36 Heebo;color:#C5D6F2}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7F97BC}
+#e4{position:absolute;top:1210px;right:150px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.6);color:#fff}
+#e5{position:absolute;top:1310px;right:150px;font:700 40px/1.2 Heebo;color:#9CC3FF}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40;box-shadow:0 0 12px #3F95F6}
+</style></head><body>
+<div class="stage">
+<div id="win"><div id="cam"><div class="ph" id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:40</span><span class="bat"></span></div>
+ <div id="serp">
+  <div class="sbar">{{SEARCH}}<span id="q"></span><span class="car" id="car"></span></div>
+  <div class="tabs"><b>הכול</b><span>מפות</span><span>תמונות</span><span>חדשות</span></div>
+  <div class="res" id="r1"><span class="fv"><i></i></span><div class="tx"><div class="u"></div><h6>משרד רואי חשבון · דוחות ומיסים</h6><p></p></div><span class="go">אתר</span></div>
+  <div class="res" id="r2"><span class="fv"><i></i></span><div class="tx"><div class="u"></div><h6>רואה חשבון לעצמאים</h6><p></p></div><span class="go">אתר</span></div>
+  <div class="res" id="r3"><span class="fv"><i></i></span><div class="tx"><div class="u"></div><h6>יועץ מס · החזרי מס</h6><p></p></div><span class="go">אתר</span></div>
+  <div class="res" id="r4"><span class="fv"><i></i></span><div class="tx"><h6>מאזן · רואי חשבון</h6><div class="r4m">רמת השרון · טלפון בלבד</div></div><span class="no">אין אתר<i id="ring"></i></span></div>
+ </div>
+ <div id="site">
+  <div class="m-nav"><div class="br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#E2A72E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 16v-4M10 16V8M14 16v-6M18 16V5"/></svg></i><div><b>מאזן</b><small>רואי חשבון ויועצי מס · רמת השרון</small></div></div><span class="bg"></span></div>
+  <div class="hero"><svg viewBox="0 0 384 250"><g stroke="#4A5A33" stroke-width="2"><path d="M0 200H384M0 170H384M0 140H384"/></g><g fill="#E2A72E"><rect x="30" y="150" width="26" height="50" rx="4" opacity=".55"/><rect x="66" y="124" width="26" height="76" rx="4" opacity=".75"/><rect x="102" y="96" width="26" height="104" rx="4"/></g><path d="M24 128 L80 104 L116 76 L150 58" fill="none" stroke="#F3EFE7" stroke-width="4" stroke-linecap="round"/><circle cx="150" cy="58" r="7" fill="#F3EFE7"/></svg>
+   <h5>המספרים<br>מסודרים.<br><em>אתם רגועים.</em></h5><p>דוחות שנתיים, החזרי מס וליווי עצמאים ברמת השרון.</p></div>
+  <div class="iwa" id="iwa">{{WA}}<span>שאלה לרואה החשבון בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+  <div class="sv"><div><svg viewBox="0 0 24 24" fill="none" stroke="#2F3B1F" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>דוח שנתי<small>לעצמאים ולשכירים</small></div><div><svg viewBox="0 0 24 24" fill="none" stroke="#2F3B1F" stroke-width="2"><path d="M12 3v14M7 12l5 5 5-5"/><path d="M5 21h14"/></svg>החזרי מס<small>בדיקה של 6 שנים</small></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="#2F3B1F" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>פתיחת תיק<small>לעוסק פטור ומורשה</small></div><div><svg viewBox="0 0 24 24" fill="none" stroke="#2F3B1F" stroke-width="2"><path d="M4 12h16M12 4v16"/></svg>הנהלת חשבונות<small>מסודר, כל חודש</small></div></div>
+  <div class="hr"><span>א׳–ה׳</span><span>09:00–18:00</span></div>
+  <div class="stp"><b>איך מתחילים</b><div><i>1</i>שולחים הודעה בוואטסאפ</div><div><i>2</i>שיחת היכרות קצרה</div><div><i>3</i>מסדרים את התיק</div></div>
+  <div class="ft"><b>מאזן</b><span>רמת השרון · רואי חשבון ויועצי מס</span></div>
+ </div>
+</div></div></div></div></div>
+<div id="bub">היי, אני עצמאית. אפשר הצעה לדוח שנתי?<small>21:41 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">מבצע סוף שנה · אתר מלא 1,000 ₪ עד 31.12</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">רואי חשבון ויועצי מס:</span></span><span class="ln"><span>חיפשו אתכם בגוגל.</span></span><span class="ln"><span><em>ומצאו את המתחרה.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">ועם אתר משלכם?</span></span><span class="ln"><span>השירותים, השעות,</span></span><span class="ln"><span><em>וואטסאפ בלחיצה.</em></span></span></div>
+ <div class="H" id="h3" style="font-size:84px"><span class="ln"><span class="lt">רק עד 31.12:</span></span><span class="ln"><span>אתר מלא ב־1,000 ₪</span></span><span class="ln"><span><em>במקום 2,900 ₪.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>שלחו <b>״דוח״</b> ל־<span class="tel">058-7336636</span></span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">מבצע סוף שנה · עד 31.12</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״דוח״</em></span></span></div>
+ <div id="e0">+ שם המשרד בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא למשרד: <b>1,000 ₪</b><br>במקום <s>2,900 ₪</s>. מקדמה 300 ₪,<br>השאר כשהאתר באוויר ואתם מרוצים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>בלי התחייבות</span></div>
+ <div id="e5">סקיצה בחינם. מקדמה רק אם אהבתם.</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/112, g=b=>b*B; const END=g(21); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+const Q='רואה חשבון ברמת השרון'; const R=[0,0,1].map(g), R4=g(2.5), RING=g(4), DROP=g(7), SCR=g(9), PUSH=g(12), TAP=g(14), BUB=g(14.5);
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(6.6),true,t); lines('h2',DROP+.1,g(13.6),false,t); lines('h3',g(14),END-0.3,false,t);
+ // typing finishes in the first half beat (already mid-motion at frame 0)
+ const n=Math.round(Q.length*(.72+.28*p(t,0,g(.6)))); $('q').textContent=Q.slice(0,n); $('car').style.opacity=(t<g(1)||Math.floor(t*3)%2)?1:0;
+ // results drop in on beats 1,2,3 and 4 (ours)
+ [...R,R4].forEach((k,i)=>{const a=k<=0?1:eb(p(t,k-.12,k+.22)); const el=$('r'+(i+1)); el.style.opacity=k<=0?1:cl(p(t,k-.12,k+.05)*1.3); el.style.transform=`translateY(${(1-a)*-40}px) scale(${.96+.04*cl(a)})`;});
+ // dashed ring on 'אין אתר'
+ const rg=p(t,RING,RING+.3); $('ring').style.opacity=t>=RING?1:0; $('ring').style.transform=`scale(${1.6-.6*eb(rg)}) rotate(${-8+8*eo(rg)}deg)`;
+ $('r4').style.boxShadow=t>=RING?`0 0 0 ${3+3*Math.sin(Math.max(0,t-RING)*6)}px rgba(63,149,246,.25)`:'none';
+ // camera: close-up 1.9 on the results -> pull back to 1.0 by DROP; push-in before tap
+ const pb=eio(p(t,0,DROP-.1)); const pu=eio(p(t,PUSH,PUSH+g(1.6)))*(1-eio(p(t,g(17),g(18.2))));
+ const pr=eio(p(t,g(4.5),g(6.4)))*(1-eo(p(t,DROP,DROP+.5))); const pb2=eio(p(t,0,g(4.2)));
+ const s=2.0-0.88*pb2+0.55*pr+0.14*pu; const ty=(1-pb2)*150 - pr*330 - pu*60;
+ $('cam').style.transform=`translateY(${ty}px) scale(${s})`;
+ // DROP: circle wipe from our card into the site
+ const w=eo(p(t,DROP,DROP+.45)); $('site').style.clipPath=`circle(${t<DROP?0:40+w*1000}px at 300px 600px)`;
+ $('serp').style.opacity=t<DROP+.3?1:0;
+ // scroll down to services, then back to the WA button
+ const ys=-330*eio(p(t,SCR,SCR+g(1.4)))+330*eio(p(t,g(11.6),g(12.8)));
+ $('site').style.transform=`translateY(${ys}px)`;
+ const tp=p(t,TAP-0.2,TAP+0.2); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.4); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('iwa').style.transform=`scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const b1=eb(p(t,BUB,BUB+.3)); $('bub').style.opacity=cl(b1*1.5); $('bub').style.transform=`translateY(${(1-b1)*30}px) scale(${.92+.08*b1})`;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
