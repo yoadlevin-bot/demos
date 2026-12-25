@@ -92,3 +92,4 @@ Do not repeat a topic, profession or concept site from the previous 2 weeks.
 | 2026-12-25 | PUBLISHED video STORY (reel62 accountants) 13:00 via Windsor | video id 1118445714548850, post id 1709203724193051 | | |
 | 2026-12-25 | PUBLISHED REEL (accountants Google, reel62) 15:00 via Windsor | post id 1372907525912897_122118696141524445 (video 1449550657259164) | | |
 | 2026-12-25 | PUBLISHED photo STORY (question A/B, code סטורי) 19:00 via Windsor | photo id 122118729099524445, post id 1735033828163403 | | |
+| 2026-12-25 | PUBLISHED REEL2 (speech therapists POV, reel63) 20:30 via Windsor | post id 1372907525912897_122118752241524445 (video 1860249158549922). Verified via get_data: all 3 items of 25.12 exist (post 12:31, reel 15:01, reel2 20:31) + 2 stories | | |
