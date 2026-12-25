@@ -91,3 +91,4 @@ Do not repeat a topic, profession or concept site from the previous 2 weeks.
 | 2026-12-25 | PUBLISHED POST (architects, post-arch2) NOW 12:30 via Windsor (experiment: published, not scheduled) | post id 1372907525912897_122118674007524445 (photo 122118673989524445) | | |
 | 2026-12-25 | PUBLISHED video STORY (reel62 accountants) 13:00 via Windsor | video id 1118445714548850, post id 1709203724193051 | | |
 | 2026-12-25 | PUBLISHED REEL (accountants Google, reel62) 15:00 via Windsor | post id 1372907525912897_122118696141524445 (video 1449550657259164) | | |
+| 2026-12-25 | PUBLISHED photo STORY (question A/B, code סטורי) 19:00 via Windsor | photo id 122118729099524445, post id 1735033828163403 | | |
