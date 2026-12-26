@@ -97,3 +97,4 @@ Do not repeat a topic, profession or concept site from the previous 2 weeks.
 | 2026-12-26 | PUBLISHED video STORY (reel64 dentists) 13:00 via Windsor | video id 964915619922565, post id 1656167905732912; post (tutors) scheduled 12:30 (1372907525912897_122118817191524445) | | |
 | 2026-12-26 | PUBLISHED REEL (dentists what-you-get, reel64) 15:00 via Windsor | post id 1372907525912897_122118875655524445 (video 2295474048052379) | | |
 | 2026-12-26 | PUBLISHED photo STORY (offer 31.12, code סטורי) 19:00 via Windsor | photo id 122118909447524445, post id 1172867835459360 | | |
+| 2026-12-26 | PUBLISHED REEL2 (garages button, reel65) 20:30 via Windsor | post id 1372907525912897_122118920985524445 (video 1153845274205309). Verified via get_data: post 12:30 (…817191524445) + reel 15:01 (…875655524445) exist; reel2 confirmed by the publish API (Windsor cache ~4h old, not in get_data yet) + 2 stories |
