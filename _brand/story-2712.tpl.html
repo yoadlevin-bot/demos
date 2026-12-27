@@ -1,0 +1,40 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* STORY 27.12, 'one-line tip' type. LIGHT stage with a fine grid, three mini screens of one site each with a WhatsApp button,
+   offer + code + number on a dark card. Safe: no text in top 250 / bottom 340. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(60% 26% at 50% 50%,#fff,transparent 70%),#EEF2F8;color:#0B1324}
+.slide:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(37,99,235,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(37,99,235,.07) 1.5px,transparent 1.5px);background-size:60px 60px}
+.slide>.logo{top:286px;right:90px;bottom:auto}.slide>.logo img{height:58px}
+.tag{position:absolute;top:396px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#0B1324;color:#fff;font:800 36px/1 Heebo;padding:16px 28px;border-radius:99px}
+.tag:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.h{position:absolute;top:490px;right:90px;left:60px;font:900 120px/1.02 Heebo;letter-spacing:-.03em}
+.h em{font-style:normal;color:#2563EB}
+.sub{position:absolute;top:760px;right:90px;left:90px;font:600 42px/1.3 Heebo;color:#3B4A6B}
+.row{position:absolute;top:900px;left:90px;right:90px;display:flex;justify-content:space-between}
+.m{width:270px;height:350px;border-radius:40px;background:#0B1324;padding:10px;box-sizing:border-box;box-shadow:0 30px 50px -24px rgba(11,19,36,.5)}
+.m .s{width:100%;height:100%;border-radius:31px;background:#FBF7F0;position:relative;overflow:hidden}
+.m .bar{height:12px;border-radius:6px;background:#D9D2C5;margin:12px 18px 0}.m .bar.w{width:60%}
+.m .blk{margin:14px 14px 0;height:110px;border-radius:16px}
+.m .lab{position:absolute;top:18px;right:18px;font:800 22px/1 Heebo;color:#1B2A4A}
+.m .fab{position:absolute;left:16px;bottom:16px;width:64px;height:64px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 0 0 7px rgba(37,211,102,.25)}
+.m .fab svg{width:36px;height:36px;color:#fff}
+.cap{position:absolute;top:1360px;left:90px;right:90px;display:flex;justify-content:space-between;font:700 30px/1 Heebo;color:#3B4A6B}.cap span{width:270px;text-align:center}
+.cta{position:absolute;top:1290px;left:90px;right:90px;padding:30px 38px;border-radius:34px;background:#0B1324;color:#fff;box-shadow:0 30px 60px -24px rgba(11,19,36,.6)}
+.cta .o{font:600 34px/1.25 Heebo;color:#C5D6F2}.cta .o b{color:#fff;font-weight:900}
+.cta .l{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.cta .k{font:700 36px/1.2 Heebo}.cta .k b{color:#3F95F6;font-weight:900}
+.cta .n{font:900 70px/1 Heebo;direction:ltr}
+.cta svg{width:60px;height:60px;color:#25D366;flex:none}
+</style></head><body>
+<section class="slide grain on-light">
+{{LOGO_L}}
+<div class="tag">טיפ של שורה אחת</div>
+<div class="h">כפתור וואטסאפ<br><em>בכל מסך באתר.</em></div>
+<div class="sub">לא רק בעמוד ״צור קשר״.<br>מי שגולל בטלפון לא יחפש אותו.</div>
+<div class="row">
+ <div class="m"><div class="s"><div class="lab">עמוד הבית</div><div class="blk" style="margin-top:56px;background:linear-gradient(160deg,#C9D8E8,#8FA8C4)"></div><div class="bar"></div><div class="bar w"></div><div class="bar"></div><div class="fab">{{WA}}</div></div></div>
+ <div class="m"><div class="s"><div class="lab">שירותים</div><div class="blk" style="margin-top:56px;height:60px;background:#E9E2D6"></div><div class="blk" style="height:50px;background:#E9E2D6"></div><div class="blk" style="height:50px;background:#E9E2D6"></div><div class="fab">{{WA}}</div></div></div>
+ <div class="m"><div class="s"><div class="lab">גלריה</div><div class="blk" style="margin-top:56px;height:90px;background:linear-gradient(160deg,#FFD9C9,#FF8D6E)"></div><div class="blk" style="height:90px;background:linear-gradient(160deg,#D9E6CF,#9DBB8A)"></div><div class="fab">{{WA}}</div></div></div>
+</div>
+<div class="cta"><div class="o">אתר מלא <b>1,000 ₪</b> במקום 2,900 ₪, עד 31.12.<br><b>סקיצה ראשונה בחינם.</b></div><div class="l">{{WA}}<div class="k">שלחו <b>״סטורי״</b><br>+ שם העסק</div><div class="n">058-7336636</div></div></div>
+</section></body></html>

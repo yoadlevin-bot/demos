@@ -1,0 +1,153 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL67 (27.12) PILATES STUDIOS, format 3 'guess the profession'. Composition: GIANT TYPOGRAPHY, no device for the first half:
+   three clue words slam into the centre on the beat and file into a row of chips, the question asks for comments, then on the DROP
+   a phone rises from below with the answer (a pilates studio site), scroll, WA tap. LIGHT warm stage with a fine dot grid. 118 bpm organic house. */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#F3F1EC}
+.stage{position:absolute;inset:0;background:radial-gradient(60% 34% at 50% 60%,#FFFFFF,transparent 70%),linear-gradient(180deg,#EFEDE7,#F6F4EF 55%,#ECE9E2);overflow:hidden}
+.stage:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(37,99,235,.16) 2px,transparent 2.6px);background-size:48px 48px;-webkit-mask-image:radial-gradient(70% 55% at 50% 60%,#000,transparent)}
+#card{position:absolute;left:50px;right:50px;top:226px;height:468px;border-radius:44px;background:linear-gradient(180deg,#0E1A33,#0A1326);box-shadow:inset 0 0 0 2px rgba(63,149,246,.35),0 30px 70px -26px rgba(0,0,0,.8);z-index:20;color:#fff;overflow:hidden}
+#card:before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 90% 0%,rgba(63,149,246,.25),transparent 70%)}
+#card .logo{top:34px;right:46px;bottom:auto}#card .logo img{height:54px}#card .logo .wm b{font-size:27px}
+.ychip{position:absolute;top:38px;left:38px;font:800 30px/1 Heebo;color:#fff;background:#2563EB;border-radius:99px;padding:14px 24px;box-shadow:0 0 30px rgba(63,149,246,.6)}
+.hl{position:absolute;right:46px;left:30px;top:122px;height:240px}
+.H{position:absolute;top:0;right:0;font:900 88px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:48px;display:block;margin-bottom:8px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 12px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;bottom:30px;right:46px;display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border:1.5px solid rgba(63,149,246,.55);border-radius:99px;padding:12px 26px;font:600 33px/1 Heebo;color:#fff}
+.cp svg{width:40px;height:40px;color:#25D366}.cp b{font-weight:900;color:#3F95F6}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff}
+
+.clue{position:absolute;right:0;left:0;top:1080px;text-align:center;z-index:12;opacity:0}
+.clue small{display:inline-block;font:800 34px/1 Heebo;color:#fff;background:#2563EB;border-radius:99px;padding:12px 26px;margin-bottom:20px}
+.clue b{display:block;font:900 210px/1 Heebo;letter-spacing:-.04em;color:#0B1324}
+.chips{position:absolute;top:760px;right:70px;left:70px;display:flex;justify-content:center;gap:16px;z-index:12}
+.chip{font:800 38px/1 Heebo;padding:18px 28px;border-radius:99px;background:#fff;border:2px solid #C9D6EE;color:#0B1324;opacity:0;box-shadow:0 12px 30px -16px rgba(11,19,36,.4)}
+.chip{display:inline-flex;align-items:center;gap:12px}.chip i{font-style:normal;flex:none;width:44px;height:44px;border-radius:50%;background:#2563EB;color:#fff;display:grid;place-items:center;font:900 26px/1 Heebo}
+#q{position:absolute;right:0;left:0;top:1080px;text-align:center;z-index:12;opacity:0}
+#q b{display:block;font:900 150px/1 Heebo;letter-spacing:-.04em;color:#2563EB}
+#q span{display:inline-flex;align-items:center;gap:14px;margin-top:28px;font:800 46px/1 Heebo;color:#0B1324;background:#fff;border-radius:99px;padding:20px 34px;box-shadow:0 14px 34px -16px rgba(11,19,36,.45)}
+#q span svg{width:46px;height:46px}
+#ph{position:absolute;left:315px;top:860px;width:450px;height:920px;filter:drop-shadow(0 50px 60px rgba(11,19,36,.35));z-index:14}
+.phone{width:450px;height:920px;border-radius:64px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:14px;box-shadow:inset 0 0 0 2px #46527a;box-sizing:border-box}
+.scr{width:422px;height:892px;border-radius:51px;overflow:hidden;position:relative;background:#F7F1EA}
+.notch{position:absolute;top:16px;left:50%;margin-left:-52px;width:104px;height:30px;border-radius:16px;background:#05070d;z-index:30}
+.sb{position:absolute;top:0;left:0;right:0;height:60px;z-index:29;display:flex;align-items:center;justify-content:space-between;padding:13px 36px 0;direction:ltr;font:700 19px/1 Heebo;color:#3A2E2A;background:#F7F1EA}
+.sb .bat{width:28px;height:13px;border:2.4px solid currentColor;border-radius:5px;display:inline-block}
+#site{position:absolute;left:0;right:0;top:60px;font-family:Heebo;color:#3A2E2A}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 8px}
+.br{display:flex;gap:10px;align-items:center}.br i{width:46px;height:46px;border-radius:50%;background:#3A2E2A;display:grid;place-items:center}.br i svg{width:28px;height:28px}
+.br b{font:900 30px/1 Heebo;display:block;letter-spacing:.02em}.br small{font:600 13px/1 Heebo;color:#8A7A70;display:block;margin-top:5px}
+.hb{width:24px;height:15px;border-top:3px solid #3A2E2A;border-bottom:3px solid #3A2E2A}
+.hero{margin:4px 14px 0;height:250px;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(170deg,#E9C9B5,#C98F74)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero h5{position:absolute;right:22px;top:24px;margin:0;font:900 40px/1.04 Heebo;color:#3A2E2A}.hero h5 em{font-style:normal;color:#fff}
+.sch{margin:14px 14px 0;background:#fff;border-radius:20px;padding:14px 16px;box-shadow:0 8px 20px -14px rgba(0,0,0,.35)}
+.sch h6{margin:0 0 12px;font:900 25px/1 Heebo}
+.sch .r{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-top:1.5px solid #F0E8E0;font:800 21px/1.15 Heebo}.sch .r>div{display:block}
+.sch .r span{font:600 16px/1 Heebo;color:#8A7A70}.sch .r em{font-style:normal;font:800 15px/1 Heebo;background:#F3E3D8;color:#9A5A3E;padding:6px 9px;border-radius:99px}
+.cls{display:flex;gap:8px;padding:12px 14px 0}.cls span{flex:1;text-align:center;font:800 15px/1 Heebo;background:#3A2E2A;color:#F7F1EA;padding:12px 6px;border-radius:14px}
+#wa{margin:14px 14px 0;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#073B1F;font:800 22px/1 Heebo;padding:20px;border-radius:18px;box-shadow:0 12px 26px -12px rgba(37,211,102,.9)}#wa svg{width:28px;height:28px}
+#chat{position:absolute;inset:0;background:#0B141A;z-index:12;opacity:0;font-family:Heebo}
+#chat .tp{position:absolute;top:60px;left:0;right:0;height:92px;background:#1F2C34;display:flex;align-items:center;gap:14px;padding:0 20px;color:#E9EDEF}
+#chat .tp i{width:52px;height:52px;border-radius:50%;background:#3A2E2A;display:grid;place-items:center}#chat .tp i svg{width:30px;height:30px}
+#chat .tp b{font:800 23px/1 Heebo;display:block}#chat .tp small{font:500 15px/1 Heebo;color:#8696A0;display:block;margin-top:6px}
+#msg{position:absolute;right:20px;width:340px;top:250px;background:#005C4B;color:#E9EDEF;border-radius:20px 6px 20px 20px;padding:18px 20px 38px;font:600 28px/1.3 Heebo;opacity:0}
+#msg small{position:absolute;left:14px;bottom:10px;font:500 14px/1 Heebo;color:#9FD6C8;direction:ltr}
+#ans{position:absolute;right:0;left:0;top:760px;text-align:center;z-index:15;opacity:0}
+#ans span{display:inline-block;font:900 54px/1 Heebo;color:#fff;background:#0B1324;border-radius:99px;padding:20px 36px;box-shadow:0 18px 40px -18px rgba(11,19,36,.6)}#ans em{font-style:normal;color:#3F95F6}
+#th{position:absolute;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(11,19,36,.5) 0 26%,rgba(11,19,36,.16) 27% 58%,transparent 60%);margin:-60px 0 0 -60px;z-index:26;opacity:0}
+#rip{position:absolute;width:40px;height:40px;border-radius:50%;border:5px solid #25D366;margin:-20px 0 0 -20px;z-index:26;opacity:0}
+.fict{position:absolute;right:56px;top:712px;z-index:21;font:600 25px/1 Heebo;color:#3B4A6B;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.30),transparent 70%),#060B17;color:#fff}
+#end:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.07) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent 5%,#000 45%,#000 85%,transparent)}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C5D6F2}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:150px;left:90px;font:500 50px/1.36 Heebo;color:#C5D6F2}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7F97BC}
+#e4{position:absolute;top:1210px;right:150px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.6);color:#fff}
+
+</style></head><body>
+<div class="stage">
+ <div class="chips"><span class="chip" id="p1"><i>1</i><span dir="ltr">07:00</span></span><span class="chip" id="p2"><i>2</i><span>מזרן</span></span><span class="chip" id="p3"><i>3</i><span>8 בקבוצה</span></span></div>
+ <div class="clue" id="c1"><small>רמז 1</small><b>07:00</b></div>
+ <div class="clue" id="c2"><small>רמז 2</small><b>מזרן</b></div>
+ <div class="clue" id="c3"><small>רמז 3</small><b>8 בקבוצה</b></div>
+ <div id="q"><b>איזה מקצוע?</b><span><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.4" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>כתבו בתגובות</span></div>
+ <div id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>06:48</span><span class="bat"></span></div>
+  <div id="site">
+   <div class="nav"><div class="br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#F3E3D8" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="5" r="2.2"/><path d="M12 8v6M7 20c1.5-3 3-5 5-6 2 1 3.5 3 5 6M6 11h12"/></svg></i><div><b>ציר</b><small>סטודיו לפילאטיס · רמת גן</small></div></div><span class="hb"></span></div>
+   <div class="hero"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><circle cx="300" cy="200" r="120" fill="#F2D7C6" opacity=".55"/><rect x="40" y="190" width="300" height="14" rx="7" fill="#3A2E2A"/><rect x="60" y="204" width="10" height="26" fill="#3A2E2A"/><rect x="310" y="204" width="10" height="26" fill="#3A2E2A"/><path d="M90 186c20-40 60-60 110-56s70 30 86 56" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><circle cx="292" cy="160" r="15" fill="#fff"/></svg><h5>חזקים<br><em>מבפנים.</em></h5></div>
+   <div class="cls"><span>מכשירים</span><span>מזרן</span><span>פרטי</span></div>
+   <div class="sch"><h6>השבוע בסטודיו</h6><div class="r"><div>שלישי 07:00<br><span>מזרן · עד 8 בקבוצה</span></div><em>נשארו 2</em></div><div class="r"><div>רביעי 19:30<br><span>מכשירים · מתחילים</span></div><em>פנוי</em></div><div class="r"><div>חמישי 08:00<br><span>פילאטיס בהיריון</span></div><em>פנוי</em></div></div>
+   <div id="wa">{{WA}}<span>שיעור ניסיון בוואטסאפ</span></div>
+  </div>
+  <div id="chat"><div class="tp"><i><svg viewBox="0 0 24 24" fill="none" stroke="#F3E3D8" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="5" r="2.2"/><path d="M12 8v6M6 11h12"/></svg></i><div><b>ציר · פילאטיס</b><small>חשבון עסקי</small></div></div><div id="msg">יש מקום לשיעור ניסיון ביום שלישי ב־7?<small>06:49 ✓✓</small></div></div>
+ </div></div></div>
+ <i id="th"></i><i id="rip"></i>
+ <div id="card">
+  {{LOGO_D}}<div class="ychip">אתר מלא 1,000 ₪ · עד 31.12</div>
+  <div class="hl">
+   <div class="H" id="h1"><span class="ln"><span class="lt">תנחשו את המקצוע:</span></span><span class="ln"><span>3 רמזים.</span></span><span class="ln"><span><em>מקצוע אחד.</em></span></span></div>
+   <div class="H" id="h2"><span class="ln"><span class="lt">נכון: סטודיו לפילאטיס.</span></span><span class="ln"><span>יש לכם סטודיו?</span></span><span class="ln"><span><em>ככה האתר נראה.</em></span></span></div>
+   <div class="H" id="h3"><span class="ln"><span class="lt">ומתאמנת חדשה כותבת:</span></span><span class="ln"><span>שיעור ניסיון</span></span><span class="ln"><span><em>בלחיצה אחת.</em></span></span></div>
+  </div>
+  <div class="cp">{{WA}}<span>שלחו <b>״נשימה״</b> ל־<span class="tel">058-7336636</span></span></div>
+ </div>
+ <div class="fict">קונספט · עסק בדוי</div>
+</div>
+<div id="prog"></div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">מבצע סוף שנה · עד 31.12</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״נשימה״</em></span></span></div>
+ <div id="e0">+ שם הסטודיו בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא לסטודיו: <b>1,000 ₪</b><br>במקום <s>2,900 ₪</s>. מקדמה 300 ₪,<br>השאר כשהאתר באוויר ואתם מרוצים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>בלי התחייבות</span></div>
+</div>
+<script>
+const $=id=>document.getElementById(id), $$=q=>document.querySelector(q);
+const B=60/118, g=b=>b*B; const END=g(17); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// beats (118 bpm): clues slam on 0 / 2 / 4 (each files into a chip 1.6 beats later) | 6 'which profession?' | 7.5 silence
+// | 8 DROP: phone rises with the answer | 10-11.5 scroll | 13 TAP | 13.5 chat | 14.25 SEND | 17 END
+const CB=[0,2,4], Q=g(6), DROP=g(8), TAP=g(13), CHAT=g(13.5), SEND=g(14.25);
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(7.6),true,t); lines('h2',g(8.3),g(12.6),false,t); lines('h3',g(12.9),END-0.3,false,t);
+ for(let i=0;i<3;i++){const c=$('c'+(i+1)), ch=$('p'+(i+1)); const tin=g(CB[i]), tout=g(CB[i]+1.6);
+  const a=i===0?1:eo(p(t,tin,tin+.18)); const o=eio(p(t,tout,tout+.3));
+  const sl=i===0?(1.06-.06*p(t,0,g(1.4))):(1.5-.5*eb(p(t,tin,tin+.25)));
+  c.style.opacity=t<tin?0:a*(1-o); c.style.transform=`translateY(${-o*240}px) scale(${sl*(1-.5*o)})`;
+  const k=eb(p(t,tout+.15,tout+.4)); ch.style.opacity=(t<tout+.15?0:cl(k*1.3))*(1-p(t,DROP-.2,DROP)); ch.style.transform=`scale(${.7+.3*k})`;}
+ const qa=eb(p(t,Q,Q+.3)); $('q').style.opacity=t<Q?0:cl(qa*1.4)*(1-p(t,DROP-.12,DROP+.05)); $('q').style.transform=`scale(${.8+.2*qa})`;
+ // phone rises on the drop
+ const r=eo(p(t,DROP,DROP+g(1.2))); $('ph').style.transform=`translateY(${(1-r)*1150}px) scale(${1+.03*Math.exp(-Math.max(0,t-DROP-g(1.2))*5)*(t>DROP+g(1.2)?1:0)})`;
+ 
+ // scroll
+ const sc=eio(p(t,g(10),g(11.5))); $('site').style.transform=`translateY(${-sc*200}px)`;
+ const wa=$('wa').getBoundingClientRect(); const q=p(t,TAP-.3,TAP+.25);
+ if(q>0&&q<1){$('th').style.opacity=Math.sin(q*Math.PI);$('th').style.left=(wa.left+wa.width*.5)+'px';$('th').style.top=(wa.top+wa.height/2)+'px'}else $('th').style.opacity=0;
+ const rv=p(t,TAP,TAP+.45); if(rv>0&&rv<1){$('rip').style.opacity=1-rv;$('rip').style.left=(wa.left+wa.width*.5)+'px';$('rip').style.top=(wa.top+wa.height/2)+'px';$('rip').style.transform=`scale(${1+rv*9})`}else $('rip').style.opacity=0;
+ $('chat').style.opacity=t<CHAT?0:eo(p(t,CHAT,CHAT+.25));
+ const ms=eb(p(t,SEND,SEND+.3)); $('msg').style.opacity=t<SEND?0:cl(ms*1.5); $('msg').style.transform=`translateY(${(1-ms)*30}px)`;
+ $$('.fict').style.opacity=t<DROP?0:1;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k2=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k2;$(id).style.transform=`translateY(${(1-k2)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
