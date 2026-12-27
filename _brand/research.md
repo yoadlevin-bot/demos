@@ -33,3 +33,9 @@ Sources: Meta Ad Library (Israel, active, "בניית אתרים", ~330 results,
 - Comment-bait ("תגיבו 'סקיל'") and AI-course ads are everywhere; site builders (smoove, QwikPage) push DIY landing pages "in minutes". → keep showing a finished, personal site; nobody shows the client's own sketch first.
 - Reels craft (opus.pro Dec 2026, fluxnote Apr 2026, mean.ceo Dec 2026; vendor rules of thumb): strongest word in the first second, a visual + text hook together, sound-off captions, reply to comments fast; Meta weighs watch time, replays, shares, saves, profile taps. Nothing new vs our rules.
 - Idea for the week: "השוואה" reel: two sites of competitors side by side as a client sees them in the evening (fictional), then the client picks the one with the clear WA button.
+
+## 2026-12-27 (Sunday, short: run started 12.5 h late, Meta Ads Library browser pass skipped this week)
+- SocialMediaExaminer (24.09.2026): unpolished short reels ("a six-second video with text on top") often beat polished ones; identity hook in the first seconds ("פסיכולוגים:", "מתווכי נדל״ן:"), second overlay at 2.5–3 s to hold retention. Retention = the main metric.
+- Buffer (Mosseri): "sends per reach" is a top ranking signal; DM-keyword method (caption holds back the answer, people send a keyword) = what our code words already do.
+- Idea for this week (from the research): one 6–7 s 'raw' reel per week: a single real-looking phone screen recording + one big identity line on top + code word, no device mockup, no build-up. Test against our polished reels on reach.
+Sources: https://www.socialmediaexaminer.com/why-unpolished-reels-win-an-instagram-growth-strategy-for-business/ · https://buffer.com/resources/instagram-reels-instructions-and-ideas-for-small-businesses/
