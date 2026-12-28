@@ -1,0 +1,167 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL69 (28.12) VET CLINICS, format 1 'Google without a site'. NEW composition: NO DEVICE in the first half: a GIANT search panel
+   floats on a LIGHT sky stage with a fine grid; the query types in, 3 competitor results drop in one per beat, then our clinic's row
+   lands greyed with 'אין אתר' and a dashed ring. Camera pushes in on that row; DROP = the row MORPHS into a phone with the clinic's
+   new site (the row's rect grows into the phone rect), scroll, WA tap, chat. 120 bpm bluegrass / country-pop. */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#EAF1F9}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(70% 40% at 50% 62%,#FFFFFF,transparent 72%),linear-gradient(180deg,#E3ECF7,#F1F5FB 55%,#E6EDF6)}
+.stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(37,99,235,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(37,99,235,.07) 1.5px,transparent 1.5px);background-size:64px 64px;-webkit-mask-image:radial-gradient(75% 60% at 50% 62%,#000,transparent)}
+#world{position:absolute;inset:0;transform-origin:540px 1420px}
+#sp{position:absolute;left:70px;right:70px;top:850px;font-family:Heebo;color:#0B1324}
+.q{display:flex;align-items:center;gap:20px;background:#fff;border-radius:99px;padding:28px 36px;box-shadow:0 24px 50px -24px rgba(11,19,36,.35),inset 0 0 0 2px #D5E0F0;font:700 46px/1 Heebo}
+.q svg{width:50px;height:50px;flex:none}.q .cur{display:inline-block;width:4px;height:50px;background:#2563EB;margin-right:4px;vertical-align:middle}
+.res{margin-top:28px;background:#fff;border-radius:30px;padding:34px 34px;box-shadow:0 18px 40px -26px rgba(11,19,36,.4);display:flex;justify-content:space-between;align-items:center;opacity:0}
+.res b{display:block;font:800 38px/1.1 Heebo}.res small{display:block;font:600 27px/1.2 Heebo;color:#5B6B85;margin-top:8px}.res small em{font-style:normal;color:#0F8A4B;font-weight:800}
+.res .st{font:700 25px/1 Heebo;color:#5B6B85;margin-top:8px;display:block}.res .st i{font-style:normal;color:#E8A317}
+.res .go{flex:none;font:800 28px/1 Heebo;color:#2563EB;background:#E8F0FE;border-radius:99px;padding:16px 26px}
+#ours{background:#F4F6FA;box-shadow:inset 0 0 0 2px #D5DCE7;position:relative}
+#ours b{color:#5B6B85}#ours .no{flex:none;font:800 28px/1 Heebo;color:#7A869A;background:#E6EAF1;border-radius:99px;padding:16px 26px}
+#ring{position:absolute;inset:-14px;border-radius:40px;border:5px dashed #2563EB;opacity:0}
+#tag{position:absolute;left:24px;top:-34px;font:800 32px/1 Heebo;color:#fff;background:#2563EB;border-radius:99px;padding:14px 22px;box-shadow:0 0 26px rgba(63,149,246,.6);opacity:0}
+#ph{position:absolute;left:315px;top:770px;width:450px;height:920px;z-index:14;opacity:0;transform-origin:0 0;filter:drop-shadow(0 50px 60px rgba(11,19,36,.35))}
+.phone{width:450px;height:920px;border-radius:64px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:14px;box-shadow:inset 0 0 0 2px #46527a;box-sizing:border-box}
+.scr{width:422px;height:892px;border-radius:51px;overflow:hidden;position:relative;background:#FFFBF4}
+.notch{position:absolute;top:16px;left:50%;margin-left:-52px;width:104px;height:30px;border-radius:16px;background:#05070d;z-index:30}
+.sb{position:absolute;top:0;left:0;right:0;height:60px;z-index:29;display:flex;align-items:center;justify-content:space-between;padding:13px 36px 0;direction:ltr;font:700 19px/1 Heebo;color:#2B2D42;background:#FFFBF4}
+.sb .bat{width:28px;height:13px;border:2.4px solid currentColor;border-radius:5px;display:inline-block}
+#site{position:absolute;left:0;right:0;top:60px;font-family:Heebo;color:#2B2D42}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 8px}
+.br{display:flex;gap:10px;align-items:center}.br i{width:48px;height:48px;border-radius:14px;background:#2B2D42;display:grid;place-items:center}.br i svg{width:32px;height:32px}
+.br b{font:900 31px/1 Heebo;display:block}.br small{font:600 13.5px/1 Heebo;color:#6D6F85;display:block;margin-top:5px}
+.hb{width:24px;height:15px;border-top:3px solid #2B2D42;border-bottom:3px solid #2B2D42}
+.open{margin:6px 14px 0;display:flex;justify-content:space-between;align-items:center;background:#E6F6EC;border-radius:16px;padding:12px 16px;font:800 19px/1 Heebo;color:#136B3A}
+.open i{display:inline-block;width:12px;height:12px;border-radius:50%;background:#1DB954;margin-left:8px;box-shadow:0 0 0 5px rgba(29,185,84,.2)}.open span{font-weight:600;color:#3C6E51}
+.hero{margin:10px 14px 0;height:270px;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(160deg,#B9D7F2,#5E8FD0)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero h5{position:absolute;right:22px;top:22px;margin:0;font:900 40px/1.04 Heebo;color:#fff}.hero h5 em{font-style:normal;color:#2B2D42}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:12px 14px 0}
+.svc div{background:#fff;border-radius:16px;padding:14px;font:800 18px/1.15 Heebo;box-shadow:0 8px 20px -14px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center}
+.svc svg{width:34px;height:34px;flex:none}
+#wa{margin:12px 14px 0;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#073B1F;font:800 22px/1 Heebo;padding:20px;border-radius:18px;box-shadow:0 12px 26px -12px rgba(37,211,102,.9)}#wa svg{width:28px;height:28px}
+.hrs{margin:12px 14px 0;background:#2B2D42;color:#FFFBF4;border-radius:18px;padding:14px 18px;font:700 18px/1.7 Heebo}.hrs b{font-weight:900}
+.hrs span{direction:ltr;display:inline-block}
+#chat{position:absolute;inset:0;background:#0B141A;z-index:12;opacity:0;font-family:Heebo}
+#chat .tp{position:absolute;top:60px;left:0;right:0;height:92px;background:#1F2C34;display:flex;align-items:center;gap:14px;padding:0 20px;color:#E9EDEF}
+#chat .tp i{width:52px;height:52px;border-radius:50%;background:#123F3C;display:grid;place-items:center}#chat .tp i svg{width:30px;height:30px}
+#chat .tp b{font:800 23px/1 Heebo;display:block}#chat .tp small{font:500 15px/1 Heebo;color:#8696A0;display:block;margin-top:6px}
+#msg{position:absolute;right:20px;width:340px;top:250px;background:#005C4B;color:#E9EDEF;border-radius:20px 6px 20px 20px;padding:18px 20px 38px;font:600 28px/1.3 Heebo;opacity:0}
+#msg small{position:absolute;left:14px;bottom:10px;font:500 14px/1 Heebo;color:#9FD6C8;direction:ltr}
+#th{position:absolute;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55) 0 26%,rgba(255,255,255,.18) 27% 58%,transparent 60%);margin:-60px 0 0 -60px;z-index:26;opacity:0}
+#rip{position:absolute;width:40px;height:40px;border-radius:50%;border:5px solid #25D366;margin:-20px 0 0 -20px;z-index:26;opacity:0}
+#card{position:absolute;left:50px;right:50px;top:226px;height:468px;border-radius:44px;background:linear-gradient(180deg,#0E1A33,#0A1326);box-shadow:inset 0 0 0 2px rgba(63,149,246,.35),0 30px 70px -26px rgba(0,0,0,.8);z-index:20;color:#fff;overflow:hidden}
+#card:before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 90% 0%,rgba(63,149,246,.25),transparent 70%)}
+#card .logo{top:34px;right:46px;bottom:auto}#card .logo img{height:54px}#card .logo .wm b{font-size:27px}
+.ychip{position:absolute;top:38px;left:38px;font:800 30px/1 Heebo;color:#fff;background:#2563EB;border-radius:99px;padding:14px 24px;box-shadow:0 0 30px rgba(63,149,246,.6)}
+.hl{position:absolute;right:46px;left:30px;top:122px;height:240px}
+.H{position:absolute;top:0;right:0;font:900 88px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:48px;display:block;margin-bottom:8px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 12px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;bottom:30px;right:46px;display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border:1.5px solid rgba(63,149,246,.55);border-radius:99px;padding:12px 26px;font:600 33px/1 Heebo;color:#fff}
+.cp svg{width:40px;height:40px;color:#25D366}.cp b{font-weight:900;color:#3F95F6}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff}
+.fict{position:absolute;right:56px;top:712px;z-index:21;font:600 25px/1 Heebo;color:rgba(255,255,255,.85);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.30),transparent 70%),#060B17;color:#fff}
+#end:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.07) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent 5%,#000 45%,#000 85%,transparent)}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C5D6F2}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:150px;left:90px;font:500 50px/1.36 Heebo;color:#C5D6F2}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7F97BC}
+#e4{position:absolute;top:1210px;right:150px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.6);color:#fff}
+
+.fict{color:#3B4A6B}.fict:before{box-shadow:none;background:#2563EB}
+#th{background:radial-gradient(circle,rgba(11,19,36,.5) 0 26%,rgba(11,19,36,.16) 27% 58%,transparent 60%)}
+</style></head><body>
+<div class="stage">
+ <div id="world">
+ <div id="sp">
+  <div class="q"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span id="qt"></span><span class="cur" id="cur"></span></div>
+  <div class="res" id="r1"><div><b>מרפאה וטרינרית השרון</b><small><em>אתר</em> · פתוח עכשיו</small><span class="st"><i>★</i> 4.7 · 1.2 ק״מ</span></div><span class="go">לאתר</span></div>
+  <div class="res" id="r2"><div><b>וטרינר בעיר</b><small><em>אתר</em> · תורים אונליין</small><span class="st"><i>★</i> 4.5 · 2.0 ק״מ</span></div><span class="go">לאתר</span></div>
+  <div class="res" id="r3"><div><b>חיות ובריאות</b><small><em>אתר</em> · פתוח עד 21:00</small><span class="st"><i>★</i> 4.6 · 2.4 ק״מ</span></div><span class="go">לאתר</span></div>
+  <div class="res" id="ours"><i id="ring"></i><span id="tag">המרפאה שלכם</span><div><b>גור · מרפאה וטרינרית</b><small>טלפון בלבד</small><span class="st"><i>★</i> 4.8 · 0.6 ק״מ</span></div><span class="no">אין אתר</span></div>
+ </div>
+ </div>
+ <div id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:40</span><span class="bat"></span></div>
+  <div id="site">
+   <div class="nav"><div class="br"><i><svg viewBox="0 0 24 24" fill="#FFFBF4"><ellipse cx="7" cy="9" rx="2" ry="2.6"/><ellipse cx="12" cy="6.5" rx="2" ry="2.6"/><ellipse cx="17" cy="9" rx="2" ry="2.6"/><path d="M12 11.5c3 0 5.5 3.6 5.5 5.6 0 1.6-1.4 2.4-2.8 2.1-1-.2-1.8-.6-2.7-.6s-1.7.4-2.7.6c-1.4.3-2.8-.5-2.8-2.1 0-2 2.5-5.6 5.5-5.6z"/></svg></i><div><b>גור</b><small>מרפאה וטרינרית · ראש העין</small></div></div><span class="hb"></span></div>
+   <div class="open"><div><i></i>פתוח עכשיו</div><span>היום <span dir="ltr">09:00–22:00</span></span></div>
+   <div class="hero"><svg viewBox="0 0 400 270" preserveAspectRatio="xMidYMid slice"><circle cx="300" cy="300" r="170" fill="#D8E9F8" opacity=".6"/><g transform="translate(70 92)"><path d="M40 178c-6-60 10-104 60-118 50 14 66 58 60 118z" fill="#F2C38B"/><path d="M48 70c-22-18-30-46-18-64 18 8 30 28 34 46zM152 70c22-18 30-46 18-64-18 8-30 28-34 46z" fill="#C98C50"/><circle cx="100" cy="104" r="50" fill="#F2C38B"/><circle cx="82" cy="98" r="6" fill="#2B2D42"/><circle cx="118" cy="98" r="6" fill="#2B2D42"/><ellipse cx="100" cy="120" rx="12" ry="8" fill="#2B2D42"/><path d="M90 134q10 8 20 0" stroke="#2B2D42" stroke-width="4" fill="none" stroke-linecap="round"/></g><g transform="translate(250 150)"><path d="M10 110c-4-40 10-62 40-70 30 8 44 30 40 70z" fill="#8A8FA8"/><path d="M20 40l8-36 22 26zM80 40l-8-36-22 26z" fill="#6D7290"/><circle cx="50" cy="56" r="32" fill="#8A8FA8"/><circle cx="40" cy="52" r="4.5" fill="#FFFBF4"/><circle cx="60" cy="52" r="4.5" fill="#FFFBF4"/></g></svg><h5>הם לא יכולים<br><em>להגיד מה כואב.</em></h5></div>
+   <div class="svc"><div><svg viewBox="0 0 48 48" fill="none" stroke="#2B2D42" stroke-width="3" stroke-linecap="round"><path d="M14 8v14a10 10 0 0020 0V8M24 32v8a6 6 0 0012 0v-4"/><circle cx="36" cy="32" r="4"/></svg>בדיקה שגרתית</div><div><svg viewBox="0 0 48 48" fill="none" stroke="#2B2D42" stroke-width="3" stroke-linecap="round"><path d="M30 6l12 12M36 12L14 34l-6 2 2-6L32 8M8 40l6-6"/></svg>חיסונים</div><div><svg viewBox="0 0 48 48" fill="none" stroke="#2B2D42" stroke-width="3" stroke-linecap="round"><rect x="8" y="12" width="32" height="26" rx="4"/><path d="M18 12V8h12v4M24 20v10M19 25h10"/></svg>ניתוחים</div><div><svg viewBox="0 0 48 48" fill="none" stroke="#2B2D42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8c-5 0-8 4-8 10 0 8 4 10 5 18 1 5 2 6 4 6s3-4 4-9c1-3 2-4 5-4s4 1 5 4c1 5 2 9 4 9s3-1 4-6c1-8 5-10 5-18 0-6-3-10-8-10-4 0-6 2-10 2s-6-2-10-2z"/></svg>שיניים</div></div>
+   <div id="wa">{{WA}}<span>קביעת תור בוואטסאפ</span></div>
+   <div class="hrs"><b>שעות קבלה</b><br>א׳–ה׳ <span>09:00–22:00</span> · ו׳ <span>09:00–13:00</span></div>
+  </div>
+  <div id="chat"><div class="tp"><i><svg viewBox="0 0 24 24" fill="#FFFBF4"><ellipse cx="7" cy="9" rx="2" ry="2.6"/><ellipse cx="12" cy="6.5" rx="2" ry="2.6"/><ellipse cx="17" cy="9" rx="2" ry="2.6"/><path d="M12 11.5c3 0 5.5 3.6 5.5 5.6 0 1.6-1.4 2.4-2.8 2.1-1-.2-1.8-.6-2.7-.6s-1.7.4-2.7.6c-1.4.3-2.8-.5-2.8-2.1 0-2 2.5-5.6 5.5-5.6z"/></svg></i><div><b>גור · מרפאה וטרינרית</b><small>חשבון עסקי</small></div></div><div id="msg">היי, יש תור לחיסון לכלבה מחר בבוקר?<small>21:41 ✓✓</small></div></div>
+ </div></div></div>
+ <i id="th"></i><i id="rip"></i>
+ <div id="card">
+  {{LOGO_D}}<div class="ychip">1,000 ₪ · נשארו 4 ימים</div>
+  <div class="hl">
+   <div class="H" id="h1"><span class="ln"><span class="lt">מרפאות וטרינריות:</span></span><span class="ln"><span>חיפשו וטרינר.</span></span><span class="ln"><span><em>מצאו את המתחרה.</em></span></span></div>
+   <div class="H" id="h2"><span class="ln"><span class="lt">ועכשיו המרפאה שלכם:</span></span><span class="ln"><span>פתוחה עכשיו,</span></span><span class="ln"><span><em>תור בוואטסאפ.</em></span></span></div>
+   <div class="H" id="h3"><span class="ln"><span class="lt">עד 31.12: אתר מלא</span></span><span class="ln"><span>ב־1,000 ₪.</span></span><span class="ln"><span><em>סקיצה בחינם.</em></span></span></div>
+  </div>
+  <div class="cp">{{WA}}<span>שלחו <b>״כלב״</b> ל־<span class="tel">058-7336636</span></span></div>
+ </div>
+ <div class="fict">קונספט · עסקים בדויים</div>
+</div>
+<div id="prog"></div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">מבצע סוף שנה · נשארו 4 ימים</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״כלב״</em></span></span></div>
+ <div id="e0">+ שם המרפאה בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא למרפאה: <b>1,000 ₪</b><br>במקום <s>2,900&nbsp;₪</s>, עד 31.12.<br>מקדמה 300&nbsp;₪, השאר כשהאתר<br>באוויר ואתם מרוצים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>בלי התחייבות</span></div>
+</div>
+<script>
+const $=id=>document.getElementById(id), $$=q=>document.querySelector(q);
+const B=60/120, g=b=>b*B; const END=g(17); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// beats (120 bpm): 0 query typing | 1,2,3 competitor results drop | 4 OUR row lands greyed | 4.5 ring + tag | 5-7.5 push in | 7.5 silence
+// | 8 DROP: row morphs into the phone | 10-11.5 scroll | 13 TAP | 13.5 chat | 14.25 SEND | 17 END
+const QUERY='וטרינר פתוח עכשיו', DROP=g(8), TAP=g(13), CHAT=g(13.35), SEND=g(13.75); const RB=[.5,1.25,2,3];
+let R0=null;
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(7.6),true,t); lines('h2',g(8.3),g(12.6),false,t); lines('h3',g(12.9),END-0.3,false,t);
+ const n=Math.round(QUERY.length*(0.7+0.3*p(t,0,g(.6)))); $('qt').textContent=QUERY.slice(0,n); $('cur').style.opacity=(Math.floor(t*3)%2||t<g(.6))?1:0;
+ ['r1','r2','r3','ours'].forEach((id,i)=>{const tin=g(RB[i]);const a=eb(p(t,tin,tin+.3));$(id).style.opacity=t<tin?0:cl(a*1.4);$(id).style.transform=`translateY(${(1-a)*-60}px)`;});
+ ['r1','r2','r3'].forEach(id=>{$(id).style.filter=`blur(${3*p(t,g(4),g(6.5))}px)`; $(id).style.opacity*=1-.5*p(t,g(4),g(6.5))});
+ const rg=eo(p(t,g(3.5),g(3.9))); $('ring').style.opacity=t<g(3.5)?0:rg; $('ring').style.transform=`scale(${1.08-.08*rg})`;
+ $('tag').style.opacity=t<g(3.5)?0:rg;
+ // push in on our row
+ const pu=eio(p(t,g(4),g(7.5))); $('world').style.transform=`scale(${1+.16*pu})`;
+ if(!R0&&t>=g(4)){R0=$('ours').getBoundingClientRect()}
+ // DROP: morph row rect -> phone rect
+ const m=eio(p(t,DROP,DROP+g(1)));
+ if(t>=DROP){const r=$('ours').getBoundingClientRect();const cx=r.left+r.width/2, cy=r.top+r.height/2;
+  const k=eb(p(t,DROP,DROP+g(1))); const sc=.6+.6*k; const X=cx+(540-cx)*m-225*sc, Y=cy+(1290-cy)*m-460*sc;
+  $('ph').style.opacity=cl(p(t,DROP,DROP+.12)); $('ph').style.transform=`translate(${X-315}px,${Y-770}px) scale(${sc})`;
+  $('world').style.opacity=1-cl(m*1.6);}
+ else {$('ph').style.opacity=0;$('world').style.opacity=1}
+ const sc=eio(p(t,g(10),g(11.5))); $('site').style.transform=`translateY(${-sc*110}px)`;
+ const wa=$('wa').getBoundingClientRect(); const q=p(t,TAP-.3,TAP+.25);
+ if(q>0&&q<1){$('th').style.opacity=Math.sin(q*Math.PI);$('th').style.left=(wa.left+wa.width*.5)+'px';$('th').style.top=(wa.top+wa.height/2)+'px'}else $('th').style.opacity=0;
+ const rv=p(t,TAP,TAP+.45); if(rv>0&&rv<1){$('rip').style.opacity=1-rv;$('rip').style.left=(wa.left+wa.width*.5)+'px';$('rip').style.top=(wa.top+wa.height/2)+'px';$('rip').style.transform=`scale(${1+rv*9})`}else $('rip').style.opacity=0;
+ $('chat').style.opacity=t<CHAT?0:eo(p(t,CHAT,CHAT+.25));
+ const ms=eb(p(t,SEND,SEND+.3)); $('msg').style.opacity=t<SEND?0:cl(ms*1.5); $('msg').style.transform=`translateY(${(1-ms)*30}px)`;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k2=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k2;$(id).style.transform=`translateY(${(1-k2)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>

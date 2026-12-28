@@ -1,0 +1,83 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(46% 30% at 22% 70%,rgba(63,149,246,.30),transparent 70%),radial-gradient(50% 28% at 100% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+.slide:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.06) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.06) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%,#000 80%,transparent)}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:9}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6);color:#E6F0FF;font:700 32px/1 Heebo;padding:15px 28px;border-radius:99px}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.h1{position:absolute;top:150px;right:90px;left:70px;font:900 96px/1.02 Heebo;letter-spacing:-.03em}
+.h1 .lt{display:block;font-weight:800;font-size:60px;color:#9CC3FF;margin-bottom:8px;letter-spacing:-.01em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+/* phone */
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:58px 58px 0 0;height:450px;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+#ph{position:absolute;right:60px;top:618px;width:390px;height:450px;z-index:7;filter:drop-shadow(0 46px 56px rgba(0,0,0,.7)) drop-shadow(0 0 60px rgba(63,149,246,.28))}
+.phone{width:390px;height:800px;border-radius:58px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:364px;height:774px;border-radius:46px;overflow:hidden;position:relative;background:#F7F5F1}
+.notch{position:absolute;top:17px;left:50%;margin-left:-48px;width:96px;height:28px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:56px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 32px 0;direction:ltr;font:700 17px/1 Heebo;color:#1F2430;background:#F7F5F1}
+.sb .bat{width:26px;height:12px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:364px;color:#1E2A3A;font-family:Heebo}
+.c-nav{padding:60px 20px 4px;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:42px;height:42px;border-radius:12px;background:#1E2A3A;display:grid;place-items:center}.c-brand i svg{width:26px;height:26px}
+.c-brand b{font:900 27px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#5F7F72;display:block;margin-top:5px}
+.bg{width:22px;height:14px;border-top:2.5px solid #1E2A3A;border-bottom:2.5px solid #1E2A3A;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #1E2A3A}
+.hero{margin:4px 14px 0;height:78px;border-radius:20px;overflow:hidden;position:relative}.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-h{font-size:21px!important;font:900 23px/1.12 Heebo;padding:10px 20px 2px}.c-h em{font-style:normal;color:#5F7F72}
+.tags{display:flex;gap:7px;padding:11px 20px 0}.tags span{font:700 13px/1 Heebo;background:#E7ECE6;color:#1E2A3A;padding:8px 11px;border-radius:99px;white-space:nowrap}
+.c-wa{margin:12px 20px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 16px/1 Heebo;padding:14px;border-radius:14px;box-shadow:0 0 0 4px rgba(143,193,255,.9),0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+.band{position:absolute;left:60px;right:60px;top:1092px;height:116px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:8;display:flex;align-items:center;justify-content:space-between;padding:0 36px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 33px/1.2 Heebo;white-space:nowrap}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}.band .l1 small{font:600 28px/1.3 Heebo;color:#DCEBFF}
+.band .tel{font:900 56px/1 Heebo;direction:ltr;white-space:nowrap;color:#fff}
+.fict{position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.88);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+
+/* POST 28.12 RENOVATION CONTRACTORS x RESERVISTS, year-end. NEW 'price timeline' layout: vertical 2-step timeline on the LEFT
+   (now until 31.12: 1,000 for everyone / from 1.1.2027: 2,600 for reservists, fixed), phone RIGHT with a renovation concept site. */
+#ph{right:62px;top:430px;width:410px;height:630px}
+.clip{height:630px;border-radius:56px 56px 0 0;-webkit-mask-image:linear-gradient(180deg,#000 86%,transparent 100%)}
+.phone{width:410px;height:840px;border-radius:58px;padding:13px}
+.scr{width:384px;height:814px;border-radius:44px;background:#F2F0EC}
+.sb{background:#F2F0EC;color:#22303A}
+.view{width:384px;color:#22303A}
+.c-nav{padding:56px 18px 4px}.c-brand i{background:#22303A;width:40px;height:40px;border-radius:10px}.c-brand b{font-size:26px}.c-brand small{color:#6B7580;font-size:12px}
+.bg,.bg:after{border-color:#22303A}
+.hero{height:150px;margin:4px 12px 0;background:linear-gradient(160deg,#E8DCC6,#C9B48F)}
+.c-h{font:900 24px/1.12 Heebo!important;padding:12px 18px 2px}.c-h em{color:#B7791F}
+.ba{display:flex;gap:8px;padding:10px 14px 0}.ba div{flex:1;height:70px;border-radius:12px;position:relative;overflow:hidden}
+.ba span{position:absolute;bottom:6px;right:6px;font:800 11px/1 Heebo;background:rgba(0,0,0,.6);color:#fff;padding:4px 7px;border-radius:99px}
+.tags{padding:10px 18px 0;gap:6px}.tags span{background:#E2DED6;color:#22303A;font-size:12px;padding:7px 10px}
+.c-wa{margin:12px 18px 0;font-size:15px;padding:13px}
+.ab{margin:12px 14px 0;display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:12px;font:500 13px/1.35 Heebo;color:#4E5A64}.ab i{flex:none;width:46px;height:46px;border-radius:12px}.ab b{display:block;font:800 15px/1.2 Heebo;color:#22303A}
+.tl{position:absolute;left:56px;top:520px;width:530px;z-index:8}
+.st{position:relative;padding:0 76px 0 0;margin-bottom:34px}
+.st:before{content:"";position:absolute;right:16px;top:12px;width:30px;height:30px;border-radius:50%;background:#3F95F6;box-shadow:0 0 0 8px rgba(63,149,246,.25),0 0 30px #3F95F6}
+.st.b:before{background:#0B1324;box-shadow:inset 0 0 0 4px #6E8FC4}
+.st .when{font:800 30px/1 Heebo;color:#9CC3FF}
+.st .pr{font:900 92px/1 Heebo;letter-spacing:-.02em;margin-top:10px;white-space:nowrap}.st .pr small{font:800 34px/1 Heebo;color:#C5D6F2;margin-right:10px}
+.st .who{white-space:nowrap;font:600 25px/1.3 Heebo;color:#C5D6F2;margin-top:10px}
+.st.a{background:linear-gradient(90deg,rgba(63,149,246,0),rgba(63,149,246,.14));border-radius:28px;padding:22px 76px 24px 20px;margin-right:-20px;box-shadow:inset 0 0 0 1.5px rgba(63,149,246,.5)}
+.st.a:before{right:36px;top:34px}.st.a .pr{color:#fff}.st.a .pr em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.st.b .pr{font-size:72px;color:#DCE6F7}
+.line{position:absolute;right:30px;top:70px;height:250px;width:3px;background:linear-gradient(180deg,#3F95F6,rgba(110,143,196,.5));z-index:-1}
+.note{white-space:nowrap;font:600 23px/1.3 Heebo;color:#9FB3D6;margin-top:-10px;padding-right:76px}
+</style></head><body>
+<section class="slide grain on-dark">
+{{LOGO_D}}
+<div class="h1" style="white-space:nowrap;top:96px"><span class="lt">קבלני שיפוצים, גם במילואים:</span>אתר מלא ב־1,000 ₪.<br><em>נשארו 4 ימים.</em></div>
+<div class="tl"><div class="line"></div>
+ <div class="st a"><div class="when">עכשיו, עד 31.12.2026</div><div class="pr"><em>1,000 ₪</em><small>לכולם</small></div><div class="who">במקום <s style="text-decoration-color:#3F95F6;text-decoration-thickness:3px">2,900 ₪</s> · מקדמה 300 ₪</div></div>
+ <div class="st b"><div class="when">מ־1.1.2027</div><div class="pr">2,600 ₪</div><div class="who">למילואימניקים ובני/בנות הזוג. קבוע.</div></div>
+</div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>18:20</span><span class="bat"></span></div>
+<div class="view">
+ <div class="c-nav"><div class="c-brand"><i><svg viewBox="0 0 24 24" fill="none" stroke="#F2F0EC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="6" rx="1.5"/><circle cx="12" cy="12" r="1.6"/><path d="M7 9v6M17 9v6"/></svg></i><div><b>פלס</b><small>שיפוצים · ראשון לציון</small></div></div><span class="bg"></span></div>
+ <div class="hero"><svg viewBox="0 0 330 150" preserveAspectRatio="xMidYMid slice"><rect width="330" height="150" fill="#E8DCC6"/><rect x="0" y="110" width="330" height="40" fill="#BFA27A"/><path d="M0 110h330" stroke="#22303A" stroke-width="2"/><rect x="40" y="40" width="120" height="70" fill="#F7F3EC" stroke="#22303A" stroke-width="2"/><rect x="52" y="54" width="44" height="40" fill="#BFD7E8" stroke="#22303A" stroke-width="2"/><rect x="104" y="54" width="44" height="56" fill="#22303A"/><rect x="200" y="62" width="90" height="48" rx="4" fill="#22303A"/><rect x="208" y="70" width="34" height="32" fill="#E0A43B"/><rect x="248" y="70" width="34" height="32" fill="#E0A43B"/><path d="M190 40h110" stroke="#22303A" stroke-width="3"/><circle cx="245" cy="30" r="8" fill="#E0A43B"/></svg></div>
+ <div class="c-h">משפצים פעם אחת.<br><em>ונכון.</em></div>
+ <div class="ba"><div style="background:#A9A398"><svg viewBox="0 0 160 70" style="position:absolute;inset:0;width:100%;height:100%"><rect width="160" height="70" fill="#A9A398"/><g stroke="#8C867B" stroke-width="2"><path d="M0 23h160M0 46h160M27 0v23M80 0v23M133 0v23M53 23v23M106 23v23M27 46v24M80 46v24M133 46v24"/></g><path d="M60 8l10 14-6 10 9 12" stroke="#5E5A52" stroke-width="2" fill="none"/><rect x="100" y="30" width="44" height="40" fill="#7E786E"/><circle cx="122" cy="40" r="5" fill="#A9A398"/></svg><span>לפני</span></div><div style="background:#F1E6D3"><svg viewBox="0 0 160 70" style="position:absolute;inset:0;width:100%;height:100%"><rect width="160" height="70" fill="#F4EEE4"/><rect x="0" y="44" width="160" height="26" fill="#22303A"/><rect x="0" y="40" width="160" height="5" fill="#D9C7A6"/><rect x="14" y="8" width="56" height="22" rx="3" fill="#fff" stroke="#22303A" stroke-width="2"/><rect x="88" y="8" width="56" height="22" rx="3" fill="#fff" stroke="#22303A" stroke-width="2"/><circle cx="40" cy="56" r="3" fill="#E0A43B"/><circle cx="118" cy="56" r="3" fill="#E0A43B"/><path d="M80 40V26h10" stroke="#B7791F" stroke-width="3" fill="none"/></svg><span>אחרי</span></div></div>
+ <div class="tags"><span>מטבחים</span><span>אמבטיות</span><span>דירה שלמה</span></div>
+ <div class="c-wa">{{WA}}<span>הצעת מחיר בוואטסאפ</span></div>
+ <div class="ab"><i style="background:linear-gradient(160deg,#E8DCC6,#22303A)"></i><div><b>איך עובדים?</b>ביקור בבית, הצעת מחיר כתובה,<br>ולוח זמנים שסוגרים מראש.</div></div>
+</div></div></div></div></div>
+<div class="band"><div class="l1">{{WA}}<div><b>סקיצה ראשונה בחינם</b><br><small>שלחו ״מילואים״ בוואטסאפ</small></div></div><div class="tel">058-7336636</div></div>
+<div class="fict">קונספט · עסק בדוי</div>
+</section></body></html>
