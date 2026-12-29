@@ -1,0 +1,200 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><link rel="stylesheet" href="node_modules/@fontsource/david-libre/700.css">
+<style>
+/* REEL71 (29.12) LABOR-LAW LAWYERS, format 11 wrong belief ('לא צריך אתר של 10,000 ₪'). Composition: SPLIT SCREEN — top = giant price ODOMETER,
+   bottom = a lighter panel with ONE phone (the labor-law concept) + 3 ticks. The odometer is struck, rolls 10,000 → 6,500 → 2,900, half-beat stop,
+   DROP = rolls to 1,000 and the greyed site lights up; ticks on the beat, scroll, tap on the hero CTA + client bubble; end card. 96 bpm, A minor. */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#050A15}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(55% 22% at 50% 30%,rgba(63,149,246,.22),transparent 70%),#050A15;color:#fff}
+#low{position:absolute;left:0;right:0;top:930px;bottom:0;background:linear-gradient(180deg,#0E1D3A,#0A1428 60%,#081020);border-top:2px solid rgba(63,149,246,.7);box-shadow:0 -10px 60px -10px rgba(63,149,246,.55)}
+#low:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(156,195,255,.16) 2px,transparent 2.5px);background-size:48px 48px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#fff}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#9FB3D1;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.chip{position:absolute;top:334px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.55);color:#fff;font:800 36px/1 Heebo;padding:17px 30px;border-radius:99px}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.lt{position:absolute;right:90px;top:430px;font:800 52px/1 Heebo;color:#AFC4E4;white-space:nowrap}
+.H2{position:absolute;right:90px;top:500px;height:100px;width:900px;overflow:hidden}
+.H2 span{position:absolute;right:0;top:0;font:900 86px/1.1 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H2 em{font-style:normal;color:#3F95F6;text-shadow:0 0 30px rgba(63,149,246,.55)}
+/* odometer */
+#odo{position:absolute;right:80px;top:612px;height:200px;display:flex;direction:ltr;gap:0;z-index:5}
+#odo .c{position:relative;width:118px;height:200px;overflow:hidden}
+#odo .c.cm{width:56px}
+#odo .c i{position:absolute;left:0;right:0;top:0;height:200px;font:900 230px/200px Heebo;font-style:normal;text-align:center;letter-spacing:-.04em;color:#fff}
+#odo .cur{width:160px;margin-right:10px}#odo .cur i{font-size:150px;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#strike{position:absolute;right:70px;top:700px;height:12px;width:0;background:#3F95F6;border-radius:8px;box-shadow:0 0 24px rgba(63,149,246,.9);z-index:6;transform:rotate(-4deg);transform-origin:100% 50%}
+#tag{position:absolute;right:90px;top:1030px;z-index:6;font:800 34px/1.2 Heebo;color:#0B1324;background:#fff;border-radius:18px;padding:14px 22px;opacity:0;white-space:nowrap;box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+#tag small{display:block;font:600 24px/1.2 Heebo;color:#3B4A6B}
+.cp{position:absolute;top:840px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:16px;background:#fff;color:#0B1324;border-radius:99px;padding:12px 26px 12px 28px;font:600 32px/1 Heebo;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.cp svg{width:40px;height:40px;color:#25D366}.cp b{font-weight:900;color:#2563EB}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#0B1324}
+/* phone */
+#ph{position:absolute;width:400px;height:820px;left:120px;top:990px;transform-origin:50% 0;z-index:6}
+.phone{position:absolute;inset:0;border-radius:60px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:0 60px 100px -30px rgba(0,0,0,.9),0 0 0 2px #3a4566 inset,0 0 90px -20px rgba(63,149,246,.6)}
+.scr{width:374px;height:794px;border-radius:48px;overflow:hidden;position:relative;background:#F7F4EC}
+.notch{position:absolute;top:16px;left:50%;margin-left:-46px;width:92px;height:27px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:54px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:12px 30px 0;direction:ltr;font:700 17px/1 Heebo;background:#1F3D2E;color:#F7F4EC}
+.sb .bat{width:25px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+#site{position:absolute;inset:0;transform-origin:50% 0}
+#nvi{position:absolute;top:54px;left:0;width:374px;font-family:Heebo;color:#1F2A24}
+.s-nav{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;background:#1F3D2E;color:#F7F4EC}
+.brand{display:flex;align-items:center;gap:10px}.brand i{width:38px;height:38px;border-radius:10px;background:#B08D57;display:grid;place-items:center}.brand i svg{width:22px;height:22px}
+.brand b{font:700 25px/1 'David Libre',Heebo;display:block}.brand small{font:600 11.5px/1 Heebo;color:#D8C9A8;display:block;margin-top:4px}
+.bg{width:22px;height:14px;border-top:2.5px solid #F7F4EC;border-bottom:2.5px solid #F7F4EC;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #F7F4EC}
+.s-hero{background:#1F3D2E;color:#F7F4EC;padding:8px 20px 24px;position:relative;overflow:hidden}
+.s-hero svg.doc{position:absolute;left:-10px;top:10px;width:170px;height:200px;opacity:.9}
+.s-ey{font:700 13px/1 Heebo;color:#D8C9A8;letter-spacing:.04em;margin-top:14px}
+.s-h{font:700 35px/1.08 'David Libre',Heebo;margin-top:10px;width:280px}.s-h em{white-space:nowrap}.s-h em{font-style:normal;color:#E2C58F;display:block}
+.s-p{font:500 15px/1.45 Heebo;color:#DCE4DE;margin-top:12px;width:240px}
+#hcta{display:inline-flex;align-items:center;gap:9px;margin-top:16px;background:#25D366;color:#06301A;font:800 17px/1 Heebo;padding:14px 16px;border-radius:12px;position:relative}#hcta svg{width:20px;height:20px}
+.s-ch{display:flex;gap:7px;padding:16px 14px 0}.s-ch span{font:700 13.5px/1 Heebo;padding:9px 11px;border-radius:99px;background:#E9E2D1;white-space:nowrap;color:#1F3D2E}
+.s-t{font:700 22px/1 'David Libre',Heebo;padding:20px 18px 8px;color:#1F3D2E}
+.s-row{display:flex;align-items:center;gap:12px;margin:0 14px 8px;padding:13px 14px;background:#fff;border:1px solid #E6DECB;border-radius:14px;font:700 16px/1.2 Heebo}
+.s-row i{width:34px;height:34px;border-radius:9px;background:#EFE8D8;display:grid;place-items:center;flex:none}.s-row i svg{width:20px;height:20px}
+.s-row small{display:block;font:500 13px/1.3 Heebo;color:#5B6A60;margin-top:3px}
+.s-st{display:flex;gap:8px;padding:8px 14px 0}.s-st div{flex:1;background:#1F3D2E;color:#F7F4EC;border-radius:14px;padding:12px 10px;font:600 13px/1.3 Heebo}.s-st b{display:block;color:#E2C58F;font:900 20px/1 Heebo;margin-bottom:5px}
+.s-nt{font:500 11.5px/1.4 Heebo;color:#7A857E;padding:12px 18px}
+#mwa{position:absolute;left:14px;right:14px;bottom:18px;z-index:18;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#06301A;font:800 18px/1 Heebo;padding:16px;border-radius:14px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9)}#mwa svg{width:22px;height:22px}
+#grey{position:absolute;inset:0;z-index:19;background:rgba(10,16,30,.55);pointer-events:none}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:rgba(255,255,255,.6);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);opacity:0}
+/* ticks */
+.tk{position:absolute;right:90px;z-index:7;display:flex;align-items:center;gap:18px;font:800 40px/1 Heebo;color:#fff;opacity:0;white-space:nowrap}
+.tk i{width:60px;height:60px;border-radius:50%;background:#2563EB;display:grid;place-items:center;box-shadow:0 0 30px rgba(63,149,246,.7)}.tk i svg{width:34px;height:34px}
+#t1{top:1060px}#t2{top:1170px}#t3{top:1280px}
+.tk small{display:block;font:600 26px/1.2 Heebo;color:#AFC4E4;margin-top:8px}
+#bub{position:absolute;right:80px;width:440px;top:1160px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 29px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(0,0,0,.6);opacity:0;z-index:28}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#667}
+/* end */
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.22),transparent 70%),#060B17}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}#end .logo .wm b{color:#fff}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.55);color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em;color:#fff}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 30px rgba(63,149,246,.55)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C9D6EA}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 30px 70px -18px rgba(0,0,0,.7),0 0 80px -20px rgba(63,149,246,.6)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:90px;left:90px;font:500 50px/1.36 Heebo;color:#C9D6EA}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7F97BC}
+#e4{position:absolute;top:1210px;right:90px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.5);color:#fff}
+#e5{position:absolute;top:1310px;right:90px;font:700 40px/1.2 Heebo;color:#C9D6EA}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="sc" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 8h14M7 8l-3 6h6zM17 8l-3 6h6z" fill="none" stroke="#1F3D2E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+ <symbol id="ck" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs></svg>
+<div class="stage">
+<div id="low"></div>
+<div id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>22:08</span><span class="bat"></span></div>
+ <div id="site"><div id="nvi">
+  <div class="s-nav"><div class="brand"><i><svg><use href="#sc"/></svg></i><div><b>סעיף</b><small>דיני עבודה · רמת גן</small></div></div><span class="bg"></span></div>
+  <div class="s-hero">
+   <svg class="doc" viewBox="0 0 170 200"><rect x="40" y="20" width="110" height="150" rx="8" fill="#2E5341"/><rect x="28" y="34" width="110" height="150" rx="8" fill="#F7F4EC" opacity=".96"/>
+    <g stroke="#B08D57" stroke-width="5" stroke-linecap="round"><path d="M46 62h70M46 82h56M46 102h70M46 122h40"/></g><circle cx="108" cy="150" r="18" fill="none" stroke="#1F3D2E" stroke-width="4"/><path d="M100 150l6 6 10-12" fill="none" stroke="#1F3D2E" stroke-width="4" stroke-linecap="round"/></svg>
+   <div class="s-ey">משרד עורכי דין לדיני עבודה</div>
+   <div class="s-h">פוטרתם?<em>בואו נבדוק יחד.</em></div>
+   <div class="s-p">פיטורים, שימוע, שכר ופיצויים. פגישה ראשונה בפנייה בוואטסאפ.</div>
+   <div id="hcta">{{WA}}<span>פנייה דיסקרטית בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+  </div>
+  <div class="s-ch"><span>פיטורים ושימוע</span><span>שכר וזכויות</span><span>פיצויים</span></div>
+  <div class="s-t">במה אנחנו מטפלים</div>
+  <div class="s-row"><i><svg><use href="#sc"/></svg></i><div>פיטורים ושימוע<small>ליווי לפני השימוע ואחריו</small></div></div>
+  <div class="s-row"><i><svg><use href="#sc"/></svg></i><div>שכר, שעות נוספות וזכויות<small>בדיקת תלושים וחישובים</small></div></div>
+  <div class="s-row"><i><svg><use href="#sc"/></svg></i><div>פיצויי פיטורים<small>בדיקת הזכאות שלכם</small></div></div>
+  <div class="s-t">איך זה עובד</div>
+  <div class="s-st"><div><b>1</b>שולחים הודעה</div><div><b>2</b>שיחת היכרות</div><div><b>3</b>תוכנית פעולה</div></div>
+  <div class="s-nt">המידע באתר אינו מהווה ייעוץ משפטי.</div>
+ </div></div>
+ <div id="mbar" style="position:absolute;left:0;right:0;bottom:0;height:96px;background:#F7F4EC;z-index:17"></div>
+ <div id="mwa">{{WA}}<span>פנייה בוואטסאפ</span></div>
+ <div id="grey"></div>
+</div></div></div>
+<div class="tk" id="t1"><i><svg><use href="#ck"/></svg></i><div>עיצוב אישי<small>לא תבנית</small></div></div>
+<div class="tk" id="t2"><i><svg><use href="#ck"/></svg></i><div>וואטסאפ בכל מסך<small>פנייה בשקט</small></div></div>
+<div class="tk" id="t3"><i><svg><use href="#ck"/></svg></i><div>נגישות לפי התקן<small>ו־5 סבבי תיקונים</small></div></div>
+<div id="bub">שלום, פוטרתי אחרי 6 שנים בחברה. אפשר לקבוע שיחה?<small>22:09 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">נשארו 3 ימים · עד 31.12</div>
+<div class="lt" id="lt">עורכי דין לדיני עבודה:</div>
+<div class="H2"><span id="hA">לא צריך אתר של</span><span id="hM">המחיר הקבוע שלנו:</span><span id="hB">עכשיו, אתר מלא <em>ב־</em></span></div>
+<div id="odo"></div>
+<div id="strike"></div>
+<div id="tag">ועד 31.12?<small>עוד פחות.</small></div>
+<div class="cp">{{WA}}<span>שלחו <b>״שימוע״</b> ל־<span class="tel">058-7336636</span></span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">מבצע סוף שנה · עד 31.12</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״שימוע״</em></span></span></div>
+ <div id="e0">+ שם המשרד בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא למשרד עורכי דין: <b>1,000 ₪</b><br>במקום <s>2,900 ₪</s>. מקדמה 300 ₪,<br>השאר כשהאתר באוויר ואתם מרוצים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>מותאם לטלפון</span><span>נגישות לפי התקן</span></div>
+ <div id="e5">5 סבבי תיקונים · בלי מנוי חודשי</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/96, g=b=>b*B; const END=g(17); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const STR=g(1), R1=g(2), R2=g(3), STOP=g(5.5), DROP=g(6), K=[g(7),g(8),g(9)], S1=g(9.5), TAP=g(11.5), BUB=g(12), OFF=g(13);
+// odometer: fixed slots (LTR): d d , d d d + currency
+const VALS=['10,000','2,900','1,000'], TIMES=[-1,R1,DROP];
+const slots=6; let h='';
+for(let i=0;i<slots;i++){h+=`<div class="c${i==2?' cm':''}" id="c${i}"><i id="a${i}"></i><i id="b${i}"></i></div>`}
+h=`<div class="c cur"><i style="top:0">₪</i></div>`+h; $('odo').innerHTML=h;
+const pad=s=>s.padStart(slots,' ');
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ // which transition are we in
+ let k=0; for(let j=1;j<TIMES.length;j++) if(t>=TIMES[j]) k=j;
+ const from=pad(VALS[Math.max(0,k-1)]), to=pad(VALS[k]);
+ const t0=TIMES[k];
+ for(let i=0;i<slots;i++){
+  const d=k==0?1:eo(p(t,t0+(slots-1-i)*0.035,t0+(slots-1-i)*0.035+0.3));
+  const A=$('a'+i), Bb=$('b'+i);
+  A.textContent=k==0?to[i]:from[i]; Bb.textContent=to[i];
+  if(k==0){A.style.transform='translateY(0)';Bb.style.transform='translateY(200px)';}
+  else if(from[i]==to[i]){A.style.transform='translateY(0)';Bb.style.transform='translateY(200px)';}
+  else{A.style.transform=`translateY(${-200*d}px)`;Bb.style.transform=`translateY(${200*(1-d)}px)`;}
+  const wf=from[i]==' '?0:(i==2?56:118), wt=to[i]==' '?0:(i==2?56:118); $('c'+i).style.width=(k==0?wt:wf+(wt-wf)*d)+'px';
+  const col=k==2?'#3F95F6':'#fff'; A.style.color=k==2&&d>=1?col:'#fff'; Bb.style.color=col; Bb.style.textShadow=k==2?'0 0 50px rgba(63,149,246,.7)':'none';
+ }
+ // wobble during the stop
+ const wob=t>STOP&&t<DROP?Math.sin((t-STOP)*44)*5:0; $('odo').style.transform=`translateX(${wob}px) scale(${1+.06*Math.sin(p(t,DROP,DROP+.3)*Math.PI)})`;
+ // strike line on beat 1, gone on the first roll
+ const sw=eo(p(t,STR,STR+.25)); $('strike').style.width=(sw*830)+'px'; $('strike').style.opacity=1-p(t,R1,R1+.15);
+ // tag: 2,900 explained during the stop
+ const tg=eb(p(t,g(3.5),g(3.5)+.3))*(1-p(t,DROP-.05,DROP+.1)); $('tag').style.opacity=cl(tg*1.3); $('tag').style.transform=`translateY(${(1-tg)*20}px)`;
+ // headline swap on the drop
+ const sA=eio(p(t,R1-.1,R1+.15)), sM=eo(p(t,R1,R1+.34)), sM2=eio(p(t,DROP-.1,DROP+.15)), sB=eo(p(t,DROP,DROP+.34));
+ $('hA').style.transform=`translateY(${-115*sA}%)`; $('hM').style.transform=`translateY(${115*(1-sM)-115*sM2}%)`; $('hB').style.transform=`translateY(${115*(1-sB)}%)`;
+ 
+ // site: greyed + smaller until the drop, then lights up
+ const lit=eo(p(t,DROP,DROP+.35)); $('grey').style.opacity=1-lit; $('site').style.filter=`saturate(${.15+.85*lit}) blur(${(1-lit)*1.5}px)`;
+ const ns=-260*eio(p(t,S1,S1+.45))+260*eio(p(t,g(10.5),g(11.1)));
+ $('nvi').style.transform=`translateY(${ns}px)`;
+ // phone: slight rise on the drop, push before the tap
+ const rise=eb(p(t,DROP,DROP+.45)); const push=eio(p(t,g(10.5),g(11.2)))*(1-eio(p(t,OFF,OFF+.5)));
+ $('ph').style.transform=`translateY(${(1-rise)*40}px) scale(${.86+.04*rise+.1*push})`;
+ // ticks on beats 7, 8, 9, leave before the tap
+ ['t1','t2','t3'].forEach((id,i)=>{const a=eb(p(t,K[i],K[i]+.3))*(1-p(t,g(10.4),g(10.8)));$(id).style.opacity=cl(a*1.4);$(id).style.transform=`translateX(${(1-a)*-40}px)`;});
+ // tap on the hero CTA
+ const tp=p(t,TAP-0.22,TAP+0.22); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.45); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*10})`;
+ $('hcta').style.transform=`scale(${1-0.06*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const b1=eb(p(t,BUB,BUB+.34)), bo=p(t,END-.25,END); $('bub').style.opacity=cl(b1*1.5)*(1-bo); $('bub').style.transform=`translateY(${(1-b1)*30}px) scale(${.92+.08*b1})`;
+ const isE=t>=END; const e=p(t,END,END+0.3); $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const q=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=q;$(id).style.transform=`translateY(${(1-q)*30}px)`});
+  const q=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(q*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>

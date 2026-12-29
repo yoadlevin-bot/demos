@@ -1,0 +1,89 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(46% 30% at 22% 70%,rgba(63,149,246,.30),transparent 70%),radial-gradient(50% 28% at 100% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+.slide:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.06) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.06) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%,#000 80%,transparent)}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:9}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6);color:#E6F0FF;font:700 32px/1 Heebo;padding:15px 28px;border-radius:99px}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.h1{position:absolute;top:150px;right:90px;left:70px;font:900 96px/1.02 Heebo;letter-spacing:-.03em}
+.h1 .lt{display:block;font-weight:800;font-size:60px;color:#9CC3FF;margin-bottom:8px;letter-spacing:-.01em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+/* phone */
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:58px 58px 0 0;height:450px;-webkit-mask-image:linear-gradient(180deg,#000 82%,transparent 100%)}
+#ph{position:absolute;right:60px;top:618px;width:390px;height:450px;z-index:7;filter:drop-shadow(0 46px 56px rgba(0,0,0,.7)) drop-shadow(0 0 60px rgba(63,149,246,.28))}
+.phone{width:390px;height:800px;border-radius:58px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:364px;height:774px;border-radius:46px;overflow:hidden;position:relative;background:#F7F5F1}
+.notch{position:absolute;top:17px;left:50%;margin-left:-48px;width:96px;height:28px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:56px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 32px 0;direction:ltr;font:700 17px/1 Heebo;color:#1F2430;background:#F7F5F1}
+.sb .bat{width:26px;height:12px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:364px;color:#1E2A3A;font-family:Heebo}
+.c-nav{padding:60px 20px 4px;display:flex;justify-content:space-between;align-items:center}
+.c-brand{display:flex;align-items:center;gap:10px}.c-brand i{width:42px;height:42px;border-radius:12px;background:#1E2A3A;display:grid;place-items:center}.c-brand i svg{width:26px;height:26px}
+.c-brand b{font:900 27px/1 Heebo;display:block}.c-brand small{font:600 12px/1 Heebo;color:#5F7F72;display:block;margin-top:5px}
+.bg{width:22px;height:14px;border-top:2.5px solid #1E2A3A;border-bottom:2.5px solid #1E2A3A;position:relative}.bg:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #1E2A3A}
+.hero{margin:4px 14px 0;height:78px;border-radius:20px;overflow:hidden;position:relative}.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.c-h{font-size:21px!important;font:900 23px/1.12 Heebo;padding:10px 20px 2px}.c-h em{font-style:normal;color:#5F7F72}
+.tags{display:flex;gap:7px;padding:11px 20px 0}.tags span{font:700 13px/1 Heebo;background:#E7ECE6;color:#1E2A3A;padding:8px 11px;border-radius:99px;white-space:nowrap}
+.c-wa{margin:12px 20px 0;display:flex;align-items:center;justify-content:center;gap:9px;background:#25D366;color:#073B1F;font:800 16px/1 Heebo;padding:14px;border-radius:14px;box-shadow:0 0 0 4px rgba(143,193,255,.9),0 10px 24px -10px rgba(37,211,102,.8)}.c-wa svg{width:22px;height:22px}
+.band{position:absolute;left:60px;right:60px;top:1092px;height:116px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:8;display:flex;align-items:center;justify-content:space-between;padding:0 36px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 33px/1.2 Heebo;white-space:nowrap}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}.band .l1 small{font:600 28px/1.3 Heebo;color:#DCEBFF}
+.band .tel{font:900 56px/1 Heebo;direction:ltr;white-space:nowrap;color:#fff}
+.fict{position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.88);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+
+
+/* POST 29.12 INSURANCE AGENTS, year-end (3 days left). NEW 'message stack' layout: clipped phone RIGHT with the שומר concept, LEFT a stack of
+   3 incoming WhatsApp requests (car / home / business, marked as illustration), white price ticket, CTA band. */
+.scr{background:#F6F4EE}.sb{background:#12372A;color:#F6F4EE}
+.view{color:#12372A}
+.s-nav{padding:60px 18px 12px;display:flex;justify-content:space-between;align-items:center;background:#12372A;color:#F6F4EE}
+.s-br{display:flex;align-items:center;gap:10px}.s-br i{width:42px;height:42px;border-radius:12px;background:#E8D44D;display:grid;place-items:center}.s-br i svg{width:26px;height:26px}
+.s-br b{font:900 26px/1 Heebo;display:block}.s-br small{font:600 12px/1 Heebo;color:#CFE0D6;display:block;margin-top:5px}
+.bgw{width:22px;height:14px;border-top:2.5px solid #F6F4EE;border-bottom:2.5px solid #F6F4EE;position:relative}.bgw:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #F6F4EE}
+.s-hero{background:#12372A;color:#F6F4EE;padding:6px 20px 22px;position:relative;overflow:hidden}
+.s-hero svg.um{position:absolute;left:8px;top:6px;width:120px;height:120px}
+.s-h{font:900 30px/1.08 Heebo;width:220px}.s-h em{font-style:normal;color:#E8D44D;display:block}
+.s-p{font:500 14px/1.45 Heebo;color:#CFE0D6;margin-top:8px;width:230px}
+.s-wa{margin-top:14px;display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#073B1F;font:800 15px/1 Heebo;padding:13px 14px;border-radius:12px}.s-wa svg{width:20px;height:20px}
+.s-tl{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:14px 14px 0}
+.s-tl div{background:#fff;border:1px solid #E4E0D3;border-radius:14px;padding:12px 8px;text-align:center;font:800 14px/1.2 Heebo}
+.s-tl svg{width:30px;height:30px;display:block;margin:0 auto 6px}
+.msgs{position:absolute;left:70px;top:640px;width:500px;z-index:8}
+.mh{font:700 28px/1 Heebo;color:#9CC3FF;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.mh svg{width:34px;height:34px;color:#25D366}
+.m{position:relative;background:#fff;color:#111;border-radius:6px 22px 22px 22px;padding:18px 22px 30px;font:600 29px/1.3 Heebo;margin-bottom:14px;box-shadow:0 18px 36px -16px rgba(0,0,0,.7)}
+.m small{position:absolute;left:16px;bottom:9px;font:600 16px/1 Heebo;direction:ltr;color:#667}
+.m:nth-child(3){margin-left:40px}.m:nth-child(4){margin-left:80px}
+.tk{position:absolute;left:70px;top:1000px;width:500px;z-index:8;display:flex;align-items:center;justify-content:space-between;background:#fff;color:#0B1324;border-radius:24px;padding:18px 24px;box-shadow:0 20px 40px -18px rgba(0,0,0,.7)}
+.tk .a{font:800 28px/1.2 Heebo}.tk .a small{display:block;font:600 22px/1.2 Heebo;color:#3B4A6B}
+.tk .b{text-align:left}.tk .b b{display:block;font:900 62px/1 Heebo;color:#2563EB}.tk .b s{font:700 26px/1 Heebo;color:#7B879C}
+#ph{top:470px;height:590px}.clip{height:590px}
+.s-h{font-size:28px;width:250px}.s-h em{white-space:nowrap}
+.msgs{top:480px}.tk{top:880px}
+.tk .b b{white-space:nowrap;font-size:58px}.tk .b s{white-space:nowrap}.tk .a small{white-space:nowrap}
+.s-st{padding:14px 14px 0}.s-st .t{font:900 19px/1 Heebo;margin:0 4px 10px}.s-st .r{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #E4E0D3;border-radius:12px;padding:11px 12px;margin-bottom:7px;font:700 14.5px/1.2 Heebo}.s-st .r b{width:28px;height:28px;border-radius:50%;background:#12372A;color:#E8D44D;display:grid;place-items:center;font:900 15px/1 Heebo;flex:none}
+.h1{font-size:84px}.tk .a small{white-space:normal;max-width:290px;font-size:21px}
+</style></head><body>
+<section class="slide grain on-dark">
+<div class="eb">נשארו 3 ימים · עד 31.12</div>
+<div class="h1"><span class="lt">סוכני ביטוח:</span>לקוח כותב לכמה סוכנים.<br><em>מי עונה ראשון?</em></div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>20:41</span><span class="bat"></span></div>
+ <div class="view">
+  <div class="s-nav"><div class="s-br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#12372A" stroke-width="2.4" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4" stroke-linecap="round"/></svg></i><div><b>שומר</b><small>סוכנות ביטוח · מודיעין</small></div></div><span class="bgw"></span></div>
+  <div class="s-hero"><svg class="um" viewBox="0 0 120 120"><path d="M14 64a46 46 0 0 1 92 0z" fill="#E8D44D" opacity=".95"/><path d="M60 18v74q0 12-12 12" fill="none" stroke="#F6F4EE" stroke-width="5" stroke-linecap="round"/></svg>
+   <div class="s-h">ביטוח שמבינים.<em>הצעה בוואטסאפ.</em></div>
+   <div class="s-p">רכב, דירה ועסק. משווים בשבילכם בין חברות ומסבירים בשפה פשוטה.</div>
+   <div class="s-wa">{{WA}}<span>בקשת הצעה בוואטסאפ</span></div></div>
+  <div class="s-tl"><div><svg viewBox="0 0 24 24" fill="none" stroke="#12372A" stroke-width="2"><path d="M4 15l2-5h12l2 5v3H4z"/><circle cx="8" cy="18" r="1.8"/><circle cx="16" cy="18" r="1.8"/></svg>רכב</div><div><svg viewBox="0 0 24 24" fill="none" stroke="#12372A" stroke-width="2"><path d="M4 11l8-6 8 6v9H4z"/><path d="M10 20v-5h4v5"/></svg>דירה</div><div><svg viewBox="0 0 24 24" fill="none" stroke="#12372A" stroke-width="2"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5h6v3"/></svg>עסק</div></div>
+ <div class="s-st"><div class="t">איך זה עובד</div><div class="r"><b>1</b>שולחים הודעה עם מה שצריך</div><div class="r"><b>2</b>משווים הצעות בין חברות</div><div class="r"><b>3</b>בוחרים, ואנחנו מטפלים בשאר</div></div>
+ </div></div></div></div></div>
+<div class="msgs"><div class="mh">{{WA}}3 פניות מהאתר הערב (המחשה):</div>
+ <div class="m">היי, אפשר הצעה לביטוח רכב?<small>20:41</small></div>
+ <div class="m">צריכה ביטוח דירה למשכנתא.<small>20:44</small></div>
+ <div class="m">יש לכם ביטוח לעסק קטן?<small>20:52</small></div>
+</div>
+<div class="tk"><div class="a">אתר מלא לסוכנות<small>מקדמה 300 ₪, היתרה כשהאתר באוויר</small></div><div class="b"><b>1,000 ₪</b><s>2,900 ₪</s></div></div>
+<div class="band"><div class="l1">{{WA}}<div>שלחו <b>״כיסוי״</b> + שם הסוכנות<br><small>סקיצה ראשונה בחינם, בלי התחייבות</small></div></div><div class="tel">058-7336636</div></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+</section></body></html>
