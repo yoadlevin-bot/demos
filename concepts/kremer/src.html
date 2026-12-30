@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>קרמר | משפט פלילי · קונספט של Levin Web Design</title>
+<meta name="description" content="קונספט לאתר משרד משפט פלילי. עסק בדוי שעוצב על ידי Levin Web Design.">
+<meta property="og:title" content="קרמר | משפט פלילי (קונספט)">
+<style>
+/*FONT rubik 400,500,700,900*/
+/*FONT david-libre 400,700*/
+:root{--paper:#F2F0EB;--ink:#111111;--gray:#5C5C58;--signal:#E8492A;--line:#111;--soft:#E4E1D9;
+--s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2rem;--s5:3rem;--s6:4.5rem;--s7:7rem}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Rubik,system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.65}
+a{color:inherit}
+.wrap{width:min(1280px,100% - 40px);margin-inline:auto}
+.concept{background:var(--ink);color:#ddd;font-size:13.5px;text-align:center;padding:8px 12px}
+.concept a{color:#FF8A70}
+.alert{background:var(--signal);color:#fff;font-weight:500;font-size:15px}
+.alert .wrap{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);padding:10px 0;flex-wrap:wrap}
+.alert b{display:inline-flex;align-items:center;gap:10px}
+.alert b:before{content:"";width:9px;height:9px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.alert a{font-weight:700;text-decoration:none;border-bottom:2px solid #fff}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:84px;border-bottom:3px solid var(--ink)}
+.logo{text-decoration:none;font-weight:900;font-size:30px;letter-spacing:-1px;display:flex;align-items:baseline;gap:10px}
+.logo small{font-weight:500;font-size:14px;color:var(--gray);letter-spacing:0}
+nav ul{display:flex;gap:var(--s4);list-style:none;padding:0;font-weight:500}
+nav ul a{text-decoration:none}
+nav ul a:hover{color:var(--signal)}
+.btn{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:16px 26px;border-radius:8px;font-weight:700;text-decoration:none;font-size:17px;transition:.2s}
+.btn svg{width:20px;height:20px}
+.btn-s{background:var(--signal);color:#fff}
+.btn-s:hover{background:#C93A1E}
+.btn-k{background:var(--ink);color:#fff}
+.btn-k:hover{background:#333}
+.hero{padding:var(--s5) 0 var(--s6)}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:var(--s5);align-items:end}
+.kicker{font-weight:500;color:var(--gray);display:flex;gap:var(--s2);align-items:center;margin-bottom:var(--s3)}
+.kicker span{border:1.5px solid var(--ink);border-radius:100px;padding:3px 12px;color:var(--ink);font-size:14px}
+h1{font-weight:900;font-size:clamp(54px,9vw,150px);line-height:.92;letter-spacing:-3px}
+h1 .r{color:var(--signal)}
+h1 .cursor{display:inline-block;width:.08em;height:.8em;background:var(--signal);vertical-align:-.05em;margin-right:.06em;animation:pulse 1s steps(1) infinite}
+.side{border-top:3px solid var(--ink);padding-top:var(--s3)}
+.side p{font-family:'David Libre';font-size:24px;line-height:1.45;margin-bottom:var(--s4)}
+.side .btns{display:grid;gap:var(--s2)}
+.rules{background:var(--ink);color:var(--paper);padding:var(--s7) 0}
+.rules h2{font-weight:900;font-size:clamp(36px,5vw,68px);line-height:1;letter-spacing:-1.5px;margin-bottom:var(--s5)}
+.rules h2 span{color:var(--signal)}
+.rule-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid #333}
+.rule{padding:var(--s4) var(--s3) var(--s4) var(--s4);border-left:1px solid #333}
+.rule:nth-child(3n){border-left:0}
+.rule .n{font-weight:900;font-size:64px;color:var(--signal);line-height:1}
+.rule h3{font-weight:700;font-size:24px;margin:var(--s2) 0 var(--s1)}
+.rule p{color:#AAA8A1}
+section{padding:var(--s7) 0}
+.lab{font-weight:700;font-size:14px;letter-spacing:.5px;display:flex;gap:10px;align-items:center;margin-bottom:var(--s2)}
+.lab:before{content:"";width:14px;height:14px;background:var(--signal)}
+h2.big{font-weight:900;font-size:clamp(36px,5vw,68px);line-height:1;letter-spacing:-1.5px;margin-bottom:var(--s5)}
+.cases{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--ink)}
+.case{padding:var(--s4) var(--s3);border-left:1px solid #CFCBC1;min-height:260px;display:flex;flex-direction:column;gap:var(--s2);transition:.25s}
+.case:last-child{border-left:0}
+.case:hover{background:var(--ink);color:var(--paper)}
+.case:hover p{color:#BDBAB2}
+.case svg{width:42px;height:42px;stroke:var(--signal)}
+.case h3{font-weight:700;font-size:23px}
+.case p{color:var(--gray);font-size:15.5px}
+.quote{background:var(--soft)}
+.quote .wrap{display:grid;grid-template-columns:auto 1fr;gap:var(--s5);align-items:start}
+.quote .mark{font-family:'David Libre';font-size:200px;line-height:.7;color:var(--signal)}
+.quote blockquote{font-family:'David Libre';font-size:clamp(28px,3.5vw,46px);line-height:1.3}
+.quote cite{display:block;margin-top:var(--s3);font-style:normal;color:var(--gray)}
+.faq details{border-bottom:2px solid var(--ink);padding:var(--s3) 0}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:22px;display:flex;justify-content:space-between;gap:var(--s2)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"↓";color:var(--signal);transition:.3s}
+.faq details[open] summary:after{transform:rotate(180deg)}
+.faq p{color:var(--gray);max-width:760px;margin-top:var(--s2)}
+.end{background:var(--signal);color:#fff;text-align:center;padding:var(--s7) 0}
+.end h2{font-weight:900;font-size:clamp(44px,7vw,110px);line-height:.95;letter-spacing:-2px;margin-bottom:var(--s4)}
+.end .btn-k{font-size:19px;padding:18px 34px}
+footer{padding:var(--s4) 0;font-size:14px;color:var(--gray)}
+footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:900px){
+ nav ul{display:none}
+ .hero-grid,.quote .wrap{grid-template-columns:1fr}
+ .rule-list,.cases{grid-template-columns:1fr}
+ .rule{border-left:0;border-bottom:1px solid #333;padding-right:0}
+ .case{border-left:0;border-bottom:1px solid #CFCBC1;min-height:auto}
+ .quote .mark{font-size:110px}
+ h1{letter-spacing:-1.5px}
+ section,.rules{padding:var(--s6) 0}
+ .side p{font-size:21px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="concept">קונספט: עסק בדוי שעוצב על ידי <a href="https://levin-webdesign.com" target="_blank" rel="noopener">Levin Web Design</a> · <a href="https://wa.me/972587336636?text=%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A7%D7%95%D7%A0%D7%A1%D7%A4%D7%98%20%D7%A7%D7%A8%D7%9E%D7%A8" target="_blank" rel="noopener">רוצים אתר כזה?</a></div>
+<div class="alert"><div class="wrap"><b>זמינים עכשיו, גם בלילה ובשבת</b><a href="#contact">זומנתם לחקירה? לחצו כאן</a></div></div>
+<nav aria-label="ניווט ראשי"><div class="wrap">
+ <a class="logo" href="#top">קרמר<small>משפט פלילי</small></a>
+ <ul><li><a href="#rules">לפני החקירה</a></li><li><a href="#cases">תחומים</a></li><li><a href="#faq">שאלות</a></li></ul>
+ <a class="btn btn-k" href="#contact">שיחה דחופה</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+ <div>
+  <div class="kicker rv"><span>באר שבע והדרום</span>סניגור פלילי</div>
+  <h1 class="rv">זומנתם<br>לחקירה?<br><span class="r">אל תגידו<br>מילה.</span><span class="cursor" aria-hidden="true"></span></h1>
+ </div>
+ <div class="side rv">
+  <p>מה שתגידו בחדר החקירות ילווה אתכם כל ההליך. דברו איתנו קודם. לוקח 10 דקות, ויכול לשנות הכל.</p>
+  <div class="btns">
+   <a class="btn btn-s" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>מתקשרים עכשיו, 24/7</a>
+   <a class="btn btn-k" href="#rules">מה עושים לפני חקירה</a>
+  </div>
+ </div>
+</div></header>
+
+<section class="rules" id="rules"><div class="wrap">
+ <h2 class="rv">3 כללים <span>לפני</span> שנכנסים לחדר.</h2>
+ <div class="rule-list">
+  <div class="rule rv"><div class="n">1</div><h3>זכות השתיקה</h3><p>מותר לכם לשתוק. שתיקה עדיפה על הסבר שנאמר בלחץ ונקרא אחר כך אחרת.</p></div>
+  <div class="rule rv"><div class="n">2</div><h3>זכות ההיוועצות</h3><p>מותר לבקש לדבר עם עורך דין לפני החקירה. תבקשו, ותתעקשו.</p></div>
+  <div class="rule rv"><div class="n">3</div><h3>לא חותמים על מה שלא קראתם</h3><p>קוראים כל מילה בהודעה לפני החתימה. מה שלא נכון, מתקנים.</p></div>
+ </div>
+</div></section>
+
+<section id="cases"><div class="wrap">
+ <div class="lab rv">תחומי עיסוק</div>
+ <h2 class="big rv">מהזימון ועד פסק הדין.</h2>
+ <div class="cases">
+  <div class="case rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><h3>ליווי בחקירה</h3><p>הכנה לפני החקירה וייעוץ בזמן אמת, גם בתחנה.</p></div>
+  <div class="case rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><h3>מעצרים ושחרור</h3><p>דיוני מעצר, שחרור בתנאים וערעורים, באותו יום.</p></div>
+  <div class="case rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M5 17h14M6 13l2-6h8l2 6"/><circle cx="8" cy="17" r="2"/><circle cx="16" cy="17" r="2"/></svg><h3>תעבורה</h3><p>שלילת רישיון, נהיגה בשכרות ותאונות.</p></div>
+  <div class="case rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><h3>כתבי אישום</h3><p>ייצוג בבית המשפט, הסדרי טיעון וניהול הוכחות.</p></div>
+ </div>
+</div></section>
+
+<section class="quote"><div class="wrap rv">
+ <div class="mark" aria-hidden="true">"</div>
+ <div><blockquote>כל אדם זכאי להגנה. ההבדל הוא אם היא מתחילה לפני החקירה, או אחרי שכבר מאוחר.</blockquote><cite>הגישה של המשרד</cite></div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+ <div class="lab rv">שאלות נפוצות</div>
+ <h2 class="big rv">מה שואלים אותנו בשתיים בלילה.</h2>
+ <details open><summary>קיבלתי זימון לחקירה. מה עכשיו?</summary><p>לא להגיע לבד ולא לדבר עם אף אחד על המקרה. להתקשר לעורך דין לפני מועד החקירה, כדי להבין מה החשד ואיך מתכוננים.</p></details>
+ <details><summary>אפשר לדבר איתכם גם בשבת?</summary><p>כן. יש קו חירום שפתוח 24 שעות, כולל סופי שבוע וחגים.</p></details>
+ <details><summary>כמה עולה ליווי לחקירה?</summary><p>ליווי לחקירה בודדת במחיר קבוע שנאמר מראש בטלפון. בתיקים גדולים מקבלים הצעה כתובה.</p></details>
+</div></section>
+
+<section class="end" id="contact"><div class="wrap rv">
+ <h2>10 דקות בטלפון.<br>לפני שאתם אומרים משהו.</h2>
+ <a class="btn btn-k" href="#top">מתקשרים לקו החירום (קונספט)</a>
+</div></section>
+
+<footer><div class="wrap"><span>© קרמר, עסק בדוי לצורך קונספט. המידע באתר אינו ייעוץ משפטי.</span><span>נגישות לפי התקן · עיצוב ופיתוח <a href="https://levin-webdesign.com" target="_blank" rel="noopener">Levin Web Design</a></span></div></footer>
+<script>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
+setTimeout(()=>document.querySelectorAll('.rv').forEach(e=>e.classList.add('in')),2500);
+</script>
+</body>
+</html>

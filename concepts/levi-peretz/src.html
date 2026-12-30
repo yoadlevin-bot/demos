@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>לוי־פרץ | רואי חשבון · קונספט של Levin Web Design</title>
+<meta name="description" content="קונספט לאתר משרד רואי חשבון. עסק בדוי שעוצב על ידי Levin Web Design.">
+<meta property="og:title" content="לוי־פרץ רואי חשבון (קונספט)">
+<style>
+/*FONT suez-one 400*/
+/*FONT assistant 400,600,700*/
+:root{--cream:#F6F0E4;--card:#FFFCF6;--plum:#5B1F33;--plum2:#7A2E47;--gold:#D9A441;--ink:#2A1A20;--ink2:#6B5A60;--line:rgba(91,31,51,.14);
+--s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2rem;--s5:3rem;--s6:4.5rem;--s7:7rem}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Assistant,system-ui,sans-serif;background:var(--cream);color:var(--ink);font-size:17.5px;line-height:1.65}
+a{color:inherit}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.concept{background:var(--plum);color:#F3E3E8;font-size:13.5px;text-align:center;padding:8px 12px}
+.concept a{color:var(--gold)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:80px}
+.logo{display:flex;gap:12px;align-items:center;text-decoration:none}
+.logo .mk{width:42px;height:42px;border-radius:50%;background:var(--plum);color:var(--gold);display:grid;place-items:center;font-family:'Suez One';font-size:18px}
+.logo b{font-family:'Suez One';font-weight:400;font-size:22px;display:block;line-height:1.1}
+.logo small{color:var(--ink2);font-size:13px}
+nav ul{display:flex;gap:var(--s4);list-style:none;padding:0;background:var(--card);border:1px solid var(--line);border-radius:100px;padding:10px 26px}
+nav ul a{text-decoration:none;font-size:15.5px;font-weight:600}
+nav ul a:hover{color:var(--plum2)}
+.btn{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;padding:14px 26px;border-radius:100px;font-weight:700;text-decoration:none;transition:.25s;font-size:16.5px}
+.btn svg{width:19px;height:19px}
+.btn-p{background:var(--plum);color:#fff}
+.btn-p:hover{background:var(--plum2);transform:translateY(-1px)}
+.btn-o{border:1.5px solid var(--plum);color:var(--plum)}
+.btn-o:hover{background:var(--plum);color:#fff}
+.hero{padding:var(--s5) 0 var(--s7)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--s6);align-items:center}
+.eb{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;border-radius:6px;padding:3px 12px;font-size:14.5px;transform:rotate(-2deg)}
+h1{font-family:'Suez One';font-weight:400;font-size:clamp(42px,5.8vw,84px);line-height:1.04;margin:var(--s3) 0;color:var(--plum)}
+.lead{font-size:20px;color:var(--ink2);max-width:540px}
+.cta{display:flex;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s4)}
+.report{position:relative;height:520px}
+.paper{position:absolute;background:var(--card);border-radius:18px;box-shadow:0 30px 70px -40px rgba(91,31,51,.45);border:1px solid var(--line)}
+.p1{inset:40px 60px 30px 0;transform:rotate(-5deg);background:#EFE3CF}
+.p2{inset:10px 20px 50px 30px;padding:var(--s4)}
+.p2 h4{font-family:'Suez One';font-weight:400;color:var(--plum);font-size:20px}
+.p2 .sub{color:var(--ink2);font-size:14px;margin-bottom:var(--s3)}
+.bars{display:flex;align-items:flex-end;gap:14px;height:220px;border-bottom:2px solid var(--line);padding:0 6px}
+.bar{flex:1;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--plum2),var(--plum));transform-origin:bottom;transform:scaleY(.05);transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.bar.g{background:linear-gradient(180deg,#E8BD62,var(--gold))}
+.in .bar{transform:scaleY(1)}
+.yrs{display:flex;gap:14px;padding:6px 6px 0;color:var(--ink2);font-size:13px}
+.yrs span{flex:1;text-align:center}
+.stamp{position:absolute;left:-10px;bottom:-10px;width:150px;height:150px;border-radius:50%;border:3px dashed var(--plum);color:var(--plum);display:grid;place-items:center;text-align:center;font-family:'Suez One';font-size:17px;line-height:1.25;transform:rotate(-14deg);background:rgba(246,240,228,.85)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3);margin-top:calc(var(--s5) * -1)}
+.trust>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:var(--s3) var(--s4);display:flex;gap:var(--s2);align-items:center}
+.trust svg{width:44px;height:44px;flex:none;stroke:var(--plum)}
+.trust b{display:block;font-family:'Suez One';font-weight:400;font-size:19px;color:var(--plum)}
+.trust span{color:var(--ink2);font-size:15px}
+section{padding:var(--s7) 0}
+.lab{color:var(--plum2);font-weight:700;font-size:15px}
+h2{font-family:'Suez One';font-weight:400;font-size:clamp(32px,4vw,52px);color:var(--plum);line-height:1.12;margin:var(--s1) 0 var(--s5)}
+.who{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s3)}
+.who article{background:var(--card);border-radius:22px;padding:var(--s4);border:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:var(--s3);transition:.3s}
+.who article:hover{box-shadow:0 30px 60px -40px rgba(91,31,51,.45);transform:translateY(-3px)}
+.who .ic{width:56px;height:56px;border-radius:16px;background:var(--cream);display:grid;place-items:center;font-size:26px}
+.who h3{font-family:'Suez One';font-weight:400;font-size:24px;color:var(--plum)}
+.who p{color:var(--ink2)}
+.refund{background:var(--plum);color:#F6E9EC;border-radius:30px;padding:var(--s6);display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);align-items:center}
+.refund h2{color:#fff;margin-bottom:var(--s3)}
+.refund h2 span{color:var(--gold)}
+.refund ul{list-style:none;padding:0;display:grid;gap:12px}
+.refund li{display:flex;gap:12px}
+.refund li:before{content:"✓";color:var(--gold);font-weight:700}
+.quiz{background:var(--card);color:var(--ink);border-radius:20px;padding:var(--s4)}
+.quiz h3{font-family:'Suez One';font-weight:400;color:var(--plum);font-size:22px;margin-bottom:var(--s2)}
+.q{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);padding:12px 0;border-bottom:1px solid var(--line)}
+.q span{font-size:16px}
+.tog{display:flex;gap:6px}
+.tog button{font:inherit;font-size:14px;border:1.5px solid var(--line);background:#fff;border-radius:100px;padding:6px 14px;cursor:pointer}
+.tog button[aria-pressed=true]{background:var(--plum);color:#fff;border-color:var(--plum)}
+#res{margin-top:var(--s3);font-weight:700;color:var(--plum2);min-height:28px}
+footer{padding:var(--s5) 0 var(--s4);font-size:14px;color:var(--ink2)}
+footer .wrap{display:flex;justify-content:space-between;gap:var(--s2);flex-wrap:wrap}
+:focus-visible{outline:2px solid var(--plum2);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:900px){
+ nav ul{display:none}
+ .hero .wrap,.refund,.who{grid-template-columns:1fr}
+ .report{height:420px}
+ .trust{grid-template-columns:1fr;margin-top:0}
+ .refund{padding:var(--s4) var(--s3)}
+ section{padding:var(--s6) 0}
+ .stamp{width:118px;height:118px;font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.bar{transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">קונספט: עסק בדוי שעוצב על ידי <a href="https://levin-webdesign.com" target="_blank" rel="noopener">Levin Web Design</a> · <a href="https://wa.me/972587336636?text=%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A7%D7%95%D7%A0%D7%A1%D7%A4%D7%98%20%D7%9C%D7%95%D7%99%20%D7%A4%D7%A8%D7%A5" target="_blank" rel="noopener">רוצים אתר כזה?</a></div>
+<nav aria-label="ניווט ראשי"><div class="wrap">
+ <a class="logo" href="#top"><span class="mk" aria-hidden="true">ל״פ</span><span><b>לוי־פרץ</b><small>רואי חשבון ויועצי מס</small></span></a>
+ <ul><li><a href="#who">למי זה מתאים</a></li><li><a href="#refund">החזר מס</a></li><li><a href="#contact">צור קשר</a></li></ul>
+ <a class="btn btn-p" href="#refund">בדיקת החזר מס</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="eb rv">פתח תקווה · עצמאים ושכירים</span>
+  <h1 class="rv">אתם עובדים קשה. אנחנו דואגים שלא תשלמו שקל מס מיותר.</h1>
+  <p class="lead rv">דוחות שנתיים, הנהלת חשבונות ובדיקת החזרי מס. מחיר חודשי קבוע ורואה חשבון שעונה לטלפון.</p>
+  <div class="cta rv"><a class="btn btn-p" href="#refund"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>בודקים אם מגיע לי החזר</a><a class="btn btn-o" href="#who">למי זה מתאים</a></div>
+ </div>
+ <div class="report rv" aria-label="המחשה: דוח שנתי עם גרף">
+  <div class="paper p1"></div>
+  <div class="paper p2"><h4>הדוח השנתי שלכם</h4><div class="sub">המחשה בלבד</div>
+   <div class="bars"><div class="bar" style="height:38%"></div><div class="bar" style="height:52%;transition-delay:.15s"></div><div class="bar" style="height:47%;transition-delay:.3s"></div><div class="bar" style="height:68%;transition-delay:.45s"></div><div class="bar g" style="height:92%;transition-delay:.6s"></div></div>
+   <div class="yrs"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+  </div>
+  <div class="stamp" aria-hidden="true">נבדק<br>ומוגש<br>בזמן</div>
+ </div>
+</div></header>
+
+<div class="wrap trust">
+ <div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><b>מחיר חודשי קבוע</b><span>בלי חשבוניות הפתעה בסוף השנה</span></div></div>
+ <div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><div><b>מעלים קבלות בוואטסאפ</b><span>מצלמים, שולחים, וזהו</span></div></div>
+ <div class="rv"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><div><b>רו"ח אישי</b><span>אותו אדם מכיר את התיק שלכם</span></div></div>
+</div>
+
+<section id="who"><div class="wrap">
+ <div class="lab rv">למי זה מתאים</div>
+ <h2 class="rv">מהעוסק הפטור הראשון<br>ועד חברה בע"מ.</h2>
+ <div class="who">
+  <article class="rv"><div class="ic" aria-hidden="true">🌱</div><div><h3>פותחים עסק</h3><p>פתיחת תיק במע"מ ובמס הכנסה, בחירה בין פטור למורשה, והסבר פשוט מה צריך לשמור.</p></div></article>
+  <article class="rv"><div class="ic" aria-hidden="true">💼</div><div><h3>עצמאים ופרילנסרים</h3><p>הנהלת חשבונות שוטפת, דוחות דו־חודשיים ותכנון מקדמות כדי שלא יהיו הפתעות.</p></div></article>
+  <article class="rv"><div class="ic" aria-hidden="true">🏢</div><div><h3>חברות קטנות</h3><p>דוחות כספיים, משכורות ותכנון מס בין החברה לבעלים.</p></div></article>
+  <article class="rv"><div class="ic" aria-hidden="true">🧾</div><div><h3>שכירים</h3><p>בדיקת החזר מס לשש השנים האחרונות. משלמים רק אם יש החזר.</p></div></article>
+ </div>
+</div></section>
+
+<section id="refund" style="padding-top:0"><div class="wrap">
+ <div class="refund rv">
+  <div><div class="lab" style="color:var(--gold)">החזר מס</div><h2>יכול להיות שמגיע לכם <span>כסף בחזרה.</span></h2>
+   <ul><li>בודקים 6 שנים אחורה</li><li>משלמים רק אם יש החזר</li><li>מגישים בשבילכם מול מס הכנסה</li></ul></div>
+  <div class="quiz" id="contact"><h3>בדיקה מהירה, 3 שאלות</h3>
+   <div class="q"><span>החלפתם עבודה בשנים האחרונות?</span><div class="tog"><button aria-pressed="false">כן</button><button aria-pressed="false">לא</button></div></div>
+   <div class="q"><span>הייתה לכם תקופה בלי עבודה?</span><div class="tog"><button aria-pressed="false">כן</button><button aria-pressed="false">לא</button></div></div>
+   <div class="q"><span>הפקדתם לביטוח חיים או לפנסיה פרטית?</span><div class="tog"><button aria-pressed="false">כן</button><button aria-pressed="false">לא</button></div></div>
+   <div id="res" aria-live="polite"></div>
+  </div>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><span>© לוי־פרץ, עסק בדוי לצורך קונספט.</span><span>נגישות לפי התקן · עיצוב ופיתוח <a href="https://levin-webdesign.com" target="_blank" rel="noopener">Levin Web Design</a></span></div></footer>
+<script>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
+setTimeout(()=>document.querySelectorAll('.rv').forEach(e=>e.classList.add('in')),2500);
+const res=document.getElementById('res');
+document.querySelectorAll('.tog').forEach(t=>t.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+ t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');
+ const yes=[...document.querySelectorAll('.tog')].map(g=>g.querySelector('[aria-pressed=true]')?.textContent);
+ if(yes.every(Boolean))res.textContent=yes.includes('כן')?'נראה שכדאי לבדוק. שלחו לנו את טופסי 106 (קונספט).':'כנראה שאין החזר, אבל בדיקה קצרה לא תזיק.';
+})));
+</script>
+</body>
+</html>
