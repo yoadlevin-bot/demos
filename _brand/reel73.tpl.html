@@ -1,0 +1,155 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL73 (31.12) COSMETICIANS, format 9 satisfying scroll, LAST DAY. NEW composition: LIGHT paper stage with a fine blue grid, ONE phone in real 3D
+   (rotateY/rotateX with a matching floor shadow) and GIANT OUTLINED WORDS behind it that change at each scroll stop (טיפולים / מחירון / תור);
+   the phone straightens for the WhatsApp tap. 124 bpm ELECTRO SWING. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#F4F6FA}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(55% 30% at 50% 62%,rgba(63,149,246,.18),transparent 70%),linear-gradient(180deg,#FAFBFD,#EAF0F9);color:#0B1324}
+.stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(37,99,235,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(37,99,235,.07) 1.5px,transparent 1.5px);background-size:60px 60px}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#0B1324}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#4A5873;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+.chip{position:absolute;top:330px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:#0B1324;color:#fff;font:800 34px/1 Heebo;padding:16px 28px;border-radius:99px;box-shadow:0 14px 30px -12px rgba(11,19,36,.6)}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:420px;z-index:9;height:300px}
+.H{position:absolute;top:0;right:0;font:900 86px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap;color:#0B1324}
+.H .lt{font-weight:800;font-size:50px;display:block;margin-bottom:8px;color:#3C4A63}
+.H em{font-style:normal;color:#2563EB}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:690px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:14px;background:#0B1324;color:#fff;border-radius:99px;padding:13px 26px;font:600 32px/1 Heebo;box-shadow:0 18px 40px -16px rgba(11,19,36,.5)}
+.cp svg{width:42px;height:42px;color:#25D366}.cp b{font-weight:900;color:#8FC1FF}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff}
+.big{position:absolute;left:-40px;right:-40px;top:1080px;text-align:center;font:900 300px/1 Heebo;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:3px rgba(37,99,235,.35);z-index:1;white-space:nowrap;opacity:0}
+.tagx{position:absolute;left:46px;z-index:8;display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.92);border:1.5px solid rgba(37,99,235,.3);border-radius:20px;padding:16px 22px;font:800 34px/1 Heebo;color:#0B1324;box-shadow:0 20px 40px -18px rgba(11,40,100,.45);opacity:0;white-space:nowrap}
+.tagx b{width:46px;height:46px;border-radius:50%;background:#2563EB;color:#fff;display:grid;place-items:center;font:900 26px/1 Heebo}
+#w1{top:1060px}#w2{top:1160px}#w3{top:1260px}
+.shadow{position:absolute;left:50%;top:1730px;width:560px;height:70px;margin-left:-280px;border-radius:50%;background:radial-gradient(closest-side,rgba(11,30,70,.45),transparent);z-index:2}
+.persp{position:absolute;left:0;right:0;top:790px;height:1000px;perspective:1500px;z-index:5}
+.ph{position:absolute;left:50%;margin-left:-230px;width:460px;height:930px;transform-origin:50% 50%}
+.phone{position:absolute;inset:0;border-radius:64px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:14px;box-shadow:0 0 0 2px #4a5576 inset}
+.scr{width:432px;height:902px;border-radius:50px;overflow:hidden;position:relative;background:#FBF6F2}
+.notch{position:absolute;top:18px;left:50%;margin-left:-50px;width:100px;height:29px;border-radius:16px;background:#05070d;z-index:40}
+.sb{position:absolute;top:0;left:0;right:0;height:58px;z-index:39;display:flex;align-items:center;justify-content:space-between;padding:14px 34px 0;direction:ltr;font:700 19px/1 Heebo;color:#3B2A26;background:#FBF6F2}
+.sb .bat{width:27px;height:13px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+.glare{position:absolute;inset:0;border-radius:50px;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%);z-index:38;pointer-events:none}
+#site{position:absolute;top:58px;left:0;width:432px;font-family:Heebo;color:#3B2A26}
+.n-nav{padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
+.n-br b{font:400 34px/1 'David Libre',Heebo;display:block;letter-spacing:.02em}.n-br b{font-family:Heebo;font-weight:300;letter-spacing:.12em}
+.n-br small{font:600 12px/1 Heebo;color:#C9897A;display:block;margin-top:5px;letter-spacing:.04em}
+.bg{width:24px;height:15px;border-top:2.5px solid #3B2A26;border-bottom:2.5px solid #3B2A26;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #3B2A26}
+.n-hero{position:relative;margin:6px 16px 0;height:400px;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,#F3DED6,#E9C9BD)}
+.n-hero svg{position:absolute;left:0;bottom:0;width:400px;height:400px}
+.n-hero h5{position:absolute;right:22px;top:30px;margin:0;font:900 40px/1.05 Heebo;color:#3B2A26}.n-hero h5 em{font-style:normal;font-weight:300;display:block}
+.n-hero p{position:absolute;right:22px;top:150px;margin:0;font:500 17px/1.45 Heebo;color:#5C4741;width:190px}
+.n-sec{padding:26px 18px 0}.n-sec h6{margin:0 4px 14px;font:900 26px/1 Heebo}
+.n-tr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.n-tr div{background:#fff;border-radius:18px;padding:16px;font:800 18px/1.2 Heebo;box-shadow:0 8px 20px -14px rgba(59,42,38,.4)}
+.n-tr div i{display:block;width:46px;height:46px;border-radius:50%;background:#F3DED6;margin-bottom:10px;display:grid;place-items:center}.n-tr div i svg{width:28px;height:28px}
+.n-tr div small{display:block;font:500 14px/1.3 Heebo;color:#7A645D;margin-top:4px}
+.n-pr{background:#fff;border-radius:20px;padding:6px 18px;box-shadow:0 8px 20px -14px rgba(59,42,38,.4)}
+.n-pr div{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px dashed #E8DCD6;font:700 18px/1 Heebo}.n-pr div:last-child{border:0}.n-pr div span:last-child{color:#B06F5F;font-weight:900}
+.n-hr{margin-top:12px;background:#3B2A26;color:#FBF6F2;border-radius:20px;padding:18px;font:700 17px/1.6 Heebo}.n-hr b{color:#F3DED6;font-size:20px}
+#mwa{position:absolute;left:16px;right:16px;bottom:22px;z-index:18;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#06301A;font:800 21px/1 Heebo;padding:19px;border-radius:16px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9)}#mwa svg{width:26px;height:26px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;background:rgba(255,255,255,.55);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.45);opacity:0}
+#bub{position:absolute;right:70px;width:420px;top:1240px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 29px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(11,19,36,.45);opacity:0;z-index:28}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#53BDEB}
+/* end */
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 32% at 50% 50%,rgba(63,149,246,.26),transparent 70%),#060B17}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 130px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 50px rgba(63,149,246,.6)}
+#e0{position:absolute;top:610px;right:90px;font:600 48px/1.2 Heebo;color:#C9D6EE}
+#e1{position:absolute;top:700px;right:90px;left:90px;padding:40px;border-radius:34px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 108px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:940px;right:90px;left:90px;font:500 50px/1.36 Heebo;color:#C9D6EE}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7D8BA6}
+#e4{position:absolute;top:1220px;right:90px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6)}
+#e5{position:absolute;top:1330px;right:90px;left:90px;font:600 38px/1.5 Heebo;color:#9CC3FF}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+</style></head><body>
+<div class="stage">
+<div class="tagx" id="w1"><b>1</b>הטיפולים</div><div class="tagx" id="w2"><b>2</b>מחירון ושעות</div><div class="tagx" id="w3"><b>3</b>תור בוואטסאפ</div>
+<div class="shadow" id="shd"></div>
+<div class="persp"><div class="ph" id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>20:31</span><span class="bat"></span></div>
+ <div id="site">
+  <div class="n-nav"><div class="n-br"><b>נוגה</b><small>קוסמטיקה מתקדמת · רעננה</small></div><span class="bg"></span></div>
+  <div class="n-hero"><svg viewBox="0 0 400 400"><circle cx="110" cy="250" r="150" fill="#fff" opacity=".35"/><g fill="none" stroke="#B06F5F" stroke-width="4" stroke-linecap="round"><path d="M70 330 C60 250 80 190 130 170 C185 150 215 200 205 250 C198 290 170 320 160 360"/><path d="M130 170 C120 120 150 90 185 95 C220 100 230 140 215 170"/><path d="M168 240 q10 6 20 0"/><path d="M150 215 q8-5 16 0"/></g><g fill="#C9897A"><circle cx="270" cy="300" r="6"/><circle cx="300" cy="270" r="4"/><circle cx="290" cy="330" r="3"/></g></svg>
+   <h5>עור שמרגיש<em>טוב.</em></h5><p>טיפולי פנים, ניקוי עמוק וטיפולים מתקדמים. תור בוואטסאפ.</p></div>
+  <div class="n-sec"><h6>הטיפולים</h6><div class="n-tr">
+   <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#B06F5F" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M9 10h.01M15 10h.01M9 15q3 2 6 0"/></svg></i>טיפול פנים<small>ניקוי עמוק והזנה</small></div>
+   <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#B06F5F" stroke-width="2" stroke-linecap="round"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg></i>פילינג<small>לעור אחיד וחלק</small></div>
+   <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#B06F5F" stroke-width="2" stroke-linecap="round"><path d="M4 12c4-6 12-6 16 0-4 6-12 6-16 0z"/><circle cx="12" cy="12" r="2.5"/></svg></i>עיצוב גבות<small>שעווה וחוט</small></div>
+   <div><i><svg viewBox="0 0 24 24" fill="none" stroke="#B06F5F" stroke-width="2" stroke-linecap="round"><path d="M12 21c-5-3-8-7-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3 8-8 11z"/></svg></i>טיפול לעור רגיש<small>מותאם אישית</small></div>
+  </div></div>
+  <div class="n-sec"><h6>מחירון</h6><div class="n-pr"><div><span>טיפול פנים קלאסי</span><span>320 ₪</span></div><div><span>ניקוי עמוק</span><span>280 ₪</span></div><div><span>עיצוב גבות</span><span>90 ₪</span></div></div>
+   <div class="n-hr"><b>שעות פתיחה</b><br>א׳–ה׳ 09:00–20:00 · ו׳ 09:00–13:00</div></div>
+  <div style="height:120px"></div>
+ </div>
+ <div class="glare" id="gl"></div>
+ <div id="mwa">{{WA}}<span>תור בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+</div></div></div></div>
+<div id="bub">היי, ראיתי את האתר. יש תור לטיפול פנים ביום חמישי?<small>20:32 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_L}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="chip">אתר מלא ב־1,000 ₪ · עד חצות 31.12</div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">קוסמטיקאיות:</span></span><span class="ln"><span>האתר עונה</span></span><span class="ln"><span><em>לפני ששואלים.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">״מה הטיפולים?״</span></span><span class="ln"><span>הכל כתוב,</span></span><span class="ln"><span><em>בלי לשאול.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">״מה שעות הפתיחה?״</span></span><span class="ln"><span>מחירון ושעות</span></span><span class="ln"><span><em>במקום אחד.</em></span></span></div>
+ <div class="H" id="h4"><span class="ln"><span class="lt">״יש תור בחמישי?״</span></span><span class="ln"><span>כפתור וואטסאפ</span></span><span class="ln"><span><em>בכל מסך.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>שלחו <b>״זוהר״</b> ל־<span class="tel">058-7336636</span></span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">מבצע סוף שנה · נגמר בחצות</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״זוהר״</em></span></span></div>
+ <div id="e0">+ שם העסק בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא: <b>1,000 ₪</b> במקום <s>2,900 ₪</s>,<br>רק למי שסוגר היום.<br>מקדמה 300 ₪, השאר כשהאתר באוויר.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>בלי התחייבות</span></div>
+ <div id="e5">עיצוב אישי · מותאם לנייד · נגישות לפי התקן<br>5 סבבי תיקונים · בלי מנוי חודשי</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/124, g=b=>b*B; const END=g(19); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.07,tin+i*0.07+0.3));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.22));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// scroll stops land on beats 4, 8, 12; tap 15; bubble 15.5; END 19
+const S=[[0,0],[g(3),-400],[g(7),-640],[g(11),-480]], TAP=g(15), BUB=g(15.5);
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(3.6),true,t); lines('h2',g(4),g(7.6),false,t); lines('h3',g(8),g(11.6),false,t); lines('h4',g(12),END-.3,false,t);
+ // scroll: slow drift from frame 0, then fast moves that settle exactly on beats 4/8/12
+ let y=-60*p(t,0,g(3));
+ for(let i=1;i<S.length;i++){const [t0,yy]=S[i];const prev=i==1?-60:S[i-1][1];if(t>=t0)y=prev+(yy-prev)*eio(p(t,t0,t0+g(1)));}
+ $('site').style.transform=`translateY(${y}px)`;
+ // giant outlined words
+ [['w1',g(4)],['w2',g(8)],['w3',g(12)]].forEach(([id,a])=>{const k=eb(p(t,a-.05,a+.3));$(id).style.opacity=cl(k*1.5)*(1-p(t,g(14.6),g(15)));$(id).style.transform=`translateX(${(1-k)*-80}px) scale(${.9+.1*k})`});
+ // phone 3D: tilted, small sway, bounces on each stop, straightens for the tap
+ const sw=Math.sin(t*1.6); const st=eio(p(t,g(13),g(14.2)));
+ let bump=0;[g(4),g(8),g(12)].forEach(k=>{bump+=Math.sin(p(t,k,k+.25)*Math.PI)});
+ $('ph').style.transform=`rotateY(${(-18+3*sw)*(1-st)}deg) rotateX(${7*(1-st)}deg) translateY(${-bump*10}px) scale(${1.04+.05*st})`;
+ $('shd').style.transform=`translateX(${(1-st)*40}px) scaleX(${1+.1*(1-st)})`;
+ $('gl').style.transform=`translateX(${-300+((t*180)%900)}px)`;
+ // tap + bubble
+ const tp=p(t,TAP-0.2,TAP+0.2); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.4); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('mwa').style.transform=`scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const b1=eb(p(t,BUB,BUB+.3)); $('bub').style.opacity=cl(b1*1.5); $('bub').style.transform=`translateY(${(1-b1)*30}px) scale(${.92+.08*b1})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
