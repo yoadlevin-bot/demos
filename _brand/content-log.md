@@ -118,3 +118,4 @@ Do not repeat a topic, profession or concept site from the previous 2 weeks.
 | 2027-01-01 | REEL 15:00 published id 1372907525912897_122119928451524445 (video 1033492979828861) | | | |
 | 2027-01-01 | PUBLISHED BEEP 14 (interview) 18:52 via Windsor | post 1372907525912897_122119957761524445 (video 1861081248510223); Instagram 18:54 via Chrome; TikTok 18:56 via Chrome (was "in review" right after publishing) | | |
 | 2027-01-01 | STORY photo 19:00 published id post 2704439323368274, photo 122119958865524445 | | | |
+| 2027-01-01 | REEL2 20:30 published id 1372907525912897_122119967109524445 (video 29528394580175271) + verification: get_data shows post 12:30 (10:30:02Z) and reel 15:00 (13:01:12Z); reel2 confirmed by the publish call (Windsor cache older than it). All 3 items + 2 stories up. | | | |
