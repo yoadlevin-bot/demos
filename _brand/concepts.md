@@ -95,3 +95,6 @@ Before each item: pick one not used in the last 5 items / 7 days. Same-day items
 | מאזן | accountants & tax advisors (annual reports, tax refunds, opening a file) | נתניה | navy #0F2A3F + mint #5ED3A5 + off-white #F4F7F6, bar-chart hero, 3 service rows with tags | post-yearend2 | POST 31.12 |
 | יציבה | physiotherapy clinic (back & neck, sports injuries, post-surgery rehab; WA booking, hours) | פתח תקווה | white + indigo #1E2A78 + aqua #7FE3DA, line-art spine hero | reel72, story-3112 | REEL + STORY 31.12 |
 | נוגה | advanced cosmetics clinic (facials, peeling, brows, sensitive skin; price list, hours) | רעננה | cream #FBF6F2 + cocoa #3B2A26 + rose #C9897A/#B06F5F, light Heebo 300 wordmark, face line-art hero, 2x2 treatment tiles, price list | reel73 | REEL2 31.12 |
+| יסוד | mortgage advisor (first mortgage, refinancing, signing) | רחובות | deep teal #0E3B43 + sand #E8C99B + cream #F7F3EC, house + key line hero | post-mort2 | POST 01.01.2027 |
+| שקד | family & newborn photographer | כפר סבא | OLD: cramped 2014 grey template, 48px thumbs, form only; NEW: cream #F6F1EA + ink #2A2622 + sand #9A7B5B, full-bleed assets/gen hero + big gallery | reel74 | REEL 01.01.2027 |
+| קרמר (portfolio concept) | criminal defence | באר שבע והדרום | concepts/kremer real page: black/cream/orange, huge type | reel75, story-0101 | REEL2 + STORY 01.01.2027 |
