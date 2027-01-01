@@ -1,0 +1,212 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL74 (01.01.2027) PHOTOGRAPHERS, format 8 'the mistake that costs clients'. NEW composition: SPLIT SCREEN of two phones
+   (RIGHT = לפני, an old 2012 gallery site; LEFT = אחרי, closed behind a camera APERTURE). Camera FOCUS BRACKETS snap onto 3 mistakes on the beat,
+   the aperture IRIS opens on the drop, the old phone slides away and the new one glides to centre, gallery scroll, WA tap.
+   Dark navy with soft blue BOKEH discs. 104 bpm flamenco → rumba-pop. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#060B17}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 30% at 50% 66%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+.bok{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(63,149,246,.55),rgba(63,149,246,.18) 60%,transparent);filter:blur(6px);z-index:0}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:rgba(255,255,255,.82);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.chip{position:absolute;top:330px;right:90px;z-index:9;display:inline-flex;align-items:center;gap:12px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.7);color:#E6F0FF;font:800 34px/1 Heebo;padding:15px 28px;border-radius:99px}
+.chip:before{content:"";width:12px;height:12px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.hl{position:absolute;right:90px;left:60px;top:405px;z-index:9;height:290px}
+.H{position:absolute;top:0;right:0;font:900 80px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:50px;display:block;margin-bottom:8px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.55)}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;top:318px;right:90px;z-index:12;display:inline-flex;align-items:center;gap:14px;background:#0B1324;border:1.5px solid rgba(63,149,246,.55);color:#fff;border-radius:99px;padding:13px 26px;font:600 32px/1 Heebo;box-shadow:0 18px 40px -16px rgba(0,0,0,.7)}
+.cp svg{width:40px;height:40px;color:#25D366}.cp b{font-weight:900;color:#8FC1FF}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff}
+/* phones */
+.ph{position:absolute;top:765px;width:430px;height:870px;transform-origin:50% 0;z-index:5}
+#pOld{right:70px}#pNew{left:70px}
+.lab{position:absolute;top:-58px;right:0;font:800 30px/1 Heebo;color:#C9D6EE;display:flex;align-items:center;gap:10px}
+.lab i{width:12px;height:12px;border-radius:50%;background:#8492AD}#pNew .lab i{background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+.phone{position:absolute;inset:0;border-radius:62px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:14px;box-shadow:0 0 0 2px #4a5576 inset,0 50px 80px -30px rgba(0,0,0,.8)}
+.scr{width:402px;height:842px;border-radius:48px;overflow:hidden;position:relative}
+.notch{position:absolute;top:17px;left:50%;margin-left:-48px;width:96px;height:28px;border-radius:15px;background:#05070d;z-index:40}
+.sb{position:absolute;top:0;left:0;right:0;height:56px;z-index:39;display:flex;align-items:center;justify-content:space-between;padding:13px 32px 0;direction:ltr;font:700 18px/1 Heebo}
+.sb .bat{width:26px;height:12px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+/* OLD 2012 site */
+#pOld .scr{background:#E4E4E4}#pOld .sb{background:#E4E4E4;color:#333}
+.o{position:absolute;top:56px;left:0;right:0;font-family:'Times New Roman',Times,serif;color:#333;direction:rtl}
+.o-hd{background:linear-gradient(#9a9a9a,#6f6f6f);color:#fff;text-align:center;padding:14px 0 10px;font:italic 700 26px/1 'Times New Roman',serif;direction:ltr}
+.o-nav{background:#555;text-align:center;font:12px/1 Arial;padding:6px 0;direction:ltr}.o-nav a{color:#9cf;text-decoration:underline;margin:0 6px}
+.o-w{text-align:center;font:700 16px/1.2 'Times New Roman',serif;color:#444;margin:14px 0 6px}
+.o-p{font:10.5px/1.35 Arial;color:#666;padding:0 18px;text-align:justify}
+.o-g{display:grid;grid-template-columns:repeat(6,48px);gap:8px;justify-content:center;margin:16px 0}
+.o-g i{width:48px;height:48px;border:3px solid #fff;box-shadow:0 0 0 1px #999;background-size:cover;background-position:center}
+.o-f{margin:6px 22px;border:1px solid #999;background:#f4f4f4;padding:10px 12px;font:12px/1 Arial}
+.o-f b{display:block;font:700 14px/1 Arial;margin-bottom:8px;color:#333}
+.o-f span{display:block;margin:5px 0 2px;color:#555}.o-f u{display:block;height:15px;border:1px solid #aaa;background:#fff;text-decoration:none}
+.o-f em{display:inline-block;margin-top:8px;font:12px/1 Arial;font-style:normal;background:linear-gradient(#eee,#ccc);border:1px solid #888;padding:4px 14px}
+.o-c{text-align:center;font:10px/1 Arial;color:#777;margin-top:10px;direction:ltr}
+/* NEW 'שקד' site */
+#pNew .scr{background:#F6F1EA}#pNew .sb{background:#F6F1EA;color:#2A2622}
+#nsite{position:absolute;top:56px;left:0;width:402px;font-family:Heebo;color:#2A2622}
+.n-nav{padding:10px 20px 14px;display:flex;justify-content:space-between;align-items:center}
+.n-br b{font:300 32px/1 Heebo;letter-spacing:.14em;display:block}.n-br small{font:600 12px/1 Heebo;color:#9A7B5B;display:block;margin-top:6px}
+.bg{width:24px;height:15px;border-top:2.5px solid #2A2622;border-bottom:2.5px solid #2A2622;position:relative}.bg:after{content:"";position:absolute;top:4px;left:0;right:0;border-top:2.5px solid #2A2622}
+.n-hero{position:relative;margin:0 12px;height:440px;border-radius:26px;overflow:hidden;background:url(assets/gen/ph-hero.jpg) 50% 50%/cover}
+.n-hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(20,16,12,.75))}
+.n-hero h5{position:absolute;right:22px;bottom:64px;margin:0;font:900 40px/1.05 Heebo;color:#fff;z-index:2}.n-hero h5 em{font-style:normal;font-weight:300;display:block}
+.n-hero p{position:absolute;right:22px;bottom:26px;margin:0;font:600 16px/1 Heebo;color:#F0E3D2;z-index:2}
+.n-sec{padding:22px 12px 0}.n-sec h6{margin:0 8px 12px;font:900 24px/1 Heebo;display:flex;justify-content:space-between;align-items:baseline}.n-sec h6 small{font:600 14px/1 Heebo;color:#9A7B5B}
+.n-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.n-g i{display:block;border-radius:18px;background-size:cover;background-position:center;height:220px}
+.n-g i.w{grid-column:span 2;height:250px}
+.n-pk{display:grid;gap:8px}.n-pk div{background:#fff;border-radius:16px;padding:16px;display:flex;justify-content:space-between;font:800 18px/1.2 Heebo;box-shadow:0 8px 20px -14px rgba(42,38,34,.4)}.n-pk div small{font:500 14px/1.3 Heebo;color:#7A6A5A;display:block}
+#mwa{position:absolute;left:14px;right:14px;bottom:20px;z-index:18;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#06301A;font:800 21px/1 Heebo;padding:19px;border-radius:16px;box-shadow:0 10px 24px -8px rgba(37,211,102,.9)}#mwa svg{width:26px;height:26px}
+.rip{position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-15px;border-radius:50%;border:4px solid #fff;opacity:0}
+.tap{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;background:rgba(255,255,255,.55);border:5px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.45);opacity:0}
+/* aperture shutter over the new phone */
+#shut{position:absolute;inset:0;z-index:45;background:radial-gradient(circle at 50% 46%,rgba(26,34,54,.3),rgba(7,10,18,.6) 75%);backdrop-filter:blur(14px);display:grid;place-items:center}
+#shut svg{width:230px;height:230px;margin-top:-60px}
+#shut b{position:absolute;top:560px;left:0;right:0;text-align:center;font:800 28px/1.3 Heebo;color:#9CC3FF}
+/* focus brackets */
+.fb{position:absolute;z-index:20;opacity:0;pointer-events:none}
+.fb i{position:absolute;width:34px;height:34px;border-color:#3F95F6;border-style:solid;filter:drop-shadow(0 0 8px rgba(63,149,246,.9))}
+.fb i:nth-child(1){top:0;right:0;border-width:6px 6px 0 0}.fb i:nth-child(2){top:0;left:0;border-width:6px 0 0 6px}
+.fb i:nth-child(3){bottom:0;right:0;border-width:0 6px 6px 0}.fb i:nth-child(4){bottom:0;left:0;border-width:0 0 6px 6px}
+.tg{position:absolute;z-index:22;display:flex;align-items:center;gap:12px;background:#fff;color:#0B1324;border-radius:18px;padding:13px 20px;font:800 30px/1 Heebo;box-shadow:0 20px 40px -14px rgba(0,0,0,.7);opacity:0;white-space:nowrap}
+.tg b{width:42px;height:42px;border-radius:50%;background:#2563EB;color:#fff;display:grid;place-items:center;font:900 24px/1 Heebo}
+#bub{position:absolute;right:80px;width:440px;top:1250px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 29px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(0,0,0,.6);opacity:0;z-index:28}
+#bub small{position:absolute;left:14px;bottom:10px;font:600 17px/1 Heebo;direction:ltr;color:#53BDEB}
+/* end */
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 32% at 50% 50%,rgba(63,149,246,.26),transparent 70%),#060B17}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 130px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 50px rgba(63,149,246,.6)}
+#e0{position:absolute;top:610px;right:90px;font:600 48px/1.2 Heebo;color:#C9D6EE}
+#e1{position:absolute;top:700px;right:90px;left:90px;padding:40px;border-radius:34px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 108px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:940px;right:90px;left:90px;font:500 50px/1.36 Heebo;color:#C9D6EE}#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1160px;right:90px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6)}
+#e5{position:absolute;top:1270px;right:90px;left:90px;font:600 38px/1.5 Heebo;color:#9CC3FF}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+</style></head><body>
+<div class="stage">
+<i class="bok" style="left:-60px;top:980px;width:300px;height:300px"></i><i class="bok" style="right:-80px;top:620px;width:240px;height:240px"></i>
+<i class="bok" style="left:420px;top:1640px;width:360px;height:360px"></i><i class="bok" style="left:140px;top:560px;width:120px;height:120px"></i><i class="bok" style="right:260px;top:1700px;width:160px;height:160px"></i>
+<div class="ph" id="pOld"><div class="lab"><i></i>לפני</div><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:12</span><span class="bat"></span></div>
+ <div class="o">
+  <div class="o-hd" style="direction:rtl">שקד · צילום משפחה</div>
+  <div class="o-nav" style="direction:rtl"><a>דף הבית</a>|<a>גלריה</a>|<a>מחירים</a>|<a>צור קשר</a></div>
+  <div class="o-w">צילומי משפחה, הריון וניובורן</div>
+  <div class="o-p" id="oP">אני צלמת משפחה עם אהבה גדולה לרגעים קטנים. אני מצלמת משפחות, הריון וניובורן, בר ובת מצווה וגם אירועים קטנים. לפרטים על החבילות והמחירים יש למלא את הטופס בתחתית העמוד ואחזור אליכם בהקדם האפשרי. תודה שנכנסתם!</div>
+  <div class="o-g" id="oG"><i style="background-image:url(assets/gen/ph-hero.jpg)"></i><i style="background-image:url(assets/gen/ph-sea.jpg)"></i><i style="background-image:url(assets/gen/ph-night.jpg)"></i><i style="background-image:url(assets/gen/ph-sea.jpg);background-position:20% 30%"></i><i style="background-image:url(assets/gen/ph-hero.jpg);background-position:80% 40%"></i><i style="background-image:url(assets/gen/ph-night.jpg);background-position:30% 60%"></i>
+   <i style="background-image:url(assets/gen/ph-night.jpg);background-position:70% 20%"></i><i style="background-image:url(assets/gen/ph-hero.jpg);background-position:10% 50%"></i><i style="background-image:url(assets/gen/ph-sea.jpg);background-position:80% 80%"></i><i style="background-image:url(assets/gen/ph-hero.jpg);background-position:60% 10%"></i><i style="background-image:url(assets/gen/ph-night.jpg);background-position:10% 90%"></i><i style="background-image:url(assets/gen/ph-sea.jpg);background-position:50% 10%"></i></div>
+  <div class="o-f" id="oF"><b>צור קשר</b><span>שם:</span><u></u><span>טלפון:</span><u></u><span>אימייל:</span><u></u><span>הודעה:</span><u style="height:40px"></u><em>שלח</em></div>
+  <div class="o-c">© כל הזכויות שמורות 2014</div>
+ </div>
+ <div class="fb" id="f1"><i></i><i></i><i></i><i></i></div><div class="fb" id="f2"><i></i><i></i><i></i><i></i></div><div class="fb" id="f3"><i></i><i></i><i></i><i></i></div>
+</div></div></div>
+<div class="ph" id="pNew"><div class="lab"><i></i>אחרי</div><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:12</span><span class="bat"></span></div>
+ <div id="nsite">
+  <div class="n-nav"><div class="n-br"><b>שקד</b><small>צילומי משפחה וניובורן · כפר סבא</small></div><span class="bg"></span></div>
+  <div class="n-hero"><h5>רגעים קטנים.<em>תמונות גדולות.</em></h5><p>משפחה · הריון · ניובורן</p></div>
+  <div class="n-sec"><h6>הגלריה<small>גללו</small></h6><div class="n-g"><i class="w" style="background-image:url(assets/gen/ph-sea.jpg)"></i><i style="background-image:url(assets/gen/ph-night.jpg)"></i><i style="background-image:url(assets/gen/ph-hero.jpg);background-position:75% 50%"></i><i class="w" style="background-image:url(assets/gen/ph-night.jpg);background-position:50% 70%"></i></div></div>
+  <div class="n-sec"><h6>חבילות צילום</h6><div class="n-pk"><div><span>צילומי משפחה<small>בחוץ או בבית</small></span></div><div><span>ניובורן<small>בימים הראשונים</small></span></div></div></div>
+  <div style="height:140px"></div>
+ </div>
+ <div id="mwa">{{WA}}<span>בדיקת תאריך בוואטסאפ</span><i class="rip" id="rip"></i><i class="tap" id="tap"></i></div>
+ <div id="shut"><svg viewBox="0 0 100 100" fill="none" stroke="#3F95F6" stroke-width="2.6" stroke-linejoin="round"><circle cx="50" cy="50" r="44"/><g id="blades"><path d="M50 6 L74 44"/><path d="M88 28 L62 66"/><path d="M88 72 L44 72"/><path d="M50 94 L26 56"/><path d="M12 72 L38 34"/><path d="M12 28 L56 28"/></g><circle cx="50" cy="50" r="16" stroke="#8FC1FF" stroke-width="2"/></svg><b>ככה זה צריך<br>להיראות</b></div>
+</div></div></div>
+<div class="tg" id="t1"><b>1</b>טקסט שצריך להגדיל</div><div class="tg" id="t2"><b>2</b>תמונות בגודל בול</div><div class="tg" id="t3"><b>3</b>רק טופס, בלי וואטסאפ</div>
+<div id="bub">היי, ראיתי את הגלריה שלכם. אתם פנויים לצילומי משפחה ב־12.6?<small>21:13 ✓✓</small></div>
+<div id="prog"></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">צלמי משפחה:</span></span><span class="ln"><span>התמונות מהממות.</span></span><span class="ln"><span><em>באתר הן בגודל של בול.</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">אותם צילומים, אתר חדש:</span></span><span class="ln"><span>הגלריה</span></span><span class="ln"><span><em>במסך מלא.</em></span></span></div>
+ <div class="H" id="h3"><span class="ln"><span class="lt">״פנויים ב־12.6?״</span></span><span class="ln"><span>שואלים</span></span><span class="ln"><span><em>בוואטסאפ.</em></span></span></div>
+</div>
+<div class="cp">{{WA}}<span>סקיצה חינם: שלחו <b>״עדשה״</b> ל־<span class="tel">058-7336636</span></span></div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">סקיצה ראשונה בחינם</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״עדשה״</em></span></span></div>
+ <div id="e0">+ שם העסק בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא: <b>2,900 ₪</b>, מחיר קבוע.<br>במילואים? <b>2,600 ₪</b>.<br>רואים סקיצה לפני שמשלמים.</div>
+ <div id="e4"><span>בלי התחייבות</span><span>בלי מנוי חודשי</span></div>
+ <div id="e5">עיצוב אישי · מותאם לנייד · נגישות לפי התקן<br>5 סבבי תיקונים</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/104, g=b=>b*B; const END=g(20); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.07,tin+i*0.07+0.3));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.22));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// key beats: focus 2/4/6, cut 7.5, DROP (iris) 8, gallery stops 10/12, tap 14, bubble 14.5, END 20
+const DROP=g(8), TAP=g(14), BUB=g(14.5);
+let tgt=null;
+function place(){ // measure targets inside the old phone (in stage coords, unscaled layout)
+ const st=document.querySelector('.stage').getBoundingClientRect();
+ tgt=['oP','oG','oF'].map(id=>{const r=$(id).getBoundingClientRect();return [r.left-st.left,r.top-st.top,r.width,r.height]});}
+window.render=function(t){
+ if(!tgt){$('pOld').style.transform='none';place();}
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(7.6),true,t); lines('h2',DROP,g(13.6),false,t); lines('h3',g(14),END-.3,false,t);
+ // bokeh drift
+ document.querySelectorAll('.bok').forEach((b,i)=>{b.style.transform=`translate(${Math.sin(t*.6+i)*26}px,${Math.cos(t*.5+i*2)*22}px)`});
+ // old phone: in focus before the drop (slightly larger), then desaturates and slides out right
+ const out=eio(p(t,DROP,DROP+.55));
+ const zin=1+.04*p(t,0,DROP);
+ $('pOld').style.transform=`translateX(${out*560}px) scale(${.9*zin*(1-.08*out)})`;
+ $('pOld').style.filter=`grayscale(${.25+.75*out}) brightness(${1-.35*out})`;
+ $('pOld').style.opacity=1-p(t,DROP+.3,DROP+.6);
+ // new phone: shuttered, smaller and dimmer; after the drop glides to centre and grows
+ const mv=eio(p(t,DROP+.1,DROP+.75));
+ $('pNew').style.transform=`translateX(${mv*255}px) translateY(${-95*mv}px) scale(${.86+.14*mv})`;
+ $('pNew').style.filter=`brightness(${.7+.3*p(t,DROP-.1,DROP+.2)})`;
+ $('pNew').style.zIndex=t>DROP?7:4;
+ $('pNew').querySelector('.lab').style.opacity=1-p(t,DROP+.2,DROP+.5);
+ $('pOld').querySelector('.lab').style.opacity=1-p(t,DROP,DROP+.3);
+ // aperture: blades rotate slowly, iris hole opens on the drop
+ $('blades').style.transform=`rotate(${t*20}deg)`;$('blades').style.transformOrigin='50px 50px';
+ const ir=eo(p(t,DROP-.04,DROP+.45));
+ if(ir<=0){$('shut').style.webkitMaskImage='none';$('shut').style.opacity=1}
+ else{const R=ir*720;$('shut').style.webkitMaskImage=`radial-gradient(circle at 50% 46%, transparent ${R}px, #000 ${R+2}px)`;$('shut').style.opacity=ir>=1?0:1}
+ // focus brackets + numbered tags on beats 2/4/6 (rect coords measured at identity; follow the old phone zoom roughly)
+ const keys=[g(2),g(4),g(6)];
+ keys.forEach((k,i)=>{const f=$('f'+(i+1)), tg=$('t'+(i+1)); const [x,y,w,h]=tgt[i];
+  const oldR=$('pOld').getBoundingClientRect ? null:null;
+  const pad=16, sn=p(t,k-.02,k+.18), s=1.35-.35*eo(sn);
+  const vis=t>=k-.02 && t<DROP;
+  // convert stage coords to coords inside the old phone element (phone left/top)
+  const px=1080-70-430, py=765; // pOld box origin
+  f.style.left=(x-px-pad)+'px'; f.style.top=(y-py-pad)+'px'; f.style.width=(w+2*pad)+'px'; f.style.height=(h+2*pad)+'px';
+  f.style.opacity=vis?cl(sn*3):0; f.style.transform=`scale(${s})`;
+  // tag: stage coords, to the left edge of the old phone, stacked
+  const ta=eb(p(t,k+.05,k+.35)); tg.style.opacity=vis?cl(ta*1.4)*(1-out):0;
+  tg.style.left='90px'; tg.style.top=(765+(y+h/2-765)*.9-34)+'px';
+  tg.style.transform=`translateX(${(1-ta)*-60}px)`;
+  });
+ // new site scroll: stops land on beats 10 and 12
+ let y=0; y=-250*eio(p(t,g(9.2),g(10)))+(-300)*eio(p(t,g(11.2),g(12)));
+ $('nsite').style.transform=`translateY(${y}px)`;
+ // tap + bubble
+ const tp=p(t,TAP-0.2,TAP+0.2); $('tap').style.opacity=tp>0&&tp<1?Math.sin(tp*Math.PI):0; $('tap').style.transform=`scale(${1-.3*Math.sin(tp*Math.PI)})`;
+ const rp=p(t,TAP,TAP+0.4); $('rip').style.opacity=rp>0&&rp<1?1-rp:0; $('rip').style.transform=`scale(${1+rp*12})`;
+ $('mwa').style.transform=`scale(${1-0.05*Math.sin(p(t,TAP-.08,TAP+.15)*Math.PI)})`;
+ const b1=eb(p(t,BUB,BUB+.3)); $('bub').style.opacity=cl(b1*1.5); $('bub').style.transform=`translateY(${(1-b1)*30}px) scale(${.92+.08*b1})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1; $('bub').style.visibility=isE?'hidden':'visible';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>

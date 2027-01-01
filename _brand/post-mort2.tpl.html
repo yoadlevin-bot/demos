@@ -1,0 +1,75 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css"><style>
+/* POST 01.01.2027 MORTGAGE ADVISORS, weekly RESERVIST item (2,600 ₪). NEW 'price ladder' layout: two stacked price rows RIGHT
+   (2,900 fixed, muted / 2,600 reservists, glowing, connected by a short arrow), tall phone LEFT with the 'יסוד' concept, CTA band. */
+html,body{margin:0}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:radial-gradient(46% 30% at 20% 62%,rgba(63,149,246,.30),transparent 70%),radial-gradient(50% 28% at 100% 0%,rgba(37,99,235,.22),transparent 70%),#060B17;color:#fff}
+.slide:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.06) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.06) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 40%,#000 80%,transparent)}
+.slide>.logo{top:auto;bottom:58px;right:90px;z-index:9}
+.eb{position:absolute;top:80px;right:90px;display:inline-flex;align-items:center;gap:14px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6);color:#E6F0FF;font:700 32px/1 Heebo;padding:15px 28px;border-radius:99px}
+.eb:before{content:"";width:11px;height:11px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+.h1{position:absolute;top:160px;right:90px;left:70px;font:900 104px/1.02 Heebo;letter-spacing:-.03em}
+.h1 .lt{display:block;font-weight:800;font-size:58px;color:#9CC3FF;margin-bottom:10px;letter-spacing:-.01em}
+.h1 em{font-style:normal;color:#3F95F6;text-shadow:0 0 44px rgba(63,149,246,.55)}
+.sub{position:absolute;top:372px;right:90px;font:500 40px/1.3 Heebo;color:#C9D6EE}.sub b{color:#fff;font-weight:800}
+/* phone */
+#ph{position:absolute;left:62px;top:478px;width:390px;height:585px;z-index:7;filter:drop-shadow(0 46px 56px rgba(0,0,0,.7)) drop-shadow(0 0 60px rgba(63,149,246,.28))}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:58px 58px 0 0;height:585px;-webkit-mask-image:linear-gradient(180deg,#000 93%,transparent 100%)}
+.phone{width:390px;height:800px;border-radius:58px;background:linear-gradient(145deg,#2a3350,#0b0f1a 30%,#0b0f1a 70%,#2a3350);padding:13px;box-shadow:inset 0 0 0 2px #3a4566}
+.scr{width:364px;height:774px;border-radius:46px;overflow:hidden;position:relative;background:#F7F3EC}
+.notch{position:absolute;top:17px;left:50%;margin-left:-48px;width:96px;height:28px;border-radius:15px;background:#05070d;z-index:20}
+.sb{position:absolute;top:0;left:0;right:0;height:56px;z-index:19;display:flex;align-items:center;justify-content:space-between;padding:13px 32px 0;direction:ltr;font:700 17px/1 Heebo;color:#F7F3EC;background:#0E3B43}
+.sb .bat{width:26px;height:12px;border:2.2px solid currentColor;border-radius:5px;display:inline-block}
+.view{position:absolute;top:0;left:0;width:364px;color:#0E3B43;font-family:Heebo}
+.y-nav{padding:60px 18px 12px;display:flex;justify-content:space-between;align-items:center;background:#0E3B43;color:#F7F3EC}
+.y-br{display:flex;align-items:center;gap:10px}.y-br i{width:42px;height:42px;border-radius:12px;background:#E8C99B;display:grid;place-items:center}.y-br i svg{width:26px;height:26px}
+.y-br b{font:900 27px/1 Heebo;display:block}.y-br small{font:600 12px/1 Heebo;color:#BFD3D2;display:block;margin-top:5px}
+.bgw{width:22px;height:14px;border-top:2.5px solid #F7F3EC;border-bottom:2.5px solid #F7F3EC;position:relative}.bgw:after{content:"";position:absolute;top:3.5px;left:0;right:0;border-top:2.5px solid #F7F3EC}
+.y-hero{background:#0E3B43;color:#F7F3EC;padding:6px 20px 22px;position:relative;overflow:hidden;height:196px}
+.y-hero svg.hs{position:absolute;left:4px;bottom:6px;width:118px;height:118px}
+.y-h{font:900 27px/1.12 Heebo;width:210px;margin-top:8px;white-space:nowrap}.y-h em{font-style:normal;color:#E8C99B;display:block}
+.y-p{font:500 14px/1.45 Heebo;color:#BFD3D2;margin-top:8px;width:196px}
+.y-wa{margin:14px 14px 0;display:flex;align-items:center;justify-content:center;gap:8px;background:#25D366;color:#073B1F;font:800 16px/1 Heebo;padding:14px;border-radius:13px;box-shadow:0 10px 24px -10px rgba(37,211,102,.8)}.y-wa svg{width:21px;height:21px}
+.y-sv{padding:16px 14px 0}.y-sv .t{font:900 19px/1 Heebo;margin:0 4px 10px}
+.y-sv .r{display:flex;align-items:center;justify-content:space-between;background:#fff;border:1px solid #E6DCCB;border-radius:12px;padding:13px 14px;margin-bottom:7px;font:700 15px/1.2 Heebo}
+.y-sv .r i{font-style:normal;font:800 13px/1 Heebo;color:#8A5A1E;background:#F6EBDA;padding:6px 9px;border-radius:99px}
+/* price ladder */
+.lad{position:absolute;right:90px;top:500px;width:500px;z-index:8}
+.row{border-radius:26px;padding:26px 30px;display:flex;justify-content:space-between;align-items:center}
+.row .a{font:700 30px/1.25 Heebo;white-space:nowrap}.row .a small{display:block;font:500 25px/1.3 Heebo;color:#9FB0CC;margin-top:4px}
+.row .b{font:900 64px/1 Heebo;white-space:nowrap}
+.r1{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.18)}
+.r1 .b{color:#8492AD;text-decoration:line-through;text-decoration-thickness:5px;text-decoration-color:rgba(132,146,173,.8);font-size:54px}
+.arr{height:72px;display:flex;justify-content:center;align-items:center}.arr svg{width:46px;height:60px}
+.r2{background:linear-gradient(135deg,#123A86,#1D4FD8 60%,#2563EB);box-shadow:0 0 70px rgba(63,149,246,.45),inset 0 0 0 2px rgba(143,193,255,.6)}
+.r2 .a small{color:#DCEBFF}.r2 .b{color:#fff;text-shadow:0 0 30px rgba(143,193,255,.7);font-size:68px}
+.ex{margin-top:30px;display:flex;flex-direction:column;gap:12px}
+.ex span{display:flex;align-items:center;gap:12px;font:600 30px/1 Heebo;color:#E6F0FF}.ex span:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6;flex:none}
+.band{position:absolute;left:60px;right:60px;top:1092px;height:116px;border-radius:30px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);box-shadow:0 0 70px rgba(63,149,246,.4);z-index:8;display:flex;align-items:center;justify-content:space-between;padding:0 36px}
+.band .l1{display:flex;align-items:center;gap:14px;font:600 33px/1.2 Heebo;white-space:nowrap}.band .l1 svg{width:50px;height:50px;color:#fff;flex:none}.band .l1 b{font-weight:900}.band .l1 small{font:600 28px/1.3 Heebo;color:#DCEBFF}
+.band .tel{font:900 56px/1 Heebo;direction:ltr;white-space:nowrap;color:#fff}
+.fict{position:absolute;top:1282px;left:92px;font:600 25px/1 Heebo;color:rgba(255,255,255,.88);display:flex;gap:10px;align-items:center;z-index:4}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 12px #3F95F6}
+</style></head><body>
+<section class="slide grain on-dark">
+<div class="eb">למילואימניקים · תודה על השירות</div>
+<div class="h1"><span class="lt">יועצי משכנתאות במילואים:</span>אתר מלא ב־<em>2,600 ₪</em></div>
+<div class="sub">לקוחות כותבים בערב. <b>ההודעה מחכה לכם כשתחזרו.</b></div>
+<div id="ph"><div class="clip"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>21:40</span><span class="bat"></span></div>
+ <div class="view">
+  <div class="y-nav"><div class="y-br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#0E3B43" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></i><div><b>יסוד</b><small>ייעוץ משכנתאות · רחובות</small></div></div><span class="bgw"></span></div>
+  <div class="y-hero"><svg class="hs" viewBox="0 0 150 150"><circle cx="80" cy="80" r="62" fill="#E8C99B" opacity=".14"/><g fill="none" stroke="#E8C99B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 92l45-36 45 36"/><path d="M42 84v46h66V84"/><path d="M66 130v-24h18v24"/></g><g fill="none" stroke="#F7F3EC" stroke-width="3.5" stroke-linecap="round"><circle cx="112" cy="40" r="9"/><path d="M104 47l-16 16M93 58l5 5M88 63l4 4"/></g></svg>
+   <div class="y-h">משכנתא ראשונה?<em>עושים סדר.</em></div>
+   <div class="y-p">ליווי אישי מהבדיקה הראשונה ועד החתימה בבנק.</div></div>
+  <div class="y-wa">{{WA}}<span>לשיחת היכרות בוואטסאפ</span></div>
+  <div class="y-sv"><div class="t">במה אנחנו מלווים</div><div class="r">משכנתא ראשונה<i>זוגות צעירים</i></div><div class="r">מחזור משכנתא<i>לקוחות קיימים</i></div></div>
+ </div></div></div></div></div>
+<div class="lad">
+ <div class="row r1"><div class="a">אתר מלא לעסק<small>מחיר קבוע</small></div><div class="b">2,900 ₪</div></div>
+ <div class="arr"><svg viewBox="0 0 46 60" fill="none" stroke="#3F95F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v48M8 38l15 16 15-16"/></svg></div>
+ <div class="row r2"><div class="a">במילואים?<small>אתם ובני/בנות הזוג</small></div><div class="b">2,600 ₪</div></div>
+ <div class="ex"><span>עיצוב אישי, לא תבנית</span><span>מותאם לטלפון, עם וואטסאפ</span><span>נגישות לפי התקן</span></div>
+</div>
+<div class="band"><div class="l1">{{WA}}<div>שלחו <b>״מילואים״</b> + שם המשרד<br><small>סקיצה ראשונה בחינם, בלי התחייבות</small></div></div><div class="tel">058-7336636</div></div>
+{{LOGO_D}}
+<div class="fict">קונספט · עסק בדוי</div>
+</section></body></html>

@@ -1,0 +1,132 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL75 (01.01.2027) CRIMINAL LAWYERS, format 7 'what you get for 2,900 ₪'. NEW composition: LIGHT warm-paper stage, phone LEFT showing the REAL
+   portfolio concept 'קרמר' (concepts/kremer, full-page capture), a MACRO LENS inside the screen that zooms onto the detail of each checklist row
+   (hero, call button, practice areas), pulls back on the drop; checklist RIGHT ticks on the beat; price card lands on beat 12.
+   116 bpm MOTOWN soul-pop. Deterministic render(t). */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#F3F1EC}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(50% 28% at 30% 62%,rgba(63,149,246,.16),transparent 70%),linear-gradient(180deg,#FAF8F4,#EFEBE3);color:#0B1324}
+.stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(37,99,235,.06) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(37,99,235,.06) 1.5px,transparent 1.5px);background-size:60px 60px}
+.stage>.logo{top:236px;right:90px;bottom:auto;z-index:9}
+.stage>.logo img{height:62px}.stage>.logo .wm b{font-size:31px;color:#0B1324}.stage>.logo .wm small{font-size:14px}
+.fict{position:absolute;left:90px;top:262px;z-index:9;font:600 26px/1 Heebo;color:#4A5873;display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#2563EB}
+.cp{position:absolute;top:318px;right:90px;z-index:12;display:inline-flex;align-items:center;gap:14px;background:#0B1324;color:#fff;border-radius:99px;padding:13px 26px;font:600 32px/1 Heebo;box-shadow:0 18px 40px -16px rgba(11,19,36,.5)}
+.cp svg{width:40px;height:40px;color:#25D366}.cp b{font-weight:900;color:#8FC1FF}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff}
+.hl{position:absolute;right:90px;left:60px;top:405px;z-index:9;height:290px}
+.H{position:absolute;top:0;right:0;font:900 88px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap;color:#0B1324}
+.H .lt{font-weight:800;font-size:50px;display:block;margin-bottom:8px;color:#3C4A63}
+.H em{font-style:normal;color:#2563EB}
+.ln{display:block;overflow:hidden;padding:0 30px 14px;margin:0 -30px -8px}.ln>span{display:block}
+/* phone */
+.ph{position:absolute;left:70px;top:700px;width:460px;height:930px;z-index:5;transform-origin:50% 0}
+.phone{position:absolute;inset:0;border-radius:64px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:14px;box-shadow:0 0 0 2px #4a5576 inset,0 60px 80px -40px rgba(11,30,70,.55)}
+.scr{width:432px;height:902px;border-radius:50px;overflow:hidden;position:relative;background:#F2EFE8}
+.notch{position:absolute;top:18px;left:50%;margin-left:-50px;width:100px;height:29px;border-radius:16px;background:#05070d;z-index:40}
+.sb{position:absolute;top:0;left:0;right:0;height:58px;z-index:39;display:flex;align-items:center;justify-content:space-between;padding:14px 34px 0;direction:ltr;font:700 19px/1 Heebo;color:#fff;background:#141414}
+.sb .bat{width:27px;height:13px;border:2px solid currentColor;border-radius:4px;display:inline-block}
+#view{position:absolute;top:58px;left:0;width:432px;height:844px;overflow:hidden}
+#shot{position:absolute;left:0;top:0;width:390px;transform-origin:0 0}
+/* lens ring shown while zoomed */
+#lens{position:absolute;left:50%;top:50%;width:360px;height:360px;margin:-180px;border-radius:50%;border:5px solid rgba(63,149,246,.9);box-shadow:0 0 0 2000px rgba(11,19,36,.0),0 0 30px rgba(63,149,246,.6);z-index:30;opacity:0;pointer-events:none}
+.shadow{position:absolute;left:100px;top:1570px;width:400px;height:60px;border-radius:50%;background:radial-gradient(closest-side,rgba(11,30,70,.35),transparent);z-index:2}
+/* checklist */
+.ck{position:absolute;right:90px;width:440px;z-index:8;display:flex;align-items:center;gap:18px;font:800 37px/1.15 Heebo;color:#0B1324}
+.ck i{flex:none;width:60px;height:60px;border-radius:50%;border:3px solid rgba(37,99,235,.35);background:#fff;display:grid;place-items:center;position:relative}
+.ck i svg{width:36px;height:36px;opacity:0}
+.ck i:after{content:"";position:absolute;inset:0;border-radius:50%;background:#2563EB;transform:scale(0);z-index:-0}
+.ck i svg{position:relative;z-index:2}
+.ck span{opacity:.32}
+#c1{top:770px}#c2{top:895px}#c3{top:1020px}#c4{top:1145px}#c5{top:1270px}
+.price{position:absolute;right:90px;width:440px;top:1392px;z-index:9;border-radius:28px;background:linear-gradient(135deg,#123A86,#1D4FD8 60%,#2563EB);color:#fff;padding:22px 28px;box-shadow:0 30px 60px -24px rgba(29,79,216,.7);opacity:0}
+.price b{display:block;font:900 66px/1 Heebo}.price small{display:block;font:600 27px/1.3 Heebo;color:#DCEBFF;margin-top:8px}
+#bub{position:absolute;left:300px;width:420px;top:1250px;background:#D9FDD3;border-radius:20px 6px 20px 20px;padding:18px 20px 36px;font:600 29px/1.3 Heebo;color:#111;box-shadow:0 18px 36px -12px rgba(11,19,36,.45);opacity:0;z-index:28}
+/* end */
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 32% at 50% 50%,rgba(63,149,246,.26),transparent 70%),#060B17;color:#fff}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px;box-shadow:0 0 40px rgba(63,149,246,.5)}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 130px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 50px rgba(63,149,246,.6)}
+#e0{position:absolute;top:610px;right:90px;font:600 48px/1.2 Heebo;color:#C9D6EE}
+#e1{position:absolute;top:700px;right:90px;left:90px;padding:40px;border-radius:34px;background:linear-gradient(90deg,#1D4FD8,#2563EB 60%,#3F7DF0);display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#fff}#e1 span{font:900 108px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:940px;right:90px;left:90px;font:500 50px/1.36 Heebo;color:#C9D6EE}#e3 b{color:#fff;font-weight:900}
+#e4{position:absolute;top:1160px;right:90px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.12);border:1.5px solid rgba(63,149,246,.6)}
+#e5{position:absolute;top:1270px;right:90px;left:90px;font:600 38px/1.5 Heebo;color:#9CC3FF}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+</style></head><body>
+<div class="stage">
+<div class="shadow"></div>
+<div class="ph" id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>23:18</span><span class="bat"></span></div>
+ <div id="view"><img id="shot" src="../out/c/kremer-full.png" alt=""><div id="lens"></div></div>
+</div></div></div>
+<div class="ck" id="c1"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>עיצוב אישי, לא תבנית</span></div>
+<div class="ck" id="c2"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>כפתור חיוג בכל מסך</span></div>
+<div class="ck" id="c3"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>תחומי העיסוק שלכם, מסודרים</span></div>
+<div class="ck" id="c4"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>מותאם לטלפון ונגיש</span></div>
+<div class="ck" id="c5"><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i><span>5 סבבי תיקונים</span></div>
+<div class="price" id="pr"><b>2,900 ₪</b><small>מחיר קבוע · בלי מנוי חודשי</small></div>
+<div id="prog"></div>
+{{LOGO_L}}
+<div class="fict">קונספט · עסק בדוי</div>
+<div id="main">
+<div class="cp">{{WA}}<span>סקיצה חינם: שלחו <b>״סנגור״</b> ל־<span class="tel">058-7336636</span></span></div>
+<div class="hl">
+ <div class="H" id="h1"><span class="ln"><span class="lt">עורכי דין פליליים:</span></span><span class="ln"><span>מה מקבלים</span></span><span class="ln"><span><em>ב־2,900 ₪?</em></span></span></div>
+ <div class="H" id="h2"><span class="ln"><span class="lt">מחיר קבוע.</span></span><span class="ln"><span>רואים סקיצה</span></span><span class="ln"><span><em>לפני שמשלמים.</em></span></span></div>
+</div>
+</div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">סקיצה ראשונה בחינם</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״סנגור״</em></span></span></div>
+ <div id="e0">+ שם המשרד בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא: <b>2,900 ₪</b>, מחיר קבוע.<br>במילואים? <b>2,600 ₪</b>.<br>רואים סקיצה לפני שמשלמים.</div>
+ <div id="e4"><span>בלי התחייבות</span><span>בלי מנוי חודשי</span></div>
+ <div id="e5">נבנה עם תשומת לב<br>לכללי הפרסום של לשכת עורכי הדין</div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/116, g=b=>b*B; const END=g(17); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.07,tin+i*0.07+0.3));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.22));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// ticks on beats 2,4,6,8,10 ; DROP = pull back on 8 ; price 12 ; END 17
+const S=432/390;
+// camera keys: [beat, fx, fy, zoom] in site px; moves arrive exactly on the beat
+const K=[[0,195,430,1.08],[2,255,420,1.75],[4,195,770,1.85],[6,195,2300,1.45],[8,195,422,1.0],[10,195,1400,1.0],[12,195,1400,1.0]];
+function cam(t){let [,fx,fy,z]=K[0];
+ for(let i=1;i<K.length;i++){const [b,x,y,zz]=K[i];const a=eio(p(t,g(b-.6),g(b)));const [,px,py,pz]=K[i-1];if(t>=g(b-.6)){fx=px+(x-px)*a;fy=py+(y-py)*a;z=pz+(zz-pz)*a}}
+ return [fx,fy,z]}
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(11.6),true,t); lines('h2',g(12),END-.3,false,t);
+ let [fx,fy,z]=cam(t);
+ if(t<g(1.1)) fy+=-8*Math.sin(t*3); // tiny drift at frame 0
+ const sc=S*z; $('shot').style.transform=`translate(${216-fx*sc}px,${422-fy*sc}px) scale(${sc})`;
+ const zoomed=cl((z-1.08)/.5); $('lens').style.opacity=zoomed*0.9; $('lens').style.transform=`scale(${.9+.1*zoomed})`;
+ // phone breathes, punches on each tick, lifts on the drop
+ let bump=0;[2,4,6,8,10,12].forEach(b=>{bump+=Math.sin(p(t,g(b),g(b)+.22)*Math.PI)});
+ const up=eio(p(t,g(8)-.1,g(8)+.35));
+ $('ph').style.transform=`translateY(${-bump*8-up*10}px) rotate(${(-2.2+2.2*up)}deg) scale(${.92+.02*up})`;
+ // checklist
+ [2,4,6,8,10].forEach((b,i)=>{const el=$('c'+(i+1)),k=eb(p(t,g(b)-.04,g(b)+.26));
+  el.querySelector('i').style.borderColor=k>0?'#2563EB':'rgba(37,99,235,.35)';
+  el.querySelector('svg').style.opacity=cl(k*1.4); el.querySelector('svg').style.transform=`scale(${.4+.6*k})`;
+  el.querySelector('i').style.background=k>0?`rgba(37,99,235,${cl(k)})`:'#fff';
+  el.querySelector('span').style.opacity=.32+.68*cl(k);
+  el.style.transform=`translateX(${-14*Math.sin(p(t,g(b),g(b)+.3)*Math.PI)}px)`});
+ const pk=eb(p(t,g(12)-.04,g(12)+.32)); $('pr').style.opacity=cl(pk*1.5); $('pr').style.transform=`translateY(${(1-pk)*40}px) scale(${.9+.1*pk})`;
+ // end
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none'; $('main').style.opacity=isE?0:1;
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4','e5'].forEach((id,i)=>{const k=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
