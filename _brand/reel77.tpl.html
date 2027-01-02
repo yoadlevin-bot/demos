@@ -1,0 +1,181 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL77 (02.01.2027) DENTAL CLINICS, format 4 old→new. NEW composition: ONE phone on a LIGHT mint clinic stage that physically FLIPS
+   (real 3D rotateY 180° with a moving floor shadow + glare) from the 2013 site on its front to the new site on its back, exactly on the drop.
+   LO-FI (muffled, vinyl) → tape-stop → FUTURE BASS 100 bpm (half-time 200 feel), D major. */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#E9F5F2}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 34% at 50% 66%,#FFFFFF,transparent 72%),linear-gradient(180deg,#DDEFEA,#EEF8F5 60%,#E2F1EC)}
+.stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(37,99,235,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(37,99,235,.07) 1.5px,transparent 1.5px);background-size:64px 64px;-webkit-mask-image:radial-gradient(75% 60% at 50% 66%,#000,transparent)}
+#shadow{position:absolute;left:290px;top:1770px;width:500px;height:70px;border-radius:50%;background:radial-gradient(closest-side,rgba(11,40,60,.35),transparent);z-index:2}
+#persp{position:absolute;left:315px;top:760px;width:450px;height:920px;perspective:2200px;z-index:10;transform:scale(1.1);transform-origin:50% 0}
+#ph{position:absolute;inset:0;transform-style:preserve-3d}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back{transform:rotateY(180deg)}
+.phone{width:450px;height:920px;border-radius:64px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:14px;box-shadow:inset 0 0 0 2px #46527a,0 50px 70px -30px rgba(11,40,60,.5);box-sizing:border-box}
+.scr{width:422px;height:892px;border-radius:51px;overflow:hidden;position:relative}
+.notch{position:absolute;top:16px;left:50%;margin-left:-52px;width:104px;height:30px;border-radius:16px;background:#05070d;z-index:30}
+.sb{position:absolute;top:0;left:0;right:0;height:60px;z-index:29;display:flex;align-items:center;justify-content:space-between;padding:13px 36px 0;direction:ltr;font:700 19px/1 Heebo}
+.sb .bat{width:28px;height:13px;border:2.4px solid currentColor;border-radius:5px;display:inline-block}
+.glare{position:absolute;inset:0;border-radius:51px;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%);z-index:31;opacity:0;pointer-events:none}
+/* OLD 2013 site */
+.old{background:#fff;font-family:"Times New Roman",serif;color:#333}
+.old .sb{background:#1d7f8c;color:#fff}
+.o-hd{position:absolute;top:60px;left:0;right:0;height:120px;background:linear-gradient(180deg,#2aa6b5,#15707c);color:#fff;text-align:center;padding-top:20px;box-sizing:border-box}
+.o-hd b{display:block;font:bold 30px/1.1 "Times New Roman",serif;text-shadow:1px 1px 0 #0b3c42}.o-hd small{font:italic 15px/1 "Times New Roman",serif}
+.o-nv{position:absolute;top:180px;left:0;right:0;background:#e6e6e6;border-bottom:1px solid #bbb;font:12px/1 Arial;color:#15707c;padding:8px;text-align:center;text-decoration:underline;word-spacing:6px}
+.o-bd{position:absolute;top:214px;left:12px;right:12px;font:12.5px/1.4 "Times New Roman",serif}
+.o-bd h6{margin:6px 0;font:bold 17px/1.2 "Times New Roman",serif;color:#15707c;text-align:center}
+.o-im{width:100%;height:150px;background:repeating-linear-gradient(45deg,#ddd 0 8px,#eee 8px 16px);border:1px solid #bbb;display:grid;place-items:center;font:11px Arial;color:#777;margin:6px 0}
+.o-fm{border:1px solid #aaa;padding:6px;margin-top:8px;font:11px Arial}.o-fm i{display:block;height:14px;border:1px solid #aaa;margin:3px 0 6px;background:#fafafa}
+.o-fm span{display:inline-block;background:#ddd;border:1px solid #888;padding:2px 10px}
+.o-ft{margin-top:10px;text-align:center;font:10.5px Arial;color:#666}.o-ft b{color:#c00;font-family:monospace}
+.call{position:absolute;z-index:32;opacity:0;font:800 30px/1 Heebo;color:#fff;background:#0B1324;border-radius:99px;padding:14px 22px;white-space:nowrap;box-shadow:0 14px 30px -10px rgba(0,0,0,.5);display:flex;gap:10px;align-items:center}
+.call:before{content:"✕";color:#8FC1FF;font-weight:900}
+.ring2{position:absolute;z-index:31;border:5px solid #2563EB;border-radius:18px;opacity:0}
+/* NEW site */
+.new{background:#F7FBFB;font-family:Heebo;color:#0F2742}
+.new .sb{background:#F7FBFB;color:#0F2742}
+#site{position:absolute;left:0;right:0;top:60px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 10px}
+.br{display:flex;gap:10px;align-items:center}.br i{width:48px;height:48px;border-radius:14px;background:#0F2742;display:grid;place-items:center}.br i svg{width:30px;height:30px}
+.br b{font:900 30px/1 Heebo;display:block}.br small{font:600 13.5px/1 Heebo;color:#5B7083;display:block;margin-top:5px}
+.hb{width:24px;height:15px;border-top:3px solid #0F2742;border-bottom:3px solid #0F2742}
+.hero{margin:4px 14px 0;height:250px;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(160deg,#0F2742,#1C4A6E)}
+.hero svg{position:absolute;left:0;bottom:0;width:190px;height:190px}
+.hero h5{position:absolute;right:22px;top:24px;margin:0;font:900 38px/1.08 Heebo;color:#fff}.hero h5 em{font-style:normal;color:#5ED3B4;display:block}
+.hero p{position:absolute;right:22px;top:140px;width:190px;margin:0;font:500 16px/1.4 Heebo;color:#C9DCEA}
+.tl{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:12px 14px 0}
+.tl div{background:#fff;border-radius:16px;padding:14px;font:800 18px/1.15 Heebo;box-shadow:0 8px 20px -14px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center}
+.tl i{width:36px;height:36px;border-radius:10px;background:#E1F6F0;flex:none;display:grid;place-items:center}.tl i svg{width:24px;height:24px}
+.hrs{margin:12px 14px 0;background:#E1F6F0;border-radius:16px;padding:12px 16px;font:700 17px/1.6 Heebo;color:#0F4D3E}.hrs span{direction:ltr;display:inline-block}
+#wa{margin:12px 14px 0;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#073B1F;font:800 22px/1 Heebo;padding:20px;border-radius:18px;box-shadow:0 12px 26px -12px rgba(37,211,102,.9)}#wa svg{width:28px;height:28px}
+#chat{position:absolute;inset:0;background:#0B141A;z-index:12;opacity:0;font-family:Heebo}
+#chat .tp{position:absolute;top:60px;left:0;right:0;height:92px;background:#1F2C34;display:flex;align-items:center;gap:14px;padding:0 20px;color:#E9EDEF}
+#chat .tp i{width:52px;height:52px;border-radius:50%;background:#0F2742;display:grid;place-items:center}#chat .tp i svg{width:30px;height:30px}
+#chat .tp b{font:800 23px/1 Heebo;display:block}#chat .tp small{font:500 15px/1 Heebo;color:#8696A0;display:block;margin-top:6px}
+#msg{position:absolute;right:18px;width:370px;top:230px;background:#005C4B;color:#E9EDEF;border-radius:20px 6px 20px 20px;padding:22px 22px 42px;font:700 34px/1.3 Heebo;opacity:0}
+#msg small{position:absolute;left:14px;bottom:10px;font:500 14px/1 Heebo;color:#9FD6C8;direction:ltr}
+#th{position:absolute;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(11,19,36,.5) 0 26%,rgba(11,19,36,.16) 27% 58%,transparent 60%);margin:-60px 0 0 -60px;z-index:26;opacity:0}
+#rip{position:absolute;width:40px;height:40px;border-radius:50%;border:5px solid #25D366;margin:-20px 0 0 -20px;z-index:26;opacity:0}
+#card{position:absolute;left:50px;right:50px;top:226px;height:468px;border-radius:44px;background:linear-gradient(180deg,#0E1A33,#0A1326);box-shadow:inset 0 0 0 2px rgba(63,149,246,.35),0 30px 70px -26px rgba(0,0,0,.8);z-index:20;color:#fff;overflow:hidden}
+#card:before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 90% 0%,rgba(63,149,246,.25),transparent 70%)}
+#card .logo{top:34px;right:46px;bottom:auto}#card .logo img{height:54px}#card .logo .wm b{font-size:27px}
+.ychip{position:absolute;top:38px;left:38px;font:800 30px/1 Heebo;color:#fff;background:#2563EB;border-radius:99px;padding:14px 24px;box-shadow:0 0 30px rgba(63,149,246,.6)}
+.hl{position:absolute;right:46px;left:30px;top:122px;height:240px}
+.H{position:absolute;top:0;right:0;font:900 88px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:48px;display:block;margin-bottom:8px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 12px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;bottom:30px;right:46px;display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border:1.5px solid rgba(63,149,246,.55);border-radius:99px;padding:12px 26px;font:600 33px/1 Heebo;color:#fff}
+.cp svg{width:40px;height:40px;color:#25D366}.cp b{font-weight:900;color:#3F95F6}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff}
+.fict{position:absolute;right:56px;top:712px;z-index:21;font:600 25px/1 Heebo;color:rgba(255,255,255,.85);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.30),transparent 70%),#060B17;color:#fff}
+#end:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.07) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent 5%,#000 45%,#000 85%,transparent)}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C5D6F2}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:150px;left:90px;font:500 50px/1.36 Heebo;color:#C5D6F2}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7F97BC}
+#e4{position:absolute;top:1210px;right:150px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.6);color:#fff}
+
+.fict{color:#2C4A5C}.fict:before{box-shadow:none;background:#2563EB}
+#e3{font-size:46px!important;right:90px!important;left:60px!important}
+</style></head><body>
+<div class="stage">
+ <i id="shadow"></i>
+ <div id="persp"><div id="ph">
+  <div class="face front"><div class="phone"><div class="scr old"><div class="notch"></div><div class="sb"><span>21:12</span><span class="bat"></span></div>
+   <div class="o-hd"><b>מרפאת שיניים דנטה</b><small>ברוכים הבאים לאתר האינטרנט שלנו!!</small></div>
+   <div class="o-nv">דף הבית | אודות | שירותים | גלריה | צור קשר</div>
+   <div class="o-bd"><h6>~ ברוכים הבאים ~</h6>
+    <div id="o1">מרפאת שיניים דנטה הוקמה על מנת לתת שירות לכלל האוכלוסייה באזור. במרפאה מגוון טיפולים. לפרטים נוספים ולקביעת תור נא להתקשר בשעות הפעילות של המשרד או למלא את הטופס המצורף בתחתית העמוד ונחזור אליכם בהקדם האפשרי.</div>
+    <div class="o-im"><svg viewBox="0 0 200 100" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" style="image-rendering:pixelated;filter:blur(.6px) saturate(.6)"><rect width="200" height="100" fill="#9CC9D3"/><rect y="70" width="200" height="30" fill="#C8B79A"/><path d="M60 72h70l10-20h-20l-8 12H78l-6-30h-14z" fill="#f4f4f4" stroke="#888"/><rect x="140" y="20" width="30" height="40" fill="#eee" stroke="#999"/></svg></div>
+    <div id="o2" style="font:bold 20px/1.2 Arial;color:#15707c;text-align:center">☎ 03-0000000<br><span style="font:11px Arial;color:#555">(בשעות הפעילות בלבד)</span></div>
+    <div class="o-fm" id="o3">שם: <i></i>טלפון: <i></i><span>שלח</span></div>
+    <div class="o-ft">מבקר מספר <b>004512</b> · עודכן לאחרונה 2013</div></div>
+  </div></div></div>
+  <div class="face back"><div class="phone"><div class="scr new"><div class="notch"></div><div class="sb"><span>21:12</span><span class="bat"></span></div>
+   <div id="site">
+    <div class="nav"><div class="br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#5ED3B4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-3 0-4.5 2.5-4.5 5.5 0 4 2 5 2.5 9 .4 3 1.2 3.5 2 3.5 1.2 0 1.6-2.5 2.2-5 .3-1.3 1-2 2.8-2s2.5.7 2.8 2c.6 2.5 1 5 2.2 5 .8 0 1.6-.5 2-3.5.5-4 2.5-5 2.5-9C21.5 5.5 20 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></i><div><b>דנטה</b><small>מרפאת שיניים · קריית אונו</small></div></div><span class="hb"></span></div>
+    <div class="hero"><svg viewBox="0 0 190 190"><circle cx="90" cy="110" r="80" fill="#5ED3B4" opacity=".14"/><path d="M60 46c-18 0-27 14-27 32 0 24 12 30 15 54 2 18 7 21 12 21 7 0 9-15 13-30 2-8 6-12 17-12s15 4 17 12c4 15 6 30 13 30 5 0 10-3 12-21 3-24 15-30 15-54 0-18-9-32-27-32-12 0-18 6-30 6s-18-6-30-6z" fill="none" stroke="#5ED3B4" stroke-width="5" stroke-linejoin="round"/><path d="M130 40l5-12 5 12 12 5-12 5-5 12-5-12-12-5z" fill="#fff"/></svg>
+     <h5>חיוך בריא,<em>בלי לחכות על הקו.</em></h5><p>בדיקה וצילום, שיננית, טיפולי ילדים והלבנה.</p></div>
+    <div class="tl"><div><i><svg viewBox="0 0 24 24" fill="none" stroke="#0F4D3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg></i>בדיקה וצילום</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="#0F4D3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l8-8M14 4l6 6-8 8-6-6z"/></svg></i>שיננית</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="#0F4D3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg></i>טיפולי ילדים</div><div><i><svg viewBox="0 0 24 24" fill="none" stroke="#0F4D3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg></i>הלבנה</div></div>
+    <div class="hrs"><b>שעות קבלה</b> · א׳–ה׳ <span>08:00–20:00</span></div>
+    <div id="wa">{{WA}}<span>קביעת תור בוואטסאפ</span></div>
+   </div>
+   <div id="chat"><div class="tp"><i><svg viewBox="0 0 24 24" fill="none" stroke="#5ED3B4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c-3 0-4.5 2.5-4.5 5.5 0 4 2 5 2.5 9 .4 3 1.2 3.5 2 3.5 1.2 0 1.6-2.5 2.2-5 .3-1.3 1-2 2.8-2s2.5.7 2.8 2c.6 2.5 1 5 2.2 5 .8 0 1.6-.5 2-3.5.5-4 2.5-5 2.5-9C21.5 5.5 20 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg></i><div><b>דנטה · מרפאת שיניים</b><small>חשבון עסקי</small></div></div><div id="msg">היי, יש תור לבדיקה ולשיננית ביום ראשון?<small>21:13 ✓✓</small></div></div>
+   <i class="glare" id="gl"></i>
+  </div></div></div>
+ </div></div>
+ <i class="ring2" id="g1"></i><i class="ring2" id="g2"></i><i class="ring2" id="g3"></i>
+ <div class="call" id="c1">טקסט זעיר</div><div class="call" id="c2">רק טלפון נייח</div><div class="call" id="c3">טופס במקום וואטסאפ</div>
+ <i id="th"></i><i id="rip"></i>
+ <div id="card">
+  {{LOGO_D}}<div class="ychip">סקיצה ראשונה בחינם</div>
+  <div class="hl">
+   <div class="H" id="h1"><span class="ln"><span class="lt">מרפאות שיניים:</span></span><span class="ln"><span>האתר מ־2013.</span></span><span class="ln"><span><em>המטופלים מ־2027.</em></span></span></div>
+   <div class="H" id="h2"><span class="ln"><span class="lt">אותה מרפאה, אתר חדש:</span></span><span class="ln"><span>הטיפולים בגדול,</span></span><span class="ln"><span><em>תור בוואטסאפ.</em></span></span></div>
+   <div class="H" id="h3"><span class="ln"><span class="lt">אתר מלא: 2,900 ₪, מחיר קבוע</span></span><span class="ln"><span>סקיצה ראשונה</span></span><span class="ln"><span><em>בחינם.</em></span></span></div>
+  </div>
+  <div class="cp">{{WA}}<span>שלחו <b>״מברשת״</b> ל־<span class="tel">058-7336636</span></span></div>
+ </div>
+ <div class="fict">קונספט · עסק בדוי</div>
+</div>
+<div id="prog"></div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">סקיצה ראשונה בחינם</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״מברשת״</em></span></span></div>
+ <div id="e0">+ שם המרפאה בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא: <b>2,900&nbsp;₪</b>, מחיר קבוע.<br>מילואימניקים ובני זוג: <b>2,600&nbsp;₪</b>.<br>רואים סקיצה לפני שמשלמים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>בלי התחייבות</span></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const B=60/100, g=b=>b*B; const END=g(14); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// beats (100 bpm): 0 old site (lo-fi) | 1,2,3 mistake rings + callouts | 4.5 tape-stop | 5.5 silence | 6 DROP = FLIP (6→7) | 8-9.5 scroll | 11 TAP | 11.35 chat | 11.75 send | 14 END
+const DROP=g(6), TAP=g(11), CHAT=g(11.35), SEND=g(11.75);
+const CAL=[['o1','c1','g1',.35],['o2','c2','g2',1],['o3','c3','g3',1.75]];
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(5.6),true,t); lines('h2',g(5.75),g(10.6),false,t); lines('h3',g(10.9),END-0.3,false,t);
+ // idle float + flip
+ const f=eio(p(t,DROP,DROP+g(1.1))); const fl=Math.sin(t*1.3)*3;
+ const ang=180*f; const lift=Math.sin(f*Math.PI);
+ $('ph').style.transform=`translateY(${fl-lift*60}px) rotateY(${-ang}deg) rotateX(${lift*6}deg) scale(${1+lift*.06})`;
+ $('shadow').style.transform=`scaleX(${1-lift*.35})`; $('shadow').style.opacity=1-lift*.4;
+ $('gl').style.opacity=t>DROP+g(.8)&&t<DROP+g(2)?Math.sin(p(t,DROP+g(.8),DROP+g(2))*Math.PI):0; $('gl').style.transform=`translateX(${(p(t,DROP+g(.8),DROP+g(2))-.5)*500}px)`;
+ // callouts on the old site
+ CAL.forEach(([o,c,r,b],i)=>{const tin=g(b); const a=eb(p(t,tin,tin+.3)); const out=p(t,g(4.6),g(5.2));
+  const el=$(o).getBoundingClientRect(); const R=$(r), C=$(c);
+  const vis=t>=tin&&t<g(5.4);
+  R.style.opacity=vis?cl(a)*(1-out):0; C.style.opacity=vis?cl(a*1.3)*(1-out):0;
+  R.style.left=(el.left-8)+'px'; R.style.top=(el.top-6)+'px'; R.style.width=(el.width+16)+'px'; R.style.height=(el.height+12)+'px';
+  R.style.transform=`scale(${1.12-.12*cl(a)})`;
+  const cx=i%2?700:90; C.style.left=cx+'px'; C.style.top=(el.top-64)+'px'; C.style.transform=`translateY(${(1-cl(a))*20}px)`;});
+ // old site greys during the tape stop
+ $$('.old').style.filter=`grayscale(${p(t,g(4.5),g(5.5))}) brightness(${1-.25*p(t,g(4.5),g(5.5))})`;
+ const sc=eio(p(t,g(8),g(9.5))); $('site').style.transform=`translateY(${-sc*90}px)`;
+ const wa=$('wa').getBoundingClientRect(); const q=p(t,TAP-.3,TAP+.25);
+ if(q>0&&q<1){$('th').style.opacity=Math.sin(q*Math.PI);$('th').style.left=(wa.left+wa.width*.5)+'px';$('th').style.top=(wa.top+wa.height/2)+'px'}else $('th').style.opacity=0;
+ const rv=p(t,TAP,TAP+.45); if(rv>0&&rv<1){$('rip').style.opacity=1-rv;$('rip').style.left=(wa.left+wa.width*.5)+'px';$('rip').style.top=(wa.top+wa.height/2)+'px';$('rip').style.transform=`scale(${1+rv*9})`}else $('rip').style.opacity=0;
+ $('chat').style.opacity=t<CHAT?0:eo(p(t,CHAT,CHAT+.06));
+ const ms=eb(p(t,SEND,SEND+.3)); $('msg').style.opacity=t<SEND?0:cl(ms*1.5); $('msg').style.transform=`translateY(${(1-ms)*30}px)`;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k2=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k2;$(id).style.transform=`translateY(${(1-k2)*30}px)`});}
+};
+const $$=q=>document.querySelector(q);
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+</script></body></html>

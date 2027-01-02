@@ -85,6 +85,68 @@ def reel76(video=OUT + '/reel76_raw.mp4', out=OUT + '/REEL-2027-01-02.mp4'):
     return mux(video, finish(M, out + '.wav', fx), out)
 
 
+def reel77(video=OUT + '/reel77_raw.mp4', out=OUT + '/REEL2-2027-01-02.mp4'):
+    """Dental clinics, one phone FLIPS from the 2013 site to the new one. 100 bpm.
+    OLD 0–4.5 = dusty LO-FI in B minor (Bm9 | Gmaj7): mono muffled Rhodes (GM 4) through LPF 800 + wow, lazy boom-bap, vinyl crackle;
+    each mistake callout (beats .35, 1, 1.75) = a low muted Rhodes 'clunk' (B1+C2 rub) + tick; TAPE-STOP 4.5→5.5, half-beat silence 5.5;
+    DROP 6 on the FLIP = FUTURE BASS in D major (D | A | Bm | G): half-time drums (kick 1 & 2.75, big clap+snare on 3), pumping supersaw chords
+    (sidechain .6), sub 808 roots, 'vocal chop' hook on GM 54 (synth voice) + glockenspiel sparkle when the glare passes (7);
+    scroll 8–9.5 = snare 16ths build; TAP 11 = supersaw stab + clap; message 11.75 = glock; cut 13.5; END 14 = big D add9 chord + bell."""
+    B = 60 / 100; g = lambda b: b * B; END = 14; DROP = 6; secs = g(END) + 3.3; M = Mix(secs)
+    cut = lambda b: (5.5 <= b < 6) or (13.5 <= b < 14)
+    top = END + 6
+    # ---- OLD lo-fi
+    rh = []
+    for b0 in (0, 2, 4):
+        c = [47, 57, 62, 64, 69] if (b0 // 2) % 2 == 0 else [43, 54, 59, 62, 66]
+        rh += [(g(b0) + k * .02, m, 2 * B * .95, 78) for k, m in enumerate(c)]
+    for b in (.35, 1, 1.75): rh += [(g(b), 35, .5, 112), (g(b) + .01, 36, .5, 100)]
+    old = sf_part(rh, secs, 0, 4, gain=-2, rev=30)
+    old = lpf(old, 800); old = np.repeat(old.mean(1, keepdims=True), 2, 1)
+    wob = 1 + .004 * np.sin(2 * np.pi * .8 * np.arange(M.N) / SR)
+    idx = np.clip(np.cumsum(wob) - 1, 0, M.N - 1); old = np.stack([np.interp(idx, np.arange(M.N), old[:, c]) for c in (0, 1)], 1)
+    M.bus['old'] = old
+    for i in range(0, int(5.5 * 4)):
+        b = i / 4; bb = b % 4
+        if bb in (0, 2.5): M.add('olddr', g(b), kick(.35, 55), .5)
+        if bb in (1, 3): M.add('olddr', g(b) + .02, snare(), .3)
+        if b % .5 == 0: M.add('olddr', g(b), hat(), .03)
+    M.bus['olddr'] = lpf(M.bus['olddr'], 3000)
+    M.add('vin', 0, vinyl(g(5.5)), 1.0)
+    for k in ('old', 'olddr', 'vin'): M.bus[k] = tape_stop(M.bus[k], g(4.5), g(5.5)); M.bus[k][int(g(5.5) * SR):] = 0
+    # ---- NEW future bass
+    P = [(38, [62, 66, 69, 74]), (33, [61, 64, 69, 73]), (35, [62, 66, 71, 74]), (31, [62, 67, 71, 74])]
+    ch = lambda b: P[int((b - DROP) // 2) % 4]
+    for b0 in np.arange(DROP, top, 2):
+        if cut(b0): continue
+        r, c = ch(b0); lite = b0 >= END
+        M.add('saw', g(b0), supersaw(c, 2 * B * .97, 2600 if lite else 5200), .5 if lite else .9)
+        M.add('sub', g(b0), b808(r + 12, 2 * B * .95), .55 if lite else .85)
+    for b in np.arange(DROP, top, .25):
+        if cut(b): continue
+        bb = (b - DROP) % 4; lite = b >= END
+        if bb in (0, 1.75, 2.5): M.add('drums', g(b), kick(.45, 47), .7 if lite else 1.0); M.kicks.append(g(b))
+        if bb == 2: M.add('drums', g(b), clap(), .45 if lite else .8); M.add('drums', g(b), snare(), .25 if lite else .45)
+        if b % .5 == 0: M.add('drums', g(b), hat(), .03 if lite else .06, .35 if b % 1 else -.35)
+    for k in range(12): M.add('drums', g(8 + k * .125), snare(), .04 + k * .022, -.2 + k * .03)
+    for b in (DROP, 10, END): M.add('drums', g(b), crash(), .09, .2)
+    vc = [(6, 78, .5), (6.5, 81, .5), (7, 83, .75), (8, 81, .5), (8.5, 78, .5), (9, 76, 1), (10, 78, .5), (10.5, 81, .5), (11, 85, .75), (12, 83, .5), (12.5, 81, .5), (13, 78, .45)]
+    M.bus['vox'] = sf_part([(g(b), m, d * B, 104) for b, m, d in vc], secs, 0, 54, gain=-2, rev=45)
+    M.bus['glock'] = sf_part([(g(7), 90, .6, 96), (g(7) + .1, 93, .6, 90), (g(7) + .2, 98, .8, 86), (g(11.75), 93, .8, 100), (g(END), 86, 1.6, 100), (g(END) + .12, 93, 1.4, 90)], secs, 0, 9, gain=-3, rev=55)
+    M.add('saw', g(11), supersaw([74, 78, 81, 86], .35, 7000), .7)
+    M.add('saw', g(END), supersaw([62, 66, 69, 74, 76], 2.2, 6000), .9)
+    G = dict(old=1.5, olddr=2.6, vin=7.0, saw=3.0, sub=.7, drums=1.0, vox=1.5, glock=2.4)
+    for k, v in G.items():
+        if k in M.bus: M.bus[k] = M.bus[k] * v
+    sc = M.sidechain(.6, .25)
+    for k in ('saw', 'sub', 'vox'): M.bus[k] = M.bus[k] * (0.45 + 0.55 * sc)
+    fx = [(g(.35), 'tick', .14, -.3), (g(1), 'tick', .14, .3), (g(1.75), 'tick', .14, -.3), (g(5.9), 'riser', .14, 0),
+          (g(DROP), 'whoosh', .16, 0, {'d': .5}), (g(DROP), 'impact', .16, 0), (g(7), 'sparkle', .12, .3),
+          (g(11) - .03, 'tap', .7, 0), (g(11), 'haptic', .2, 0), (g(11.75), 'send', .3, .3), (g(END), 'impact', .22, 0)]
+    if '--dump' in sys.argv: return dump(M)
+    return mux(video, finish(M, out + '.wav', fx), out)
+
+
 if __name__ == '__main__':
     w = sys.argv[1] if len(sys.argv) > 1 else 'all'
     if w in ('76', 'all'): print(reel76())
