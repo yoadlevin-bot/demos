@@ -1,0 +1,172 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="v4.css">
+<style>
+/* REEL76 (02.01.2027) REALTORS, format 1 'Google without a site'. NEW composition: a DARK-MODE MAP (Google-Maps-like, navy streets, blue
+   glow) under a search bar; 3 competitor office pins drop one per beat with 'אתר' labels, then OUR office pin lands grey with 'אין אתר'
+   + dashed ring; camera pushes into that pin; DROP = the pin's label card MORPHS into a phone with the office's new site (listings with
+   photos, room filter, WA viewing), scroll, WA tap, chat. DEEP/MELODIC HOUSE 122 bpm C# minor. */
+html,body{width:1080px;height:1920px;overflow:hidden;margin:0;background:#060B17}
+.stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(60% 34% at 50% 66%,rgba(63,149,246,.22),transparent 72%),#060B17}
+.stage:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.06) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.06) 1.5px,transparent 1.5px);background-size:64px 64px;-webkit-mask-image:radial-gradient(75% 60% at 50% 62%,#000,transparent)}
+#world{position:absolute;inset:0;transform-origin:620px 1560px}
+.mapw{position:absolute;left:60px;right:60px;top:790px;height:980px;border-radius:44px;overflow:hidden;background:#0C1930;box-shadow:inset 0 0 0 2px rgba(63,149,246,.35),0 40px 80px -30px rgba(0,0,0,.9)}
+.mapw svg.map{position:absolute;inset:0;width:100%;height:100%}
+.q{position:absolute;top:28px;left:28px;right:28px;display:flex;align-items:center;gap:18px;background:#fff;border-radius:99px;padding:24px 32px;box-shadow:0 20px 40px -18px rgba(0,0,0,.7);font:700 42px/1 Heebo;color:#0B1324;z-index:5}
+.q svg{width:46px;height:46px;flex:none}.q .cur{display:inline-block;width:4px;height:46px;background:#2563EB;margin-right:4px;vertical-align:middle}
+.pin{position:absolute;width:0;height:0;z-index:4;opacity:0}
+.pin .dr{position:absolute;left:-30px;top:-78px;width:60px;height:78px}
+.pin .lb{position:absolute;top:-168px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#0B1324;border-radius:20px;padding:14px 20px;font:800 28px/1.1 Heebo;box-shadow:0 14px 30px -12px rgba(0,0,0,.7)}
+.pin .lb small{display:block;font:700 22px/1 Heebo;color:#0F8A4B;margin-top:6px}
+#ours .lb{background:#2A3550;color:#C9D3E6;box-shadow:inset 0 0 0 2px #46527a}#ours .lb small{color:#9AA6BF}
+#ring{position:absolute;left:-110px;top:-220px;width:220px;height:260px;border-radius:40px;border:5px dashed #3F95F6;opacity:0}
+#tag{position:absolute;left:50%;top:-238px;transform:translateX(-50%);white-space:nowrap;font:800 30px/1 Heebo;color:#fff;background:#2563EB;border-radius:99px;padding:13px 22px;box-shadow:0 0 26px rgba(63,149,246,.6);opacity:0;z-index:6}
+#ph{position:absolute;left:315px;top:770px;width:450px;height:920px;z-index:14;opacity:0;transform-origin:0 0;filter:drop-shadow(0 50px 60px rgba(11,19,36,.35))}
+.phone{width:450px;height:920px;border-radius:64px;background:linear-gradient(145deg,#3a4566,#0b0f1a 30%,#0b0f1a 70%,#3a4566);padding:14px;box-shadow:inset 0 0 0 2px #46527a;box-sizing:border-box}
+.scr{width:422px;height:892px;border-radius:51px;overflow:hidden;position:relative;background:#F5F1EA}
+.notch{position:absolute;top:16px;left:50%;margin-left:-52px;width:104px;height:30px;border-radius:16px;background:#05070d;z-index:30}
+.sb{position:absolute;top:0;left:0;right:0;height:60px;z-index:29;display:flex;align-items:center;justify-content:space-between;padding:13px 36px 0;direction:ltr;font:700 19px/1 Heebo;color:#1E1B18;background:#F5F1EA}
+.sb .bat{width:28px;height:13px;border:2.4px solid currentColor;border-radius:5px;display:inline-block}
+#site{position:absolute;left:0;right:0;top:60px;font-family:Heebo;color:#1E1B18}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 20px 10px}
+.br{display:flex;gap:10px;align-items:center}.br i{width:48px;height:48px;border-radius:14px;background:#1E1B18;display:grid;place-items:center}.br i svg{width:30px;height:30px}
+.br b{font:900 30px/1 Heebo;display:block}.br small{font:600 13.5px/1 Heebo;color:#6E665C;display:block;margin-top:5px}
+.hb{width:24px;height:15px;border-top:3px solid #1E1B18;border-bottom:3px solid #1E1B18}
+.hero{margin:4px 14px 0;height:250px;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(180deg,#F2D7A6,#E9B872)}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero h5{position:absolute;right:22px;top:20px;margin:0;font:900 38px/1.05 Heebo;color:#1E1B18}.hero h5 em{font-style:normal;color:#8A5A12}
+.flt{display:flex;gap:8px;padding:12px 14px 0}.flt span{font:800 17px/1 Heebo;padding:11px 15px;border-radius:99px;background:#fff;border:1.5px solid #E4DCCF}.flt span.on{background:#1E1B18;color:#fff;border-color:#1E1B18}
+.lst{padding:10px 14px 0;display:grid;gap:10px}
+.it{display:flex;gap:12px;background:#fff;border-radius:18px;padding:10px;box-shadow:0 8px 20px -14px rgba(0,0,0,.35)}
+.it .im{width:124px;height:96px;border-radius:12px;flex:none;overflow:hidden}.it .im svg{width:100%;height:100%}
+.it b{font:900 21px/1.1 Heebo;display:block}.it small{font:600 15px/1.35 Heebo;color:#6E665C;display:block;margin-top:5px}.it em{font-style:normal;font:900 19px/1 Heebo;color:#A8741A;display:block;margin-top:7px}
+#wa{margin:12px 14px 0;display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#073B1F;font:800 22px/1 Heebo;padding:20px;border-radius:18px;box-shadow:0 12px 26px -12px rgba(37,211,102,.9)}#wa svg{width:28px;height:28px}
+#chat{position:absolute;inset:0;background:#0B141A;z-index:12;opacity:0;font-family:Heebo}
+#chat .tp{position:absolute;top:60px;left:0;right:0;height:92px;background:#1F2C34;display:flex;align-items:center;gap:14px;padding:0 20px;color:#E9EDEF}
+#chat .tp i{width:52px;height:52px;border-radius:50%;background:#1E1B18;display:grid;place-items:center}#chat .tp i svg{width:30px;height:30px}
+#chat .tp b{font:800 23px/1 Heebo;display:block}#chat .tp small{font:500 15px/1 Heebo;color:#8696A0;display:block;margin-top:6px}
+#msg{position:absolute;right:18px;width:370px;top:230px;background:#005C4B;color:#E9EDEF;border-radius:20px 6px 20px 20px;padding:22px 22px 42px;font:700 34px/1.3 Heebo;opacity:0}
+#msg small{position:absolute;left:14px;bottom:10px;font:500 14px/1 Heebo;color:#9FD6C8;direction:ltr}
+#th{position:absolute;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55) 0 26%,rgba(255,255,255,.18) 27% 58%,transparent 60%);margin:-60px 0 0 -60px;z-index:26;opacity:0}
+#rip{position:absolute;width:40px;height:40px;border-radius:50%;border:5px solid #25D366;margin:-20px 0 0 -20px;z-index:26;opacity:0}
+#card{position:absolute;left:50px;right:50px;top:226px;height:468px;border-radius:44px;background:linear-gradient(180deg,#0E1A33,#0A1326);box-shadow:inset 0 0 0 2px rgba(63,149,246,.35),0 30px 70px -26px rgba(0,0,0,.8);z-index:20;color:#fff;overflow:hidden}
+#card:before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 90% 0%,rgba(63,149,246,.25),transparent 70%)}
+#card .logo{top:34px;right:46px;bottom:auto}#card .logo img{height:54px}#card .logo .wm b{font-size:27px}
+.ychip{position:absolute;top:38px;left:38px;font:800 30px/1 Heebo;color:#fff;background:#2563EB;border-radius:99px;padding:14px 24px;box-shadow:0 0 30px rgba(63,149,246,.6)}
+.hl{position:absolute;right:46px;left:30px;top:122px;height:240px}
+.H{position:absolute;top:0;right:0;font:900 88px/1.04 Heebo;letter-spacing:-.025em;white-space:nowrap}
+.H .lt{font-weight:800;font-size:48px;display:block;margin-bottom:8px;color:#9CC3FF}
+.H em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+.ln{display:block;overflow:hidden;padding:0 30px 12px;margin:0 -30px -8px}.ln>span{display:block}
+.cp{position:absolute;bottom:30px;right:46px;display:inline-flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border:1.5px solid rgba(63,149,246,.55);border-radius:99px;padding:12px 26px;font:600 33px/1 Heebo;color:#fff}
+.cp svg{width:40px;height:40px;color:#25D366}.cp b{font-weight:900;color:#3F95F6}.cp .tel{font:900 40px/1 Heebo;direction:ltr;color:#fff}
+.fict{position:absolute;right:56px;top:712px;z-index:21;font:600 25px/1 Heebo;color:rgba(255,255,255,.85);display:flex;gap:10px;align-items:center}
+.fict:before{content:"";width:10px;height:10px;border-radius:50%;background:#3F95F6;box-shadow:0 0 10px #3F95F6}
+#prog{position:absolute;left:0;top:0;height:6px;background:#3F95F6;z-index:40}
+#end{position:absolute;inset:0;z-index:30;display:none;background:radial-gradient(60% 30% at 50% 45%,rgba(63,149,246,.30),transparent 70%),#060B17;color:#fff}
+#end:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,255,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(120,170,255,.07) 1.5px,transparent 1.5px);background-size:72px 72px;-webkit-mask-image:linear-gradient(180deg,transparent 5%,#000 45%,#000 85%,transparent)}
+#end .logo{top:236px;right:90px;bottom:auto}#end .logo img{height:62px}
+.e-chip{position:absolute;top:334px;right:90px;display:inline-flex;align-items:center;gap:12px;background:#2563EB;color:#fff;font:800 38px/1 Heebo;padding:18px 32px;border-radius:99px}
+.e-h{position:absolute;top:440px;right:90px;left:60px;font:900 124px/1.0 Heebo;letter-spacing:-.025em}
+.e-h em{font-style:normal;color:#3F95F6;text-shadow:0 0 40px rgba(63,149,246,.6)}
+#e0{position:absolute;top:600px;right:90px;font:600 48px/1.2 Heebo;color:#C5D6F2}
+#e1{position:absolute;top:690px;right:90px;left:90px;padding:40px;border-radius:34px;background:#fff;color:#0B1324;display:flex;align-items:center;justify-content:space-between;box-shadow:0 0 80px rgba(63,149,246,.45)}
+#e1 svg{width:80px;height:80px;color:#25D366}#e1 span{font:900 110px/1 Heebo;direction:ltr}
+#e3{position:absolute;top:930px;right:150px;left:90px;font:500 50px/1.36 Heebo;color:#C5D6F2}#e3 b{color:#fff;font-weight:900}#e3 s{color:#7F97BC}
+#e4{position:absolute;top:1210px;right:150px;display:flex;gap:14px}
+#e4 span{font:700 34px/1 Heebo;padding:16px 24px;border-radius:99px;background:rgba(63,149,246,.14);border:1.5px solid rgba(63,149,246,.6);color:#fff}
+
+</style></head><body>
+<div class="stage">
+ <div id="world">
+ <div class="mapw"><svg class="map" viewBox="0 0 960 980" preserveAspectRatio="xMidYMid slice">
+<rect width="960" height="980" fill="#0C1930"/>
+<g fill="#10213D"><rect x="40" y="200" width="240" height="180" rx="14"/><rect x="330" y="200" width="300" height="180" rx="14"/><rect x="680" y="200" width="250" height="180" rx="14"/><rect x="40" y="430" width="360" height="200" rx="14"/><rect x="450" y="430" width="200" height="200" rx="14"/><rect x="700" y="430" width="230" height="200" rx="14"/><rect x="40" y="680" width="240" height="260" rx="14"/><rect x="330" y="680" width="320" height="260" rx="14"/><rect x="700" y="680" width="230" height="260" rx="14"/></g>
+<rect x="470" y="450" width="160" height="160" rx="12" fill="#0F2E2A"/>
+<g stroke="#1E3A66" stroke-width="22" fill="none" stroke-linecap="round"><path d="M0 405H960M0 655H960M305 160V980M675 160V980"/></g>
+<path d="M-20 900C200 820 380 880 560 760S860 560 990 600" stroke="#2A5699" stroke-width="30" fill="none" stroke-linecap="round"/>
+<g fill="#5C77A6" font-family="Heebo" font-weight="700" font-size="22"><text x="150" y="398" text-anchor="middle">רח׳ הנשיאים</text><text x="820" y="648" text-anchor="middle">דרך רמתיים</text></g>
+</svg>
+ <div class="q"><svg viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span id="qt"></span><span class="cur" id="cur"></span></div>
+ <div class="pin" id="r1" style="left:200px;top:390px"><svg class="dr" viewBox="0 0 60 78"><path d="M30 76C30 76 4 46 4 28a26 26 0 0152 0c0 18-26 48-26 48z" fill="#3F95F6" stroke="#fff" stroke-width="3"/><path d="M19 32l11-9 11 9v11H19z" fill="#fff"/></svg><div class="lb">נדל״ן השרון<small>אתר · ★ 4.6</small></div></div>
+ <div class="pin" id="r2" style="left:780px;top:420px"><svg class="dr" viewBox="0 0 60 78"><path d="M30 76C30 76 4 46 4 28a26 26 0 0152 0c0 18-26 48-26 48z" fill="#3F95F6" stroke="#fff" stroke-width="3"/><path d="M19 32l11-9 11 9v11H19z" fill="#fff"/></svg><div class="lb">בית ונכס<small>אתר · ★ 4.5</small></div></div>
+ <div class="pin" id="r3" style="left:190px;top:690px"><svg class="dr" viewBox="0 0 60 78"><path d="M30 76C30 76 4 46 4 28a26 26 0 0152 0c0 18-26 48-26 48z" fill="#3F95F6" stroke="#fff" stroke-width="3"/><path d="M19 32l11-9 11 9v11H19z" fill="#fff"/></svg><div class="lb">עוגן נכסים<small>אתר · ★ 4.7</small></div></div>
+ <div class="pin" id="ours" style="left:560px;top:860px"><i id="ring"></i><span id="tag">המשרד שלכם</span><svg class="dr" viewBox="0 0 60 78"><path d="M30 76C30 76 4 46 4 28a26 26 0 0152 0c0 18-26 48-26 48z" fill="#6B7692" stroke="#fff" stroke-width="3"/><path d="M19 32l11-9 11 9v11H19z" fill="#fff"/></svg><div class="lb">אופק נכסים<small>טלפון בלבד · אין אתר</small></div></div>
+</div>
+ </div>
+ <div id="ph"><div class="phone"><div class="scr"><div class="notch"></div><div class="sb"><span>20:45</span><span class="bat"></span></div>
+  <div id="site">
+   <div class="nav"><div class="br"><i><svg viewBox="0 0 24 24" fill="none" stroke="#E9B872" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-8 9 8"/><path d="M6 10v10h12V10"/><circle cx="12" cy="14" r="2.4"/></svg></i><div><b>אופק נכסים</b><small>תיווך נדל״ן · הוד השרון</small></div></div><span class="hb"></span></div>
+   <div class="hero"><svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice"><circle cx="60" cy="150" r="32" fill="#FFF1D6"/><g fill="#1E1B18" opacity=".9" transform="translate(0 40)"><rect x="30" y="120" width="70" height="130"/><rect x="110" y="90" width="80" height="160"/><rect x="200" y="140" width="60" height="110"/><rect x="270" y="110" width="100" height="140"/></g><g fill="#E9B872" transform="translate(0 40)"><rect x="44" y="136" width="12" height="12"/><rect x="72" y="136" width="12" height="12"/><rect x="44" y="164" width="12" height="12"/><rect x="126" y="108" width="14" height="14"/><rect x="156" y="108" width="14" height="14"/><rect x="126" y="140" width="14" height="14"/><rect x="156" y="172" width="14" height="14"/><rect x="290" y="128" width="16" height="12"/><rect x="330" y="128" width="16" height="12"/><rect x="290" y="160" width="16" height="12"/><rect x="330" y="192" width="16" height="12"/></g></svg><h5>הבית הבא שלכם<br><em>בהוד השרון.</em></h5></div>
+   <div class="flt"><span>3 חד׳</span><span class="on">4 חד׳</span><span>5+ חד׳</span><span>להשכרה</span></div>
+   <div class="lst">
+    <div class="it"><div class="im"><svg viewBox="0 0 124 96" preserveAspectRatio="xMidYMid slice"><rect width="124" height="96" fill="#CFE3F0"/><rect x="18" y="30" width="62" height="66" fill="#fff"/><rect x="80" y="48" width="30" height="48" fill="#EFE7DA"/><g fill="#8AB4D6"><rect x="26" y="40" width="14" height="14"/><rect x="48" y="40" width="14" height="14"/><rect x="26" y="64" width="14" height="14"/><rect x="48" y="64" width="14" height="14"/><rect x="86" y="58" width="16" height="12"/></g><rect x="0" y="88" width="124" height="8" fill="#7FA36B"/></svg></div><div><b>4 חד׳ עם מרפסת</b><small>רח׳ הנשיאים · קומה 5 · חניה</small><em>₪ 2,480,000</em></div></div>
+    <div class="it"><div class="im"><svg viewBox="0 0 124 96" preserveAspectRatio="xMidYMid slice"><rect width="124" height="96" fill="#F3E2C6"/><rect x="18" y="30" width="62" height="66" fill="#fff"/><rect x="80" y="48" width="30" height="48" fill="#EFE7DA"/><g fill="#C9A36B"><rect x="26" y="40" width="14" height="14"/><rect x="48" y="40" width="14" height="14"/><rect x="26" y="64" width="14" height="14"/><rect x="48" y="64" width="14" height="14"/><rect x="86" y="58" width="16" height="12"/></g><rect x="0" y="88" width="124" height="8" fill="#7FA36B"/></svg></div><div><b>4 חד׳ משופצת</b><small>נווה נאמן · מעלית · מחסן</small><em>₪ 2,290,000</em></div></div>
+   </div>
+   <div id="wa">{{WA}}<span>תיאום צפייה בוואטסאפ</span></div>
+  </div>
+  <div id="chat"><div class="tp"><i><svg viewBox="0 0 24 24" fill="none" stroke="#E9B872" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-8 9 8"/><path d="M6 10v10h12V10"/><circle cx="12" cy="14" r="2.4"/></svg></i><div><b>אופק נכסים</b><small>חשבון עסקי</small></div></div><div id="msg">היי, אפשר לתאם צפייה בדירת ה־4 חד׳ ברח׳ הנשיאים?<small>20:46 ✓✓</small></div></div>
+ </div></div></div>
+ <i id="th"></i><i id="rip"></i>
+ <div id="card">
+  {{LOGO_D}}<div class="ychip">סקיצה ראשונה בחינם</div>
+  <div class="hl">
+   <div class="H" id="h1"><span class="ln"><span class="lt">מתווכי נדל״ן:</span></span><span class="ln"><span>לקוח חיפש מתווך.</span></span><span class="ln"><span><em>מצא את המתחרה.</em></span></span></div>
+   <div class="H" id="h2"><span class="ln"><span class="lt">ועכשיו המשרד שלכם:</span></span><span class="ln"><span>נכסים בתמונות,</span></span><span class="ln"><span><em>צפייה בוואטסאפ.</em></span></span></div>
+   <div class="H" id="h3"><span class="ln"><span class="lt">אתר מלא, מחיר קבוע:</span></span><span class="ln"><span>2,900 ₪.</span></span><span class="ln"><span><em>סקיצה בחינם.</em></span></span></div>
+  </div>
+  <div class="cp">{{WA}}<span>שלחו <b>״מפה״</b> ל־<span class="tel">058-7336636</span></span></div>
+ </div>
+ <div class="fict">קונספט · עסקים בדויים</div>
+</div>
+<div id="prog"></div>
+<div id="end">
+ {{LOGO_D}}
+ <div class="e-chip">סקיצה ראשונה בחינם</div>
+ <div class="e-h"><span class="ln"><span>שלחו <em>״מפה״</em></span></span></div>
+ <div id="e0">+ שם המשרד בוואטסאפ:</div>
+ <div id="e1">{{WA}}<span>058-7336636</span></div>
+ <div id="e3">אתר מלא למשרד: <b>2,900&nbsp;₪</b>,<br>מחיר קבוע. במילואים? <b>2,600&nbsp;₪</b>.<br>רואים סקיצה לפני שמשלמים.</div>
+ <div id="e4"><span>סקיצה ראשונה בחינם</span><span>בלי התחייבות</span></div>
+</div>
+<script>
+const $=id=>document.getElementById(id), $$=q=>document.querySelector(q);
+const B=60/122, g=b=>b*B; const END=g(17); const T=END+3.3; window.T=T;
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eb=x=>{const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function lines(id,tin,tout,pre,t){const el=$(id);el.style.visibility=(t>=tin-0.01&&t<tout+0.4)?'visible':'hidden';
+ el.querySelectorAll('.ln>span').forEach((s,i)=>{let a=eo(p(t,tin+i*0.08,tin+i*0.08+0.34));if(pre)a=1;const o=eio(p(t,tout+i*0.04,tout+i*0.04+0.24));s.style.transform=`translateY(${(1-a)*110-o*115}%)`})}
+// beats (120 bpm): 0 query typing | 1,2,3 competitor results drop | 4 OUR row lands greyed | 4.5 ring + tag | 5-7.5 push in | 7.5 silence
+// | 8 DROP: row morphs into the phone | 10-11.5 scroll | 13 TAP | 13.5 chat | 14.25 SEND | 17 END
+const QUERY='מתווך נדל״ן הוד השרון', DROP=g(8), TAP=g(13), CHAT=g(13.35), SEND=g(13.75); const RB=[.25,.75,1.25,1.75];
+let R0=null;
+window.render=function(t){
+ $('prog').style.width=(t/T*100)+'%';
+ lines('h1',0,g(7.6),true,t); lines('h2',g(8.3),g(12.6),false,t); lines('h3',g(12.9),END-0.3,false,t);
+ const n=Math.round(QUERY.length*(0.7+0.3*p(t,0,g(.6)))); $('qt').textContent=QUERY.slice(0,n); $('cur').style.opacity=(Math.floor(t*3)%2||t<g(.6))?1:0;
+ ['r1','r2','r3','ours'].forEach((id,i)=>{const tin=g(RB[i]);const a=eb(p(t,tin,tin+.3));$(id).style.opacity=t<tin?0:cl(a*1.4);$(id).style.transform=`translateY(${(1-a)*-60}px)`;});
+ ['r1','r2','r3'].forEach(id=>{$(id).style.filter=`blur(${3*p(t,g(4),g(6.5))}px)`; $(id).style.opacity*=1-.5*p(t,g(4),g(6.5))});
+ const rg=eo(p(t,g(2.25),g(2.65))); $('ring').style.opacity=t<g(2.25)?0:rg; $('ring').style.transform=`scale(${1.08-.08*rg})`;
+ $('tag').style.opacity=t<g(2.25)?0:rg;
+ // push in on our row
+ const pu=eio(p(t,g(4),g(7.5))); $('world').style.transform=`scale(${1+.16*pu})`;
+ if(!R0&&t>=g(4)){R0=$('ours').getBoundingClientRect()}
+ // DROP: morph row rect -> phone rect
+ const m=eio(p(t,DROP,DROP+g(1)));
+ if(t>=DROP){const r=$$('#ours .lb').getBoundingClientRect();const cx=r.left+r.width/2, cy=r.top+r.height/2;
+  const k=eb(p(t,DROP,DROP+g(1))); const sc=.6+.6*k; const X=cx+(540-cx)*m-225*sc, Y=cy+(1290-cy)*m-460*sc;
+  $('ph').style.opacity=cl(p(t,DROP,DROP+.12)); $('ph').style.transform=`translate(${X-315}px,${Y-770}px) scale(${sc})`;
+  $('world').style.opacity=1-cl(m*1.6);}
+ else {$('ph').style.opacity=0;$('world').style.opacity=1}
+ const sc=eio(p(t,g(10),g(11.5))); $('site').style.transform=`translateY(${-sc*90}px)`;
+ const wa=$('wa').getBoundingClientRect(); const q=p(t,TAP-.3,TAP+.25);
+ if(q>0&&q<1){$('th').style.opacity=Math.sin(q*Math.PI);$('th').style.left=(wa.left+wa.width*.5)+'px';$('th').style.top=(wa.top+wa.height/2)+'px'}else $('th').style.opacity=0;
+ const rv=p(t,TAP,TAP+.45); if(rv>0&&rv<1){$('rip').style.opacity=1-rv;$('rip').style.left=(wa.left+wa.width*.5)+'px';$('rip').style.top=(wa.top+wa.height/2)+'px';$('rip').style.transform=`scale(${1+rv*9})`}else $('rip').style.opacity=0;
+ $('chat').style.opacity=t<CHAT?0:eo(p(t,CHAT,CHAT+.25));
+ const ms=eb(p(t,SEND,SEND+.3)); $('msg').style.opacity=t<SEND?0:cl(ms*1.5); $('msg').style.transform=`translateY(${(1-ms)*30}px)`;
+ const e=p(t,END,END+0.3); const isE=t>=END; $('end').style.display=isE?'block':'none';
+ if(isE){$('end').querySelectorAll('.ln>span').forEach(s=>s.style.transform=`translateY(${(1-eo(e))*110}%)`);
+  ['e0','e1','e3','e4'].forEach((id,i)=>{const k2=eo(p(t,END+0.08*(i+1),END+0.08*(i+1)+0.35));$(id).style.opacity=k2;$(id).style.transform=`translateY(${(1-k2)*30}px)`});
+  const pu2=p(t,END+0.4,END+0.9); $('e1').style.transform+=` scale(${1+0.04*Math.sin(pu2*Math.PI)})`;}
+};
+if(!location.search.includes('rec'))(function loop(){const t0=performance.now();(function f(){render(((performance.now()-t0)/1000)%T);requestAnimationFrame(f)})()})();
+render(0);
+</script></body></html>
